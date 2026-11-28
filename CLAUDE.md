@@ -31,6 +31,83 @@ working AWS build 25%, innovation 25%, demo & storytelling 20%.
 - TypeScript strict mode everywhere. Bun for local tooling; Node.js 22 runtime in Lambda (no `Bun.*` APIs in Lambda code). AWS SDK for JavaScript v3 only.
 - Validate every external input and every model output with `zod`.
 
+## AWS rules (derived from docs/ARCHITECTURE.md + phase specs — follow when touching infra/ or functions/)
+
+### Account, region, cost
+- **Deploy region is always `ap-south-1`.** The local `default` CLI profile is set to `ap-southeast-2`
+  (for the AWS Agent Toolkit), so never rely on the profile region: `infra/bin/app.ts` hardcodes
+  `region: "ap-south-1"`, and any raw `aws` CLI call against project resources must pass `--region ap-south-1`.
+  Bootstrap once with `bunx cdk bootstrap aws://<ACCOUNT_ID>/ap-south-1`.
+- One stack only: `DawaSaathiStack`. All resources defined in CDK — no console-created resources
+  (except Bedrock model access, which is console-only). No ClickOps fixes; change the code and redeploy.
+- Stay inside Free Tier / credits: on-demand DynamoDB, no NAT gateways, no VPC for Lambdas, no provisioned
+  concurrency, no RDS/OpenSearch/ElastiCache, no Kendra/SageMaker endpoints. Ask before adding any new paid service.
+- Budgets: $20 monthly with alerts (50% / 100% in Phase 01, $10 + $20 by Phase 09). Never remove them.
+- Hackathon convenience: bucket and table use `removalPolicy: DESTROY` (+ `autoDeleteObjects`). Never run
+  `cdk destroy` or delete stateful resources without the user's explicit confirmation.
+
+### IAM (least privilege)
+- Grant with CDK helpers scoped to the narrowest resource: `table.grantReadData` / `grantReadWriteData`,
+  `bucket.grantRead(fn, "rx-images/*")`, `bucket.grantReadWrite(fn, "audio/*")`, etc. No `*` actions.
+- Per-function permissions (only these):
+  | Lambda | Permissions |
+  |---|---|
+  | upload-url | `s3:PutObject` on `rx-images/*` (for presigning) |
+  | extract | `s3:GetObject` on `rx-images/*`; `bedrock:InvokeModel` on the inference-profile ARN **and** `arn:aws:bedrock:*::foundation-model/*`; `bedrock:ApplyGuardrail` on the guardrail ARN |
+  | match-price | DynamoDB read (catalog) + `PutItem` (scan record) |
+  | speak | `polly:SynthesizeSpeech`, `translate:TranslateText`, `s3:PutObject/GetObject` on `audio/*` |
+  | kendras | DynamoDB read only |
+  | etl-loader | `s3:GetObject` on `raw-data/*`, DynamoDB `BatchWriteItem` |
+- API Gateway invokes the state machine with `states:StartSyncExecution` on that one state machine only.
+- Never create IAM users or long-lived access keys from code. Never ask for, print, or store credentials.
+
+### Compute (Lambda)
+- All functions go through `makeFn()` in `infra/lib/lambda-defaults.ts`: `NodejsFunction`, `NODEJS_22_X`,
+  `ARM_64`, 512 MB / 15 s (extract: 1024 MB / 25 s), X-Ray `ACTIVE`, log retention 1 week,
+  esbuild `{ minify, sourceMap, format: ESM, target: 'node22' }`, `depsLockFilePath` → root `bun.lock`.
+- Create AWS SDK clients **once at module scope** (outside the handler) for warm-start reuse.
+- Config only via env vars from CDK (see table below). No hardcoded ARNs, bucket names or account IDs.
+- Every handler is wrapped with Powertools logger/metrics/tracer from `functions/src/lib/powertools.ts`.
+
+### API Gateway
+- REST API `dawa-saathi-api`, stage `v1`, throttling **5 rps / burst 10**, tracing + metrics on.
+- Routes: `POST /uploads`, `POST /scans` (→ Step Functions `StartSyncExecution`), `GET /kendras`, `GET /health`.
+- CORS origins come from CDK context `allowedOrigins` (localhost + Amplify URL). Never `*` in production.
+- Error shape everywhere: `{ "error": { "code", "message" } }` with codes
+  `BAD_REQUEST | NOT_FOUND | THROTTLED | UNREADABLE_IMAGE | INTERNAL` (see `docs/API_CONTRACT.md`).
+
+### Step Functions
+- `StateMachineType.EXPRESS`, invoked synchronously; logging ALL + tracing on.
+- Whole scan must finish **< 29 s** (API Gateway integration limit) — keep Lambda timeouts and retries within that.
+- Retries: extract ×2 (backoff 2 s) on `Lambda.ServiceException`/throttling, `UnreadableImageError` → Fail
+  `UNREADABLE_IMAGE`; match-price ×2; speak ×1 then Catch → return result without audio (never fail the scan for audio).
+
+### Bedrock (AI reads, database decides)
+- Use the **Converse API** with the **inference profile ID** from `BEDROCK_MODEL_ID` (not a base model ID).
+- Force a tool schema for structured output, `temperature: 0`, `maxTokens ≤ 1500`, validate with zod, retry once on zod failure.
+- **Every** Bedrock call carries `guardrailConfig` (`GUARDRAIL_ID` / `GUARDRAIL_VERSION`). Guardrail
+  `dawa-saathi-guardrail` denies the MedicalAdvice topic and ANONYMIZEs NAME / PHONE / EMAIL.
+- The model only extracts; generics come from DynamoDB by exact saltKey. Never let the model name a substitute.
+- Images sent to Bedrock: ≤ 1 MB, long edge ≤ 1568 px.
+
+### Data (S3 + DynamoDB)
+- One S3 bucket: `BLOCK_ALL` public access, SSE-S3, `enforceSSL`. Prefixes: `rx-images/` and `audio/` expire
+  after **1 day**, `raw-data/` kept. Browser access only via pre-signed URLs (PUT 5 min, GET 1 h).
+- One DynamoDB table `DawaSaathiTable`: on-demand, `PK`/`SK`, GSI1 (salt lookup), GSI2 (PIN prefix), TTL attr `ttl`.
+  Scan records set `ttl = now + 30 days`. Use only the access patterns in `docs/DATA_MODEL.md`; no `Scan` operations
+  in request paths (the ETL may batch-write).
+- Polly: neural `Kajal` (hi-IN), fallback standard `Aditi`. Translate only text without numbers; insert rupee figures after.
+
+### Observability & privacy
+- Logs contain ids, counts and timings only — **never** prescription text, medicine lists tied to a person, names,
+  phone numbers or image contents.
+- Custom metrics (namespace `DawaSaathi`): `ScanCompleted`, `MonthlySavingRupees`, `MatchRate`.
+- Dashboard `DawaSaathi-Impact` + SNS email alarms: API 5XX > 5 / 5 min, state machine ExecutionsFailed > 3 / 5 min.
+
+### Working with AWS from an agent
+- Run `bunx cdk synth` (and `bun test`) before any deploy; show the user `cdk diff` and ask before `cdk deploy`.
+- Read-only `aws` CLI calls (describe/list/get, logs) are fine; any create/update/delete outside CDK needs user approval.
+
 ## Tech stack
 | Layer | Choice |
 |---|---|
