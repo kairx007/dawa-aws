@@ -1,0 +1,8 @@
+{
+  "name": "dawa-saathi",
+  "private": true,
+  "workspaces": ["shared", "functions", "infra", "web"],
+  "scripts": {
+    "test": "bun test"
+  }
+}

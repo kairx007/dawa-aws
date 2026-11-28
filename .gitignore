@@ -1,0 +1,10 @@
+node_modules/
+cdk.out/
+.next/
+out/
+.env*
+*.log
+data/raw/*.pdf
+.DS_Store
+*.tsbuildinfo
+!.env.example
