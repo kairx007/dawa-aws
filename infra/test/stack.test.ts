@@ -7,7 +7,7 @@ describe("DawaSaathiStack", () => {
   it("synthesizes", () => {
     const app = new App();
     const stack = new DawaSaathiStack(app, "TestStack", {
-      env: { account: "123456789012", region: "ap-south-1" },
+      env: { account: "123456789012", region: "ap-southeast-2" },
     });
     const template = Template.fromStack(stack).toJSON();
     expect(typeof template).toBe("object");

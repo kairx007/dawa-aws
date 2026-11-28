@@ -1,7 +1,7 @@
 # Phase 01 — Infra foundation (CDK)  (2 h)
 
 ## Goal
-One CDK stack `DawaSaathiStack` in ap-south-1 that creates the bucket, table, REST API
+One CDK stack `DawaSaathiStack` in ap-southeast-2 that creates the bucket, table, REST API
 skeleton, a health route, budgets, and shared Lambda defaults. Deployed with `cdk deploy`.
 
 ## Prerequisites
@@ -64,7 +64,7 @@ const cors = () => ({ 'Access-Control-Allow-Origin': process.env.ALLOWED_ORIGIN 
 ## Commands
 ```bash
 cd infra
-bunx cdk bootstrap aws://<ACCOUNT_ID>/ap-south-1
+bunx cdk bootstrap aws://<ACCOUNT_ID>/ap-southeast-2
 bunx cdk deploy -c alertEmail=you@example.com -c allowedOrigins='["http://localhost:3000"]'
 curl "$API_URL/health"
 ```
@@ -72,7 +72,7 @@ curl "$API_URL/health"
 ## Prompt for your AI coding agent
 ```
 Read CLAUDE.md and docs/DATA_MODEL.md. Implement Phase 01 exactly as specified in
-docs/phases/PHASE_01_INFRA_FOUNDATION.md: CDK stack DawaSaathiStack (ap-south-1) with the S3
+docs/phases/PHASE_01_INFRA_FOUNDATION.md: CDK stack DawaSaathiStack (ap-southeast-2) with the S3
 bucket (lifecycle 1 day on rx-images/ and audio/, block public access, CORS for PUT), the
 DynamoDB single table with PK/SK, GSI1, GSI2, TTL 'ttl', on-demand billing, a REST API with
 stage v1, throttling 5 rps / burst 10, CORS, a GET /health Lambda, a reusable makeFn helper
@@ -90,5 +90,5 @@ Use depsLockFilePath pointing at the root bun.lock. Run `bunx cdk synth` and fix
 - [ ] `git commit -m "phase 01: infra foundation"`.
 
 ## Pitfalls
-- Forgetting `cdk bootstrap` in ap-south-1 → deploy fails with "SSM parameter /cdk-bootstrap not found".
+- Forgetting `cdk bootstrap` in ap-southeast-2 → deploy fails with "SSM parameter /cdk-bootstrap not found".
 - `autoDeleteObjects` adds a custom-resource Lambda — that's fine.

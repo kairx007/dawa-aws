@@ -1,6 +1,6 @@
 # Dawa Saathi — API contract (stage `v1`)
 
-Base URL: `https://<api-id>.execute-api.ap-south-1.amazonaws.com/v1`
+Base URL: `https://<api-id>.execute-api.ap-southeast-2.amazonaws.com/v1`
 All requests/responses are JSON (`Content-Type: application/json`), except the S3 PUT.
 All responses include CORS headers for `ALLOWED_ORIGIN`.
 Error shape (every endpoint): `{ "error": { "code": "BAD_REQUEST" | "NOT_FOUND" | "THROTTLED" | "UNREADABLE_IMAGE" | "INTERNAL", "message": "..." } }`

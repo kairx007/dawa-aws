@@ -10,7 +10,7 @@ None.
 ## A. Accounts (do by hand — an AI agent cannot do these for you)
 1. **AWS Builder Center**: create profile + alias, complete **student verification (SheerID)**.
 2. **Techfest**: register team on techfest.org, note the Team ID. Only the team leader submits.
-3. **AWS account** (free plan, sign in with the same Builder ID). Region: **ap-south-1 (Mumbai)**.
+3. **AWS account** (free plan, sign in with the same Builder ID). Region: **ap-southeast-2 (Sydney)** — this account (new AWS experience) is locked to one Region.
 4. **Bedrock model access** (console → Bedrock → Model access):
    - Request access to an **Anthropic Claude vision-capable model** (fill the one-time Anthropic use-case form).
    - Also enable an **Amazon Nova** vision model as a fallback.
@@ -27,11 +27,11 @@ bun --version                          # 1.x
 bunx cdk --version                     # CDK v2 via bunx, no global install needed
 aws configure sso          # or: aws configure  (IAM user access key) — you type the secrets, not the AI
 aws sts get-caller-identity
-aws configure set region ap-south-1
+aws configure set region ap-southeast-2
 ```
 Quick Bedrock smoke test (replace MODEL_ID):
 ```bash
-aws bedrock-runtime converse --region ap-south-1 \
+aws bedrock-runtime converse --region ap-southeast-2 \
   --model-id "$BEDROCK_MODEL_ID" \
   --messages '[{"role":"user","content":[{"text":"Reply with OK"}]}]'
 ```
