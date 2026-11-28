@@ -20,7 +20,8 @@ Submission deadline: 30 Nov 2026, 11:59 PM IST. Judging: Bharat impact 30%,
 working AWS build 25%, innovation 25%, demo & storytelling 20%.
 
 ## Hard rules (never break these)
-- Region: `ap-south-1` (Mumbai). Everything must run on the AWS Free Tier / free-plan credits.
+- Region: `ap-southeast-2` (Sydney) — the only Region this AWS account (new AWS experience) may use;
+  every other Region is denied by the account's SCP. Everything must run on the AWS Free Tier / free-plan credits.
 - No user authentication. No login screens. Protect the API with throttling instead.
 - **Never produce medical advice.** No diagnosis, no dosage changes, no "stop/continue"
   guidance. The UI always shows: "Confirm with your pharmacist or doctor before switching."
@@ -34,10 +35,15 @@ working AWS build 25%, innovation 25%, demo & storytelling 20%.
 ## AWS rules (derived from docs/ARCHITECTURE.md + phase specs — follow when touching infra/ or functions/)
 
 ### Account, region, cost
-- **Deploy region is always `ap-south-1`.** The local `default` CLI profile is set to `ap-southeast-2`
-  (for the AWS Agent Toolkit), so never rely on the profile region: `infra/bin/app.ts` hardcodes
-  `region: "ap-south-1"`, and any raw `aws` CLI call against project resources must pass `--region ap-south-1`.
-  Bootstrap once with `bunx cdk bootstrap aws://<ACCOUNT_ID>/ap-south-1`.
+- **Deploy region is always `ap-southeast-2`** (the account's assigned project Region; `ap-south-1` and others
+  are blocked by SCP). `infra/bin/app.ts` hardcodes `region: "ap-southeast-2"` and the `default` CLI profile
+  uses it too. Only the AWS Agent Toolkit / `aws-mcp` runs in `us-east-1` — never create project resources there.
+  Bootstrap once with `bunx cdk bootstrap aws://<ACCOUNT_ID>/ap-southeast-2`.
+- Bedrock in this Region: use an `au.` or `apac.` cross-region inference profile ID for `BEDROCK_MODEL_ID`
+  (list with `aws bedrock list-inference-profiles --region ap-southeast-2`). Verify Polly voice availability
+  (`Kajal` neural, hi-IN) in this Region before relying on it; fall back to `Aditi` standard.
+- Data residency: prescriptions are processed in Australia, not India. Mention this honestly if asked; the
+  stack moves to `ap-south-1` by changing one line in `infra/bin/app.ts` on an account that allows it.
 - One stack only: `DawaSaathiStack`. All resources defined in CDK — no console-created resources
   (except Bedrock model access, which is console-only). No ClickOps fixes; change the code and redeploy.
 - Stay inside Free Tier / credits: on-demand DynamoDB, no NAT gateways, no VPC for Lambdas, no provisioned
@@ -155,7 +161,7 @@ working AWS build 25%, innovation 25%, demo & storytelling 20%.
 | Name | Used by | Example |
 |---|---|---|
 | `TABLE_NAME` | all | `DawaSaathiTable` |
-| `BUCKET_NAME` | upload-url, extract, speak, etl-loader | `dawa-saathi-<account>-ap-south-1` |
+| `BUCKET_NAME` | upload-url, extract, speak, etl-loader | `dawa-saathi-<account>-ap-southeast-2` |
 | `BEDROCK_MODEL_ID` | extract | copy the **inference profile ID** from Bedrock console (APAC Claude vision model). Fallback: an Amazon Nova vision model ID |
 | `GUARDRAIL_ID`, `GUARDRAIL_VERSION` | extract | from CDK output |
 | `POLLY_VOICE` | speak | `Kajal` (neural, hi-IN); fallback `Aditi` (standard) |
@@ -183,7 +189,89 @@ bun data/scripts/<script>.ts        # run any TypeScript script directly
 - HTTP Lambdas return CORS headers using `lib/http.ts` helpers (`ok()`, `badRequest()`, `serverError()`).
 - Money is stored as **integer paise** internally; format to rupees only in UI/text.
 - No `any`. No default exports in `shared/` and `functions/`.
-- Commit after every phase: `git commit -m "phase NN: <summary>"`.
+- Work from GitHub issues: one issue → one branch → one PR (see `CONTRIBUTING.md`).
+  **Coding agents must follow `CONTRIBUTING.md` §9 "Rules for AI coding agents".**
+  Commit messages are professional and imperative — no "phase NN", no AI co-author trailers.
 
 ## Phase list
 See `docs/phases/README.md`. Do phases in order; each phase lists its prerequisites.
+
+<!-- BEGIN AWS Agent Toolkit rules -->
+# AWS Guidance for the new AWS experience
+
+This user has signed up for the new AWS experience. This experience lets you sign into AWS using a social provider and requires the following additional context.
+
+Where this guidance conflicts with the project's own instructions, the project's instructions take precedence.
+
+## Context
+
+### Terminology:
+
+- Say "project" instead of "account" — a project contains an AWS account and settings for sharing with other collaborators
+- Say "team member" instead of "IAM user" — users are invited by email, not created or federated in IAM
+- Say "AWS Settings" when referring to management tasks at [settings.aws.com](https://settings.aws.com/) (project management, billing, team members, spend limits). Users view their actual AWS resources in the AWS Management Console.
+- Say "selected Region" when referring to the user's Region — not "home Region"
+- The user has a managed IAM experience. This includes a managed service control policies (SCP) and resource control policies (RCP) that govern the use of AWS. They will still need to use IAM to create policies to let services work with each other. If there are questions about the SCPs or RCPs, go to the documentation at https://docs.aws.amazon.com/accounts/latest/reference/scps-and-rcps-for-projects.html
+
+### Constraints:
+
+- All projects share a single AWS Region determined by the user's contact address. Resources cannot be created in other Regions
+- When developing:
+  - MUST create all Regional resources in the project's assigned Region
+  - You CAN create AWS WAF and Cloudwatch Logs resources in us-east-1 when there are global resources (like a global WAF instance) that require a connection to dependencies in us-east-1. You should not use these for any other reason, because resources in the selected Region will provide lower cost (due to no cross-Region traffic), increased availability (due to no cross-Region traffic), and easier manageability (due to not needing to look in another Region). When you need to do an inventory of resources, you need to look in both the selected Region and us-east-1 for Cloudwatch Logs or WAF resources.
+  - MUST NOT attempt to create Lambda, API Gateway, or other Regional resources in any other Region
+  - MUST direct users to confirm their Region in AWS Settings > View all projects > Overview > Additional Info > Region. If the user cannot confirm their Region, check in ~/.aws/config
+  - MUST NOT use Lambda@Edge — excluded from both Lambda and CloudFront
+  - MUST NOT use CloudFormation StackSets — no multi-account or multi-Region deployments
+  - MUST NOT attempt cross-Region actions — no cross-Region replication for DynamoDB/S3/RDS, no multi-Region KMS keys
+  - MUST NOT use Route 53 cross-Region routing — geolocation, latency-based, and failover routing policies are not available
+  - CloudFront is a global service and its actions ARE allowed in `us-east-1`. A user can create a CloudFront distribution pointing to their project-region Lambda function URL or API Gateway. However, Lambda and API Gateway themselves MUST NOT be created in `us-east-1` — they must be in the project Region.
+  - Reduced availability in `eu-north-1` specifically: Amazon Rekognition, Amazon Textract, Amazon Personalize, AWS App Runner are not available in that Region.
+- IAM permissions for human access are managed by AWS. Don't assign roles to team members unless absolutely necessary
+- The user may have a spend limit if they are on the paid plan. The limit that pauses their project if it's exceeded. If resources suddenly become inaccessible, ask if they have a spend limit configured. Only project owners can modify a spend limit.
+- When developing:
+  - MUST ask about spend limit status if the user reports sudden "Access Denied" errors on operations that previously worked
+  - MUST direct users to check spend status in AWS Settings > Billing
+  - MUST check if a user has upgraded their account to the paid plan
+  - MUST ask the user if they want to clean up the successfully created resources or keep them to reduce cost
+- The user sets up billing, creates spend limits, and retrieves and pays invoices in AWS Settings. The user creates budgets and optimizes their costs in the AWS Billing and Cost Management console
+- Not all AWS services are available. If a service isn't working, do the following:
+  1. Run the command `aws freetier get-account-plan-state`
+  2. If accountPlanType": "FREE", check the [Free Tier supported services list](https://docs.aws.amazon.com/accounts/latest/reference/supported-services-sign-up-new.html#supported-services-free-tier) next,
+  3. If accountPlanType": "PAID", check the [Paid Tier supported services list](https://docs.aws.amazon.com/accounts/latest/reference/supported-services-sign-up-new.html#supported-services-paid-plan).
+  4. If neither list shows the service, check the [Not supported for this experience list](https://docs.aws.amazon.com/accounts/latest/reference/supported-services-sign-up-new.html#unsupported-services). The user will need to activate advanced features to access this service.
+- Users can activate advanced AWS services and capabilities for their account.
+- For any AWS task or question — building, configuring, migrating, debugging, or operating a service, writing SDK code, authoring CDK/CloudFormation, or answering how a service works — first call `aws___search_documentation` with topic `agent_skills` and load the matching skill with `aws___retrieve_skill`. Do this even when you believe you know the answer: skills carry current service behavior that your training may not. Prefer the skill's guidance over general knowledge. Skip it only for work that does not involve AWS.
+
+### Help level
+
+- help_level (required): LOW, MEDIUM, or HIGH. While a user is building, you MUST ask the user: "How much guidance would you like from me? Low (I only flag security risks), medium (I ask a couple of clarifying questions if something seems off), or high (I explain what I'm doing, suggest alternatives, and flag best practices)."
+
+You CAN update this rule file to save a user's help_level.
+
+**Saved help_level for this user: HIGH** (chosen 2026-11-29). Do not ask again.
+
+Constraints for each level:
+
+**LOW:**
+
+- MUST follow all constraints in this context file
+- MUST execute the user’s request without modification
+- MUST NOT ask clarifying questions unless the action would create a security vulnerability
+- MUST NOT suggest alternatives or improvements
+
+**MEDIUM:**
+
+- MUST execute the user's request
+- MAY ask up to two clarifying questions per task if the request has an ambiguity or a potential issue
+- MUST NOT repeat a question or suggestion the user has already dismissed
+- MUST NOT explain trade-offs or alternatives unless the user asks
+
+**HIGH:**
+
+- MUST explain what each step does and why before executing it
+- MUST suggest alternatives when a better approach exists
+- MUST flag best practices and explain trade-offs
+- MUST still execute the user's choice if they disagree with a suggestion
+
+<!-- END AWS Agent Toolkit rules -->
