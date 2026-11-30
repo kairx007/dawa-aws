@@ -115,6 +115,25 @@ describe("DawaSaathiStack", () => {
     expect(outputs.some((o) => o.startsWith("ApiUrl") || o === "ApiUrl")).toBe(true);
   });
 
+  it("etl-loader: 1024 MB / 5 min, BatchWriteItem only, reads raw-data/* only", () => {
+    t.hasResourceProperties("AWS::Lambda::Function", { MemorySize: 1024, Timeout: 300, Runtime: "nodejs22.x" });
+    const policies = Object.values(t.findResources("AWS::IAM::Policy")).map((p) => JSON.stringify(p));
+    const etl = policies.find((p) => p.includes("dynamodb:BatchWriteItem"));
+    expect(etl).toBeDefined();
+    expect(etl).not.toContain("dynamodb:PutItem");
+    expect(etl).not.toContain("dynamodb:DeleteItem");
+    expect(etl).toContain("/raw-data/*");
+    expect(etl).not.toContain("s3:PutObject");
+  });
+
+  it("weekly schedule Sunday 03:00 Asia/Kolkata invokes etl-loader", () => {
+    t.hasResourceProperties("AWS::Scheduler::Schedule", {
+      ScheduleExpression: "cron(0 3 ? * SUN *)",
+      ScheduleExpressionTimezone: "Asia/Kolkata",
+      State: "ENABLED",
+    });
+  });
+
   it("accepts allowedOrigins as a JSON string from the CLI", () => {
     const t2 = synth({ allowedOrigins: '["https://example.amplifyapp.com"]' });
     t2.hasResourceProperties("AWS::Lambda::Function", {
