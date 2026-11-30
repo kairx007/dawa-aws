@@ -32,13 +32,13 @@
 
 \color{ink}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{4pt}
+\setlength{\parskip}{3pt}
 \setlist{itemsep=1pt,topsep=2pt,leftmargin=14pt}
 \renewcommand{\arraystretch}{1.25}
 
-\titleformat{\section}{\large\bfseries\color{brandDark}}{}{0pt}{}[\vspace{-2pt}{\color{line}\rule{\linewidth}{0.6pt}}]
+\titleformat{\section}{\large\bfseries\color{brandDark}}{}{0pt}{}[\vspace{-6pt}{\color{line}\rule{\linewidth}{0.6pt}}\vspace{-3pt}]
 \titleformat{\subsection}{\normalsize\bfseries\color{brand}}{}{0pt}{}
-\titlespacing*{\section}{0pt}{10pt}{4pt}
+\titlespacing*{\section}{0pt}{7pt}{1pt}
 \titlespacing*{\subsection}{0pt}{6pt}{2pt}
 
 \pagestyle{fancy}
@@ -63,17 +63,17 @@
       {\fontsize{24}{26}\selectfont\bfseries Dawa Saathi \normalfont\large\ \ — \ #1};
     \node[anchor=north west,text=white!85!brand,inner sep=0] at ([xshift=18mm,yshift=-19mm]current page.north west)
       {\small #2};
-  \end{tikzpicture}\par\vspace*{19mm}}
+  \end{tikzpicture}\par\vspace*{14mm}}
 
-\newcommand{\teamline}{\small\color{muted}Team: \textbf{[Team name]} \ · \ Team ID: \textbf{[Techfest ID]} \ · \
+\newcommand{\teamline}{\small\color{muted}Team: \textbf{Team Kairx} \ · \ Team ID: \textbf{TM-F994E39DF7C} \ · \
   Live: \href{https://dawasaathi.kairx.dev}{\color{brand}dawasaathi.kairx.dev} \ · \
   Code: \href{https://github.com/kairx007/dawa-aws}{\color{brand}github.com/kairx007/dawa-aws}\par\color{ink}}
 
 % Three phone screenshots side by side
 \newcommand{\phones}[1]{%
   \begin{figure}[H]\centering\setlength{\fboxsep}{0pt}\setlength{\fboxrule}{0.4pt}%
-  \fbox{\includegraphics[height=7.2cm]{figures/ui-home.png}}\hspace{6mm}%
-  \fbox{\includegraphics[height=7.2cm]{figures/ui-results.png}}\hspace{6mm}%
-  \fbox{\includegraphics[height=7.2cm]{figures/ui-confirm.png}}
+  \fbox{\includegraphics[height=5.3cm]{figures/ui-home.png}}\hspace{6mm}%
+  \fbox{\includegraphics[height=5.3cm]{figures/ui-results.png}}\hspace{6mm}%
+  \fbox{\includegraphics[height=5.3cm]{figures/ui-confirm.png}}
   \caption*{\footnotesize\color{muted}#1}\end{figure}}
 \usepackage{caption}
