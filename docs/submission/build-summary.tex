@@ -7,7 +7,7 @@
 
 \section{At a glance}
 \begin{center}
-\keyfact{16}{AWS services in one CDK stack}\hfill
+\keyfact{15}{AWS services live, in one CDK stack}\hfill
 \keyfact{8}{Lambda functions, least-privilege IAM}\hfill
 \keyfact{6.6\,s}{live photo $\rightarrow$ full result}\hfill
 \keyfact{230}{automated tests}
@@ -22,11 +22,11 @@
 API Gateway (REST) & \texttt{/uploads}, \texttt{/scans}, \texttt{/kendras}, \texttt{/health}; 5 req/s throttling instead of login; CORS \\
 AWS Lambda (Node.js 22, ARM64) & 8 functions: upload-url, kendras, scan-start, extract, match-price, speak, etl-loader, health \\
 Step Functions Express & Synchronous scan pipeline (extract $\rightarrow$ match-price $\rightarrow$ speak) with retries; unreadable photo $\rightarrow$ HTTP 422 \\
-Amazon Bedrock + Guardrails & Claude vision via the Converse API with a forced tool schema; the Guardrail blocks medical advice and masks names and phones \\
+Amazon Bedrock + Guardrails & \emph{Implemented; enabled after the account upgrade.} Claude vision via the Converse API with a forced tool schema; the Guardrail blocks medical advice and masks names and phones \\
 Amazon Polly & Hindi neural voice (Kajal) reads the saving \\
 Amazon S3 & Private bucket; photos and audio auto-delete after 1 day; direct browser upload with presigned URLs \\
 Amazon DynamoDB & Single on-demand table: generics by saltKey, brands, Kendras by PIN (GSI), scans with a 30-day TTL \\
-EventBridge Scheduler & Weekly refresh of the PMBJP and Kendra catalogue \\
+EventBridge Scheduler & Weekly reload of the PMBJP and Kendra catalogue from S3 \\
 Amplify Hosting & Next.js PWA on a custom domain with a managed TLS certificate (ACM) \\
 SSM Parameter Store & Encrypted secret for the fallback vision provider \\
 IAM · CloudWatch · X-Ray & One role per function; logs without personal data; custom metrics (scans, savings, match rate); tracing \\
@@ -52,7 +52,7 @@ has least-privilege IAM, the bucket is private, and a pharmacist disclaimer appe
 {\footnotesize
 \begin{tabularx}{\linewidth}{>{\bfseries}p{4.1cm}X}
 \toprule
-Photo scan & 200 in \textbf{6.6\,s}; 4/4 medicines matched to the exact generic \\
+Photo scan (test prescription) & 200 in \textbf{6.6\,s}; 4/4 medicines matched to the exact generic \\
 Unreadable photo & 422 \texttt{UNREADABLE\_IMAGE} \\
 Kendras & exact PIN match, nearest-PIN fallback \\
 Web (Lighthouse mobile) & Performance 89--90 · Accessibility 100 · Best Practices 100 \\
@@ -65,6 +65,6 @@ Web (Lighthouse mobile) & Performance 89--90 · Accessibility 100 · Best Practi
 \includegraphics[width=0.86\textheight,angle=90]{figures/target-design.png}
 \caption*{\footnotesize\color{muted}Deployed in ap-southeast-2 (the account's only allowed Region). On the current Free plan the live
 stack uses hand-written language templates instead of Amazon Translate and a fallback vision provider while Bedrock is unavailable,
-and the web app is published to Amplify by script.}
+the web app is published to Amplify by script, and the impact dashboard is not built yet.}
 \end{figure}
 \end{document}

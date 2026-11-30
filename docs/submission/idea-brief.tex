@@ -34,7 +34,7 @@ the monthly and yearly saving, a spoken Hindi summary and the nearest Kendras.
 
 \textbf{Core idea: AI reads, the database decides.} The model only transcribes. Each medicine becomes a canonical
 \textbf{saltKey} (e.g.\ \texttt{glimepiride:1+metformin:500\#tab\#mr}), and a generic is shown \emph{only} on an exact match in the
-official PMBJP catalogue. Release type and form come from tested rules, not from the model's guess.
+official PMBJP catalogue. Release type and form are taken from the written text by tested rules whenever it states them.
 
 \phones{Live app (Hindi UI): home, results, confirm step. Figures are sample data from demo mode.}
 
@@ -52,9 +52,8 @@ official PMBJP catalogue. Release type and form come from tested rules, not from
 \end{itemize}
 
 \section{Innovation}
-Generative AI is used only for reading, and deterministic, unit-tested rules make every health or money decision. The
-voice-first Hindi summary has amounts formatted by code. Bedrock (Claude vision + Guardrails) sits behind a swappable provider
-interface, and the whole system is serverless on AWS, costing almost nothing when idle.
+AI only reads; tested rules make every health and money decision. Hindi voice summary with code-formatted amounts. Bedrock
+(Claude + Guardrails) behind a swappable provider (the live demo runs a fallback). Serverless, near-zero idle cost.
 
 \callout{\textbf{Live:} \href{https://dawasaathi.kairx.dev}{dawasaathi.kairx.dev} · \textbf{Demo:}
 \href{https://dawasaathi.kairx.dev/?demo=1}{dawasaathi.kairx.dev/?demo=1}. \textbf{Next:} load sourced brand prices,
