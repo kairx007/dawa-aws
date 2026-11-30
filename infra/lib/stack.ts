@@ -25,7 +25,7 @@ export class DawaSaathiStack extends Stack {
       ALLOWED_ORIGIN: config.allowedOrigins[0] ?? "http://localhost:3000",
     };
 
-    const api = new Api(this, "Api", { allowedOrigins: config.allowedOrigins, commonEnv });
+    const api = new Api(this, "Api", { allowedOrigins: config.allowedOrigins, commonEnv, bucket: data.bucket, table: data.table });
     new DataPipeline(this, "DataPipeline", { bucket: data.bucket, table: data.table, commonEnv });
     const extract = new Extract(this, "Extract", { bucket: data.bucket, commonEnv, config: config.extract });
     const matchPrice = new MatchPrice(this, "MatchPrice", { table: data.table, commonEnv });
