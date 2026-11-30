@@ -7,7 +7,7 @@ and yearly saving, a spoken Hindi summary, and the nearest Jan Aushadhi Kendras.
 
 **Live:** https://dawasaathi.kairx.dev · **Demo with sample data:** https://dawasaathi.kairx.dev/?demo=1
 
-**Submission documents:** [Idea Brief](docs/submission/idea-brief.pdf) · [Build Summary](docs/submission/build-summary.pdf)
+**Submission documents:** [Combined PDF](docs/submission/dawa-saathi-submission.pdf) · [Idea Brief](docs/submission/idea-brief.pdf) · [Build Summary](docs/submission/build-summary.pdf)
 (LaTeX sources in `docs/submission/`, build with `tectonic -X compile <file>.tex`) ·
 [Demo video script](docs/submission/demo-video-script.md)
 
