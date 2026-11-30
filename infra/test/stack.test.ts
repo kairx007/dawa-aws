@@ -227,6 +227,22 @@ describe("DawaSaathiStack", () => {
     expect(policies.some((p) => p.includes("translate:"))).toBe(false);
   });
 
+  it("upload-url: only s3:PutObject on rx-images/*", () => {
+    t.hasResourceProperties("AWS::ApiGateway::Resource", { PathPart: "uploads" });
+    const policies = Object.values(t.findResources("AWS::IAM::Policy")).map((p) => JSON.stringify(p));
+    const upload = policies.find((p) => p.includes("s3:PutObject") && p.includes("/rx-images/*") && !p.includes("s3:GetObject"));
+    expect(upload).toBeDefined();
+    for (const forbidden of ["s3:PutObjectTagging", "s3:PutObjectRetention", "s3:DeleteObject", "dynamodb:"]) expect(upload).not.toContain(forbidden);
+  });
+
+  it("kendras: GET route, Query only", () => {
+    t.hasResourceProperties("AWS::ApiGateway::Resource", { PathPart: "kendras" });
+    t.hasResourceProperties("AWS::ApiGateway::Method", { HttpMethod: "GET" });
+    const policies = Object.values(t.findResources("AWS::IAM::Policy")).map((p) => JSON.stringify(p));
+    const readOnly = policies.filter((p) => p.includes("dynamodb:Query") && !p.includes("dynamodb:PutItem") && !p.includes("BatchWriteItem"));
+    expect(readOnly.length).toBeGreaterThanOrEqual(1);
+  });
+
   it("rejects a base Bedrock model ID", () => {
     expect(() => synth({ bedrockModelId: "anthropic.claude-sonnet-5-5" })).toThrow(/inference profile/);
   });

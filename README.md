@@ -26,6 +26,16 @@ Pipeline (`infra/lib/workflow.ts`): `HasItems?` → (confirmed items) or extract
 Timeouts: state machine 27 s, scan-start 28 s (API Gateway's limit is 29 s). Logging is level ALL
 **without execution data**, because payloads contain medicine lists.
 
+### Request validation lives in the Lambdas (zod), not API Gateway validators
+API Gateway request validators answer with their own `{"message": ...}` body and no CORS headers, so a
+browser cannot read the error. Every HTTP Lambda validates with the shared zod schemas and returns our
+`{ "error": { "code", "message" } }` shape with CORS.
+
+### Browser uploads: presigned PUT without checksums
+`POST /v1/uploads` signs a 5-minute PUT for `rx-images/<uuid>.<ext>`. The signing S3 client uses
+`requestChecksumCalculation: "WHEN_REQUIRED"`; otherwise SDK v3 adds a CRC32 checksum that a plain
+browser `PUT` does not send, and S3 rejects it.
+
 ### Extraction provider: Bedrock (default) or Groq
 See `CLAUDE.md` → "Extraction providers". The AWS Free plan currently blocks Bedrock, Textract and
 Translate, so the stack is deployed with `-c extractProvider=groq`.
