@@ -16,8 +16,8 @@ export class DawaSaathiStack extends Stack {
     const config = readConfig(this.node);
 
     // The Amplify URL is always allowed, so one deploy wires hosting and CORS together.
-    const hosting = new Hosting(this, "Hosting");
-    const allowedOrigins = [...config.allowedOrigins, hosting.url];
+    const hosting = new Hosting(this, "Hosting", { customDomain: config.customDomain });
+    const allowedOrigins = [...config.allowedOrigins, hosting.url, ...(hosting.customUrl ? [hosting.customUrl] : [])];
 
     const data = new Data(this, "Data", { allowedOrigins });
 
