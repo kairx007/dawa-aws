@@ -34,13 +34,14 @@ export class Hosting extends Construct {
 
     if (props.customDomain) {
       // "dawasaathi.kairx.dev" → domain "kairx.dev", prefix "dawasaathi". Only that subdomain is attached;
-      // the apex and other subdomains are untouched. Amplify-managed (ACM) certificate.
+      // the apex and other subdomains are untouched.
       const [prefix, ...rest] = props.customDomain.split(".");
       const domain = new amplify.CfnDomain(this, "CustomDomain", {
         appId: app.attrAppId,
         domainName: rest.join("."),
         enableAutoSubDomain: false,
-        certificateSettings: { certificateType: "AMPLIFY_MANAGED" },
+        // No certificateSettings: omitting it gives the Amplify-managed certificate. Passing
+        // { certificateType: "AMPLIFY_MANAGED" } makes CloudFormation demand a custom cert ARN.
         subDomainSettings: [{ branchName: "main", prefix: prefix ?? "" }],
       });
       domain.addDependency(branch);
