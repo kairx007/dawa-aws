@@ -60,62 +60,6 @@ Web (Lighthouse mobile) & Performance 89--90 · Accessibility 100 · Best Practi
 \end{tabularx}}
 
 \clearpage
-\section{Cost: serverless vs.\ servers}
-Monthly cost of the \textbf{compute and API layer} only, using AWS list prices for ap-southeast-2 from the AWS Price List API
-(30 Nov 2026, on-demand, before free-tier allowances). DynamoDB, S3, Polly, the vision model and data transfer are the same in both
-designs, so they are left out.
-
-\begin{center}
-{\small
-\begin{tabularx}{\linewidth}{>{\bfseries}l>{\raggedleft\arraybackslash}X>{\raggedleft\arraybackslash}X>{\raggedleft\arraybackslash}X}
-\toprule
-\rowcolor{brandLight} Scans per month & Serverless (as built) & 1 server, no redundancy & 2 servers + load balancer \\
-\midrule
-0 (idle)  & \textbf{\$0.00}   & \$17.40 & \$59.03 \\
-1,000     & \textbf{\$0.15}   & \$17.40 & \$59.03 \\
-10,000    & \textbf{\$1.45}   & \$17.40 & \$59.03 \\
-100,000   & \textbf{\$14.53}  & \$17.40 & \$59.03 \\
-1,000,000 & \$145.33          & not viable & \textbf{\$95.82} \\
-\bottomrule
-\end{tabularx}}
-\end{center}
-
-\begin{center}
-\begin{tikzpicture}[x=1cm,y=0.055cm]
-  \foreach \y/\l in {0/\$0,50/\$50,100/\$100,150/\$150} {\draw[line] (0,\y) -- (13,\y); \node[font=\tiny,color=muted,anchor=east] at (0,\y) {\l};}
-  \foreach \i/\lbl/\a/\b/\c in {0/idle/0/17.40/59.03, 1/1k/0.15/17.40/59.03, 2/10k/1.45/17.40/59.03, 3/100k/14.53/17.40/59.03, 4/1M/145.33/0/95.82} {
-    \pgfmathsetmacro\x{0.6+\i*2.55}
-    \fill[brand] (\x,0) rectangle ++(0.6,\a);
-    \fill[muted!45] (\x+0.65,0) rectangle ++(0.6,\b);
-    \fill[saffron] (\x+1.3,0) rectangle ++(0.6,\c);
-    \node[font=\scriptsize,anchor=north] at (\x+0.95,-1) {\lbl};
-  }
-  \node[font=\scriptsize,color=muted] at (6.5,-14) {scans per month};
-  \fill[brand] (8.3,158) rectangle ++(0.3,5); \node[font=\tiny,anchor=west] at (8.65,160.5) {serverless};
-  \fill[muted!45] (10.0,158) rectangle ++(0.3,5); \node[font=\tiny,anchor=west] at (10.35,160.5) {1 server};
-  \fill[saffron] (11.4,158) rectangle ++(0.3,5); \node[font=\tiny,anchor=west] at (11.75,160.5) {2 servers + ALB};
-\end{tikzpicture}
-\end{center}
-
-{\footnotesize
-\textbf{Assumptions.} Serverless per scan: 3 API Gateway REST calls (\$3.50/M), 6 Lambda invocations on ARM (\$0.20/M requests,
-\$0.0000133334/GB-s, $\approx$9.4 GB-s), 1 Step Functions Express execution (\$1.00/M, \$0.00001667/GB-s), so \textbf{\$0.000145 per scan}.
-Servers run 24/7 (730 h): t4g.small \$0.0212/h, t4g.medium \$0.0424/h, Application Load Balancer \$0.0252/h + \$0.008/LCU-h, 20\,GB gp3 each
-at \$0.096/GB-month. One server = 1$\times$ t4g.small; two servers = 2$\times$ t4g.small + ALB (2$\times$ t4g.medium at 1M scans).
-\par}
-
-\textbf{What this means.}
-\begin{itemize}
-  \item \textbf{Up to about 400,000 scans a month, serverless is cheaper}, and it costs \$0 when nobody is using it. That suits a free public
-        service that starts small and grows unevenly.
-  \item \textbf{At very high, steady volume (about 1M scans a month), always-on servers are cheaper on raw compute.} The serverless design can
-        then move hot paths to containers without changing the data model.
-  \item \textbf{Servers carry costs not priced here:} OS patching, scaling, monitoring and on-call time.
-  \item \textbf{Next optimisation:} the \texttt{scan-start} Lambda waits $\approx$7\,s for the workflow ($\approx$37\% of per-scan compute);
-        calling Step Functions directly from API Gateway would remove that cost.
-\end{itemize}
-
-\clearpage
 \section*{System design}
 \begin{figure}[H]\centering
 \includegraphics[width=0.86\textheight,angle=90]{figures/target-design.png}
