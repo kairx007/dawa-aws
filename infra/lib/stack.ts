@@ -4,6 +4,7 @@ import { Api } from "./api";
 import { readConfig } from "./config";
 import { Data } from "./data";
 import { DataPipeline } from "./data-pipeline";
+import { Extract } from "./extract";
 import { Observability } from "./observability";
 
 export class DawaSaathiStack extends Stack {
@@ -24,6 +25,7 @@ export class DawaSaathiStack extends Stack {
 
     new Api(this, "Api", { allowedOrigins: config.allowedOrigins, commonEnv });
     new DataPipeline(this, "DataPipeline", { bucket: data.bucket, table: data.table, commonEnv });
+    new Extract(this, "Extract", { bucket: data.bucket, commonEnv, config: config.extract });
     new Observability(this, "Observability", { alertEmail: config.alertEmail });
 
     new CfnOutput(this, "BucketName", { value: data.bucket.bucketName });

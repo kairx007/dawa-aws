@@ -134,6 +134,57 @@ describe("DawaSaathiStack", () => {
     });
   });
 
+  it("extract (bedrock default): guardrail, 1024 MB / 25 s, scoped Bedrock IAM", () => {
+    t.hasResourceProperties("AWS::Bedrock::Guardrail", {
+      Name: "dawa-saathi-guardrail",
+      TopicPolicyConfig: { TopicsConfig: [Match.objectLike({ Name: "MedicalAdvice", Type: "DENY" })] },
+      SensitiveInformationPolicyConfig: {
+        PiiEntitiesConfig: [
+          { Type: "NAME", Action: "ANONYMIZE" },
+          { Type: "PHONE", Action: "ANONYMIZE" },
+          { Type: "EMAIL", Action: "ANONYMIZE" },
+        ],
+      },
+    });
+    t.resourceCountIs("AWS::Bedrock::GuardrailVersion", 1);
+    t.hasResourceProperties("AWS::Lambda::Function", {
+      MemorySize: 1024,
+      Timeout: 25,
+      Environment: {
+        Variables: Match.objectLike({ EXTRACT_PROVIDER: "bedrock", BEDROCK_MODEL_ID: "au.anthropic.claude-sonnet-5-5" }),
+      },
+    });
+    const policy = Object.values(t.findResources("AWS::IAM::Policy"))
+      .map((p) => JSON.stringify(p))
+      .find((p) => p.includes("bedrock:InvokeModel"));
+    expect(policy).toContain("inference-profile/au.anthropic.claude-sonnet-5-5");
+    expect(policy).toContain("bedrock:ApplyGuardrail");
+    expect(policy).toContain("/rx-images/*");
+    expect(policy).not.toContain("ssm:GetParameter");
+  });
+
+  it("extract (groq): no guardrail, only the SSM key parameter", () => {
+    const g = synth({ extractProvider: "groq" });
+    g.resourceCountIs("AWS::Bedrock::Guardrail", 0);
+    g.hasResourceProperties("AWS::Lambda::Function", {
+      Environment: {
+        Variables: Match.objectLike({
+          EXTRACT_PROVIDER: "groq",
+          GROQ_MODEL_ID: "qwen/qwen3.8-27b",
+          GROQ_API_KEY_PARAM: "/dawa-saathi/groq-api-key",
+        }),
+      },
+    });
+    const policies = Object.values(g.findResources("AWS::IAM::Policy")).map((p) => JSON.stringify(p));
+    const policy = policies.find((p) => p.includes("ssm:GetParameter"));
+    expect(policy).toContain("parameter/dawa-saathi/groq-api-key");
+    expect(policies.some((p) => p.includes("bedrock:"))).toBe(false);
+  });
+
+  it("rejects a base Bedrock model ID", () => {
+    expect(() => synth({ bedrockModelId: "anthropic.claude-sonnet-5-5" })).toThrow(/inference profile/);
+  });
+
   it("accepts allowedOrigins as a JSON string from the CLI", () => {
     const t2 = synth({ allowedOrigins: '["https://example.amplifyapp.com"]' });
     t2.hasResourceProperties("AWS::Lambda::Function", {
