@@ -5,6 +5,12 @@ and yearly saving, a spoken Hindi summary, and the nearest Jan Aushadhi Kendras.
 
 > Confirm with your pharmacist or doctor before switching medicines.
 
+**Live:** https://dawasaathi.kairx.dev · **Demo with sample data:** https://dawasaathi.kairx.dev/?demo=1
+
+**Submission documents:** [Idea Brief](docs/submission/idea-brief.pdf) · [Build Summary](docs/submission/build-summary.pdf)
+(LaTeX sources in `docs/submission/`, build with `tectonic -X compile <file>.tex`) ·
+[Demo video script](docs/submission/demo-video-script.md)
+
 The full README (setup, demo, architecture diagram) is tracked in issue #47. Project rules for
 contributors and coding agents: [`CLAUDE.md`](CLAUDE.md), [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
