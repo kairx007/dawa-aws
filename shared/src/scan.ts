@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { ExtractedItemSchema } from "./extract.js";
+import { ExtractInputSchema, ExtractedItemSchema } from "./extract.js";
 
 export const DISCLAIMER = "Confirm with your pharmacist or doctor before switching medicines.";
 
@@ -27,7 +27,14 @@ export const MatchInputSchema = z.object({
 });
 export type MatchInput = z.infer<typeof MatchInputSchema>;
 
-export const ITEM_STATUSES = ["MATCHED", "NO_GENERIC", "BRAND_PRICE_UNKNOWN", "UNREADABLE"] as const;
+/** POST /scans body: photo flow `{ key, lang, pin? }` or confirmed-items flow `{ lang, pin?, items }`. */
+export const ScanRequestSchema = z.union([
+  MatchInputSchema.omit({ key: true }).strict(),
+  ExtractInputSchema.extend({ lang: z.enum(LANGS).default("hi") }).strict(),
+]);
+export type ScanRequest = z.infer<typeof ScanRequestSchema>;
+
+export const ITEM_STATUSES =["MATCHED", "NO_GENERIC", "BRAND_PRICE_UNKNOWN", "UNREADABLE"] as const;
 export type ItemStatus = (typeof ITEM_STATUSES)[number];
 
 export const ScanItemSchema = z.object({
