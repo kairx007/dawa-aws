@@ -45,6 +45,9 @@ export function makeFn(
       format: nodejs.OutputFormat.ESM,
       target: "node22",
       mainFields: ["module", "main"],
+      // Only the AWS SDK is provided by the Lambda runtime; @smithy/* must be bundled
+      // (the sdkV3ExcludeSmithyPackages flag would otherwise leave it out and break imports).
+      externalModules: ["@aws-sdk/*"],
       // CommonJS dependencies (Powertools tracer, X-Ray SDK) call require(); ESM needs a shim.
       banner:
         "import { createRequire } from 'module'; const require = createRequire(import.meta.url);",
