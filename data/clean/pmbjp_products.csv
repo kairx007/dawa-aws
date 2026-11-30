@@ -1,0 +1,1390 @@
+drug_code,generic_name,unit_size,mrp_rupees,group,salts,form,release
+1,Aceclofenac 100mg and Paracetamol 325mg Tablets,10's,10.32,Analgesic/Antipyretic/Anti-Inflammatory,aceclofenac:100;paracetamol:325,tab,ir
+2,Aceclofenac Tablets IP 100 mg,10's,8.25,Analgesic/Antipyretic/Anti-Inflammatory,aceclofenac:100,tab,ir
+3,Pregabalin Capsules IP 75 mg,10's,22.69,Central Nervous System (CNS),pregabalin:75,cap,ir
+5,Aspirin Gastro-resistant Tablets IP 150 mg,14's,5.16,Analgesic/Antipyretic/Anti-Inflammatory,aspirin:150,tab,dr
+6,"Chlorzoxazone 500mg, Diclofenac 50mg and Paracetamol 325mg Tablets",10's,25.78,Analgesic/Antipyretic/Anti-Inflammatory,chlorzoxazone:500;diclofenac:50;paracetamol:325,tab,ir
+8,Serratiopeptidase 10mg and Diclofenac Sodium 50mg Tablets,10's,15.88,Analgesic/Antipyretic/Anti-Inflammatory,serratiopeptidase:10;diclofenac:50,tab,ir
+9,Diclofenac Sodium Prolonged Release Tablets IP 100 mg,10's,12.47,Analgesic/Antipyretic/Anti-Inflammatory,diclofenac:100,tab,mr
+11,Diclofenac Gastro-Resistant Tablets IP 50 mg,10's,5.68,Analgesic/Antipyretic/Anti-Inflammatory,diclofenac:50,tab,dr
+12,Etoricoxib Tablets IP 120 mg,10's,35.63,Analgesic/Antipyretic/Anti-Inflammatory,etoricoxib:120,tab,ir
+13,Etoricoxib Tablets IP 90 mg,10's,31.97,Analgesic/Antipyretic/Anti-Inflammatory,etoricoxib:90,tab,ir
+14,Ibuprofen 400mg and Paracetamol 325mg Tablets IP,10's,8.25,Analgesic/Antipyretic/Anti-Inflammatory,ibuprofen:400;paracetamol:325,tab,ir
+15,Ibuprofen Tablets IP 200 mg,10's,3.09,Analgesic/Antipyretic/Anti-Inflammatory,ibuprofen:200,tab,ir
+16,Ibuprofen Tablets IP 400 mg,15's,9.08,Analgesic/Antipyretic/Anti-Inflammatory,ibuprofen:400,tab,ir
+17,Indomethacin Capsules IP 25 mg,10's,13.41,Analgesic/Antipyretic/Anti-Inflammatory,indomethacin:25,cap,ir
+18,Azithromycin Tablets IP 250 mg,6's,42.19,Antibiotics,azithromycin:250,tab,ir
+19,Nimesulide 100mg and Paracetamol 325mg Tablets,10's,11.34,Analgesic/Antipyretic/Anti-Inflammatory,nimesulide:100;paracetamol:325,tab,ir
+20,Nimesulide Tablets 100 mg,10's,6.81,Analgesic/Antipyretic/Anti-Inflammatory,nimesulide:100,tab,ir
+21,Diclofenac Sodium 50mg and Paracetamol 325mg Tablets IP,10's,10.21,Analgesic/Antipyretic/Anti-Inflammatory,diclofenac:50;paracetamol:325,tab,ir
+23,Paracetamol Tablets IP 500 mg,10's,6.56,Analgesic/Antipyretic/Anti-Inflammatory,paracetamol:500,tab,ir
+25,Serratiopeptidase Tablets IP 10 mg,10's,12.47,Analgesic/Antipyretic/Anti-Inflammatory,serratiopeptidase:10,tab,ir
+27,Tramadol HCl Injection 50mg 1 ml,1 ml,4.69,Analgesic/Antipyretic/Anti-Inflammatory,tramadol:50,inj,ir
+28,Tramadol Tablets 50mg,10's,8.25,Analgesic/Antipyretic/Anti-Inflammatory,tramadol:50,tab,ir
+29,Aciclovir Tablets IP 400 mg,10's,41.25,Anti-Viral,aciclovir:400,tab,ir
+34,Metformin Hydrochloride Prolonged-release 500mg and Glimepiride 2mg Tablets IP,15's,27.23,Anti-Diabetic,metformin:500;glimepiride:2,tab,mr
+35,Amoxycillin 1g and Potassium Clavulanate 200mg Injection IP,Vial & Wfi,54.38,Antibiotics,amoxycillin:1000;clavulanate:200,inj,ir
+37,Amoxycillin 250mg and Potassium Clavulanate 50mg Injection IP,Vial & Wfi,26.25,Antibiotics,amoxycillin:250;clavulanate:50,inj,ir
+38,Amoxycillin 500mg and Potassium Clavulanate 100mg Injection IP,Vial & Wfi,37.50,Antibiotics,amoxycillin:500;clavulanate:100,inj,ir
+39,Amoxycillin 500mg and Potassium Clavulanate 125mg Tablets IP,6's,57.85,Antibiotics,amoxycillin:500;clavulanate:125,tab,ir
+40,Amoxycillin 250mg and Cloxacillin 250mg Capsules,10's,29.91,Antibiotics,amoxycillin:250;cloxacillin:250,cap,ir
+42,Amoxycillin Trihydrate Dispersible Tablets IP 125 mg,10's,12.38,Antibiotics,amoxycillin trihydrate:125,tab,ir
+44,Amoxycillin Capsules IP 250mg,10's,13.13,Antibiotics,amoxycillin:250,cap,ir
+45,Amoxycillin Capsules IP 500mg,10's,36.09,Antibiotics,amoxycillin:500,cap,ir
+46,Ampicillin Injection IP 500 mg,Vial,7.22,Antibiotics,ampicillin:500,inj,ir
+48,Azithromycin Dispersible Tablets 100mg,10's,25.31,Antibiotics,azithromycin:100,tab,ir
+51,Cefadroxil Dispersible Tablets 250mg,10's,17.53,Antibiotics,cefadroxil:250,tab,ir
+52,Cefadroxil Tablets IP 500 mg,10's,22.69,Antibiotics,cefadroxil:500,tab,ir
+54,Cefixime Tablets IP 100 mg,10's,28.88,Antibiotics,cefixime:100,tab,ir
+55,Cefixime Tablets IP 200 mg,10's,52.55,Antibiotics,cefixime:200,tab,ir
+56,Cefoperazone 1g and Sulbactam 1g Injection,Vial & Wfi,82.50,Antibiotics,cefoperazone:1000;sulbactam:1000,inj,ir
+57,Cefoperazone 500mg and Sulbactam 500mg Injection,Vial & Wfi,46.88,Antibiotics,cefoperazone:500;sulbactam:500,inj,ir
+58,Cefoperazone Injection IP 1 g,Vial & Wfi,47.44,Antibiotics,cefoperazone:1000,inj,ir
+59,Cefotaxime Sodium 1g and Sulbactam Sodium 500mg Injection,Vial & Wfi,26.25,Antibiotics,cefotaxime:1000;sulbactam:500,inj,ir
+60,Cefotaxime Sodium 250mg and Sulbactam Sodium 125mg Injection,Vial & Wfi,11.34,Antibiotics,cefotaxime:250;sulbactam:125,inj,ir
+61,Cefotaxime Sodium 500mg and Sulbactam Sodium 250mg Injection,Vial & Wfi,17.81,Antibiotics,cefotaxime:500;sulbactam:250,inj,ir
+62,Cefotaxime Sodium Injection IP 1g,Vial & Wfi,17.81,Antibiotics,cefotaxime:1000,inj,ir
+63,Cefotaxime Sodium Injection IP 250 mg,Vial & Wfi,9.38,Antibiotics,cefotaxime:250,inj,ir
+64,Cefotaxime Sodium Injection IP 500 mg,Vial & Wfi,11.25,Antibiotics,cefotaxime:500,inj,ir
+65,Cefpodoxime Proxetil Dispersible Tablets 100 mg,10's,37.50,Antibiotics,cefpodoxime proxetil:100,tab,ir
+66,Cefpodoxime Tablets IP 200 mg,10's,72.19,Antibiotics,cefpodoxime:200,tab,ir
+67,Ceftazidime Injection IP 1g,Vial & Wfi,82.50,Antibiotics,ceftazidime:1000,inj,ir
+68,Ceftazidime Injection IP 250mg,Vial & Wfi,30.94,Antibiotics,ceftazidime:250,inj,ir
+69,Ceftazidime Injection IP 500mg,Vial & Wfi,51.56,Antibiotics,ceftazidime:500,inj,ir
+70,Ceftriaxone 1g and Sulbactam 500mg Injection,Vial & Wfi,45.00,Antibiotics,ceftriaxone:1000;sulbactam:500,inj,ir
+71,Ceftriaxone 1g and Tazobactam 125mg Injection,Vial & Wfi,45.00,Antibiotics,ceftriaxone:1000;tazobactam:125,inj,ir
+72,Azithromycin Tablets IP 500 mg,3's,39.38,Antibiotics,azithromycin:500,tab,ir
+73,Ceftriaxone 250 mg and Sulbactam 125 mg Injection,Vial & Wfi,15.94,Antibiotics,ceftriaxone:250;sulbactam:125,inj,ir
+74,Ceftriaxone 500mg and Sulbactam 250mg Injection,Vial & Wfi,32.81,Antibiotics,ceftriaxone:500;sulbactam:250,inj,ir
+75,Ceftriaxone Injection IP 1 g,Vial & Wfi,28.88,Antibiotics,ceftriaxone:1000,inj,ir
+76,Ceftriaxone Injection IP 250 mg,Vial & Wfi,13.41,Antibiotics,ceftriaxone:250,inj,ir
+77,Ceftriaxone injection IP 500 mg,Vial & Wfi,22.50,Antibiotics,ceftriaxone:500,inj,ir
+78,Cefuroxime Axetil Tablets IP 250 mg,10's,70.31,Antibiotics,cefuroxime axetil:250,tab,ir
+79,Cefuroxime Axetil Tablets IP 500 mg,10's,146.44,Antibiotics,cefuroxime axetil:500,tab,ir
+80,Cephalexin Tablets IP 125mg (Dispersible),10's,19.69,Antibiotics,cephalexin:125,tab,ir
+81,Cephalexin Capsules IP 250mg,10's,30.94,Antibiotics,cephalexin:250,cap,ir
+82,Cephalexin Capsules IP 500mg,10's,46.88,Antibiotics,cephalexin:500,cap,ir
+83,Ciprofloxacin 250mg and Tinidazole 300mg Tablets,10's,26.25,Antibiotics,ciprofloxacin:250;tinidazole:300,tab,ir
+84,Ciprofloxacin 500mg and Tinidazole 600mg Tablets,10's,40.22,Antibiotics,ciprofloxacin:500;tinidazole:600,tab,ir
+85,Ciprofloxacin Hydrochloride Tablets IP 250 mg,10's,10.31,Antibiotics,ciprofloxacin:250,tab,ir
+86,Ciprofloxacin Hydrochloride Tablets IP 500 mg,10's,20.63,Antibiotics,ciprofloxacin:500,tab,ir
+89,Co-trimoxazole (Sulphamethoxazole 800mg and Trimethoprim 160mg) Tablets IP,10's,11.34,Antibiotics,sulphamethoxazole:800;trimethoprim:160,tab,ir
+90,Co-trimoxazole (Sulphamethoxazole 100mg and Trimethoprim 20mg) Tablets IP,10's,2.06,Antibiotics,sulphamethoxazole:100;trimethoprim:20,tab,ir
+92,Doxycycline Capsules IP 100mg,10's,15.88,Antibiotics,doxycycline:100,cap,ir
+93,Erythromycin Stearate Tablets IP 250mg,10's,19.59,Antibiotics,erythromycin stearate:250,tab,ir
+95,Levofloxacin Tablets IP 250mg,10's,16.88,Antibiotics,levofloxacin:250,tab,ir
+96,Levofloxacin Tablets IP 500mg,10's,34.03,Antibiotics,levofloxacin:500,tab,ir
+97,Meropenem Injection IP 1 g,Vial & Wfi,221.25,Antibiotics,meropenem:1000,inj,ir
+98,Norfloxacin 400mg and Tinidazole 600mg Tablets,10's,41.25,Gastrointestinal (GIT),norfloxacin:400;tinidazole:600,tab,ir
+99,Norfloxacin Tablets IP 400 mg,10's,19.69,Antibiotics,norfloxacin:400,tab,ir
+100,Ofloxacin 200mg and Ornidazole 500mg Tablets IP,10's,28.36,Antibiotics,ofloxacin:200;ornidazole:500,tab,ir
+101,Ofloxacin Tablets IP 200mg,10's,14.44,Antibiotics,ofloxacin:200,tab,ir
+102,Ofloxacin Tablets IP 400mg,10's,36.09,Antibiotics,ofloxacin:400,tab,ir
+103,Piperacillin 4000mg and Tazobactum 500mg Injection IP,Vial & Wfi,125.82,Antibiotics,piperacillin:4000;tazobactum:500,inj,ir
+105,Roxithromycin Tablets IP 150 mg,10's,26.25,Antibiotics,roxithromycin:150,tab,ir
+106,Roxithromycin Tablets IP 300 mg,10's,46.88,Antibiotics,roxithromycin:300,tab,ir
+107,Tinidazole Tablets IP 300 mg,10's,12.19,Antibiotics,tinidazole:300,tab,ir
+108,Tinidazole Tablets IP 500 mg,10's,15.00,Antibiotics,tinidazole:500,tab,ir
+109,Vancomycin Hydrochloride for Intravenous Infusion IP 500 mg,Vial & Wfi,135.00,Antibiotics,vancomycin intravenous:500,other,ir
+133,Glibenclamide Tablets IP 2.5 mg,10's,2.89,Anti-Diabetic,glibenclamide:2.5,tab,ir
+134,Glibenclamide Tablets IP 5 mg,10's,5.68,Anti-Diabetic,glibenclamide:5,tab,ir
+135,Gliclazide Tablets IP 40 mg,10's,15.88,Anti-Diabetic,gliclazide:40,tab,ir
+136,Gliclazide Tablets IP 80 mg,10's,24.75,Anti-Diabetic,gliclazide:80,tab,ir
+137,Glimepiride Tablets IP 1mg,10's,4.54,Anti-Diabetic,glimepiride:1,tab,ir
+138,Glimepiride Tablets IP 2mg,10's,5.68,Anti-Diabetic,glimepiride:2,tab,ir
+141,Glipizide Tablet IP 5 mg,10's,4.74,Anti-Diabetic,glipizide:5,tab,ir
+144,Metformin Hydrochloride Sustained Release Tablets IP 1000 mg,10's,13.62,Anti-Diabetic,metformin:1000,tab,mr
+145,Metformin Hydrochloride Tablets IP 500mg,10's,6.81,Anti-Diabetic,metformin:500,tab,ir
+147,Pioglitazone Tablets IP 30mg,10's,13.62,Anti-Diabetic,pioglitazone:30,tab,ir
+150,Pioglitazone 15mg and Metformin 500mg Sustained Release Tablets,10's,27.84,Anti-Diabetic,pioglitazone:15;metformin:500,tab,mr
+159,Gemcitabine Injection IP 1000mg,Vial,783.75,Oncology,gemcitabine:1000,inj,ir
+160,Gemcitabine Injection IP 200mg,Vial,225.00,Oncology,gemcitabine:200,inj,ir
+163,Tamoxifen Citrate Tablets IP 10 mg,10's,11.34,Oncology,tamoxifen citrate:10,tab,ir
+164,Tamoxifen Citrate Tablets IP 20 mg,10's,15.86,Oncology,tamoxifen citrate:20,tab,ir
+165,Ciprofloxacin Injection IP 200mg,100 ml,11.25,Antibiotics,ciprofloxacin:200,inj,ir
+172,Metronidazole Infusion IP 500 mg,100 ml,8.25,Antibiotics,metronidazole:500,other,ir
+178,Albendazole 400mg and Ivermectin 6mg Tablets,1's,6.81,Anthelmintic,albendazole:400;ivermectin:6,tab,ir
+180,Bisacodyl Tablets IP 5mg,10's,6.19,Gastrointestinal (GIT),bisacodyl:5,tab,ir
+183,Dicyclomine Tablets IP 10mg,10's,0.94,Gastrointestinal (GIT),dicyclomine:10,tab,ir
+184,Paracetamol 325mg and Dicyclomine Hydrochloride 20mg Tablets,10's,7.50,Gastrointestinal (GIT),paracetamol:325;dicyclomine:20,tab,ir
+186,Domperidone Tablets IP 10 mg,10's,4.54,Anti-Emetic,domperidone:10,tab,ir
+188,"Dried Aluminium Hydroxide 250mg, Magnesium Hydroxide 250mg and Activated Dimethicone 50mg Tablets",10's,6.19,Gastrointestinal (GIT),dried aluminium hydroxide:250;magnesium hydroxide:250;activated dimethicone:50,tab,ir
+191,Famotidine Tablets IP 20 mg,14's,2.81,Gastrointestinal (GIT),famotidine:20,tab,ir
+192,Famotidine Tablets IP 40 mg,14's,4.99,Gastrointestinal (GIT),famotidine:40,tab,ir
+193,Furazolidone Tablets IP 100 mg,10's,0.94,Gastrointestinal (GIT),furazolidone:100,tab,ir
+194,Hyoscine Butylbromide Tablets IP 10 mg,10's,16.50,Gastrointestinal (GIT),hyoscine butylbromide:10,tab,ir
+199,Metoclopramide Tablets IP 10 mg,10's,7.50,Gastrointestinal (GIT),metoclopramide:10,tab,ir
+201,Metronidazole Tablets IP 200mg,10's,4.41,Antibiotics,metronidazole:200,tab,ir
+202,Metronidazole Tablets IP 400mg,10's,7.22,Antibiotics,metronidazole:400,tab,ir
+203,Misoprostol Tablets IP 200 mcg,4's,18.75,Gynaecology,misoprostol:0.2,tab,ir
+206,Omeprazole 20mg and Domperidone 10mg Capsules IP,10's,11.34,Gastrointestinal (GIT),omeprazole:20;domperidone:10,cap,ir
+207,Omeprazole Gastro-resistant Capsules IP 20 mg,10's,10.21,Gastrointestinal (GIT),omeprazole:20,cap,dr
+209,Ondansetron Tablets IP 4 mg,10's,6.81,Anti-Emetic,ondansetron:4,tab,ir
+210,Ornidazole Tablets IP 500mg,10's,23.44,Antibiotics,ornidazole:500,tab,ir
+212,Pantoprazole Gastro Resistant Tablets IP 40 mg,10's,12.47,Gastrointestinal (GIT),pantoprazole:40,tab,dr
+213,Pantoprazole Injection 40mg,Vial,23.83,Gastrointestinal (GIT),pantoprazole:40,inj,ir
+214,Rabeprazole 20mg (Enteric Coated) and Domperidone 30mg (Sustained Release) Capsules,10's,18.57,Gastrointestinal (GIT),rabeprazole:20;domperidone:30,cap,mr
+215,Rabeprazole Gastro Resistant Tablets IP 20 mg,10's,9.08,Gastrointestinal (GIT),rabeprazole:20,tab,dr
+217,Ranitidine Tablets IP 150 mg,10's,6.19,Gastrointestinal (GIT),ranitidine:150,tab,ir
+218,Ranitidine Tablets IP 300 mg,10's,13.41,Gastrointestinal (GIT),ranitidine:300,tab,ir
+220,Calcium 500mg and Vitamin D3 250IU Tablets IP,10's,7.94,Supplement/Vitamin/Mineral,calcium:500,tab,ir
+223,"Pyridoxine Hydrochloride 10mg, Doxylamine 10mg and Folic Acid 2.5mg Tablets",30's,32.81,Supplement/Vitamin/Mineral,pyridoxine:10;doxylamine:10;folic acid:2.5,tab,ir
+224,Folic Acid Tablets IP 5 mg,15's,4.54,Supplement/Vitamin/Mineral,folic acid:5,tab,ir
+231,"Vitamin B-Complex Tablets (B1 10mg, B2 10mg, B3 45mg, B5 50mg, B6 3mg, B12 15mcg)",10's,16.50,Supplement/Vitamin/Mineral,b:10;b:10;b:45;b:50;b:3;b:0.015,tab,ir
+236,Budesonide Inhalation IP 100mcg,200 MDI,115.31,Respiratory,budesonide inhalation:0.1,other,ir
+238,Budesonide Inhalation IP 200mcg,200 md,150.00,Respiratory,budesonide inhalation:0.2,other,ir
+240,Cetrizine Hydrochloride Tablets IP 10mg,10's,5.68,Anti-Histaminic,cetrizine:10,tab,ir
+245,Etophyllin 77mg and Theophylline 23mg Tablets,10's,5.16,Respiratory,etophyllin:77;theophylline:23,tab,ir
+246,Fexofenadine Hydrochloride Tablets IP 120mg,10's,24.75,Anti-Histaminic,fexofenadine:120,tab,ir
+247,Fexofenadine Tablets IP 180 mg,10's,35.06,Anti-Histaminic,fexofenadine:180,tab,ir
+248,Levocetrizine Tablets IP 5 mg,10's,7.94,Anti-Histaminic,levocetrizine:5,tab,ir
+250,Montelukast Sodium Tablets IP 5mg,10's,15.47,Respiratory,montelukast:5,tab,ir
+251,Montelukast Sodium Tablets IP 10mg,10's,20.42,Respiratory,montelukast:10,tab,ir
+252,Montelukast Sodium 10mg and Levocetirizine 5mg Tablets IP,10's,20.63,Respiratory,montelukast:10;levocetirizine:5,tab,ir
+253,Pheniramine Maleate Tablets IP 25 mg,15's,4.69,Anti-Histaminic,pheniramine:25,tab,ir
+255,Salbutamol Inhalation IP 100mcg,200 md,52.50,Respiratory,salbutamol inhalation:0.1,other,ir
+256,Salbutamol Tablets IP 2mg,10's,0.94,Respiratory,salbutamol:2,tab,ir
+260,Salbutamol Tablets IP 4 mg,10's,1.88,Respiratory,salbutamol:4,tab,ir
+263,Amlodipine 5mg and Atenolol 50mg Tablets IP,10's,7.22,Cardiovascular System (CVS),amlodipine:5;atenolol:50,tab,ir
+264,Amlodipine Tablets IP 5mg,10's,5.68,Cardiovascular System (CVS),amlodipine:5,tab,ir
+265,Atenolol Tablets IP 50 mg,14's,6.81,Cardiovascular System (CVS),atenolol:50,tab,ir
+266,Atorvastatin Tablets IP 10mg,10's,9.08,Cardiovascular System (CVS),atorvastatin:10,tab,ir
+267,Atorvastatin Tablets IP 20mg,10's,12.47,Cardiovascular System (CVS),atorvastatin:20,tab,ir
+268,Clonidine Tablets IP 100 mcg,10's,10.50,Cardiovascular System (CVS),clonidine:0.1,tab,ir
+269,Clopidogrel Tablets IP 75mg,10's,19.28,Cardiovascular System (CVS),clopidogrel:75,tab,ir
+270,Clopidogrel 75mg and Aspirin 75mg Tablets IP,10's,21.66,Cardiovascular System (CVS),clopidogrel:75;aspirin:75,tab,ir
+271,Diltiazem Tablets IP 30 mg,10's,11.34,Cardiovascular System (CVS),diltiazem:30,tab,ir
+272,Diltiazem Tablets IP 60 mg,10's,15.94,Cardiovascular System (CVS),diltiazem:60,tab,ir
+275,Enalapril Tablets IP 5 mg,10's,5.68,Cardiovascular System (CVS),enalapril:5,tab,ir
+279,Frusemide Tablets IP 40 mg,10's,4.94,Diuretic,frusemide:40,tab,ir
+283,Isosorbide Dinitrate Tablets IP 10mg,50's,19.69,Cardiovascular System (CVS),isosorbide dinitrate:10,tab,ir
+285,Amlodipine 5mg and Lisinopril 5mg Tablets IP,15's,16.50,Cardiovascular System (CVS),amlodipine:5;lisinopril:5,tab,ir
+286,Lisinopril Tablets IP 5mg,10's,10.31,Cardiovascular System (CVS),lisinopril:5,tab,ir
+287,Losartan Potassium 50mg and Hydrochlorothiazide 12.5mg Tabelts IP,10's,13.62,Cardiovascular System (CVS),losartan:50;hydrochlorothiazide:12.5,other,ir
+288,Losartan Tablets IP 25mg,10's,7.94,Cardiovascular System (CVS),losartan:25,tab,ir
+289,Losartan Tablets IP 50mg,10's,12.47,Cardiovascular System (CVS),losartan:50,tab,ir
+290,Metoprolol Tablets IP 25 mg,10's,6.81,Cardiovascular System (CVS),metoprolol:25,tab,ir
+291,Metoprolol Extended release Tablets IP 50mg,10's,10.21,Cardiovascular System (CVS),metoprolol:50,tab,mr
+293,Ramipril Tablets IP 2.5 mg,10's,7.94,Cardiovascular System (CVS),ramipril:2.5,tab,ir
+294,Ramipril Tablets IP 5 mg,10's,10.32,Cardiovascular System (CVS),ramipril:5,tab,ir
+295,Simvastatin Tablets IP 10mg,10's,10.31,Cardiovascular System (CVS),simvastatin:10,tab,ir
+296,Simvastatin Tablets IP 20mg,10's,15.00,Cardiovascular System (CVS),simvastatin:20,tab,ir
+298,Telmisartan 40mg and Hydrochlorothiazide 12.5mg Tablets IP,10's,17.53,Cardiovascular System (CVS),telmisartan:40;hydrochlorothiazide:12.5,tab,ir
+299,Telmisartan Tablets IP 20mg,10's,11.34,Cardiovascular System (CVS),telmisartan:20,tab,ir
+300,Telmisartan Tablets IP 40mg,10's,12.38,Cardiovascular System (CVS),telmisartan:40,tab,ir
+301,Tranexamic Acid Tablets IP 500 mg,10's,74.00,Coagulants,tranexamic acid:500,tab,ir
+304,α-β Arteether Injection 150 mg,2 ml Ampoule,17.81,Anti-Malarial,arteether:150,inj,ir
+305,Chloroquine Phosphate Tablets IP 250 mg,10's,5.00,Anti-Malarial,chloroquine phosphate:250,tab,ir
+312,Oral Rehydration Salts IP 20.5g Sachet (WHO Formula),1's,10.98,Electrolytes,rehydration salts:20500,other,ir
+313,Alprazolam Tablets IP 0.25 mg,10's,4.54,Central Nervous System (CNS),alprazolam:0.25,tab,ir
+314,Alprazolam Tablets IP 0.5 mg,10's,7.94,Central Nervous System (CNS),alprazolam:0.5,tab,ir
+316,Betahistine Tablets IP 8 mg,10's,9.08,Central Nervous System (CNS),betahistine:8,tab,ir
+317,Carbamazepine Tablets IP 100 mg,10's,7.50,Central Nervous System (CNS),carbamazepine:100,tab,ir
+319,Clonazepam Tablets IP 0.5 mg,10's,5.68,Central Nervous System (CNS),clonazepam:0.5,tab,ir
+320,Diazepam Tablets IP 5 mg,10's,5.63,Central Nervous System (CNS),diazepam:5,tab,ir
+321,Escitalopram Tablets IP 10 mg,10's,10.32,Central Nervous System (CNS),escitalopram:10,tab,ir
+322,Escitalopram Tablets IP 20 mg,10's,18.75,Central Nervous System (CNS),escitalopram:20,tab,ir
+323,Flunarizine Tablets IP 10 mg,10's,7.50,Central Nervous System (CNS),flunarizine:10,tab,ir
+324,Flunarizine Tablets IP 5 mg,10's,7.22,Central Nervous System (CNS),flunarizine:5,tab,ir
+325,Fluoxetine Hydrochloride Capsules IP 20mg,10's,9.08,Central Nervous System (CNS),fluoxetine:20,cap,ir
+326,Methyl Ergometrine Tablets IP 0.125 mg,10's,10.31,Central Nervous System (CNS),methyl ergometrine:0.125,tab,ir
+327,Phenytoin Tablets IP 100 mg,100's in Bottle,56.72,Central Nervous System (CNS),phenytoin:100,tab,ir
+328,Prochlorperazine Tablets IP 5 mg,10's,6.19,Central Nervous System (CNS),prochlorperazine:5,tab,ir
+329,Prednisolone Tablets IP 5 mg,15's,7.50,Steroids & Hormones,prednisolone:5,tab,ir
+330,Prednisolone Tablets IP 10 mg,10's,8.44,Steroids & Hormones,prednisolone:10,tab,ir
+332,Thyroxine Sodium Tablets IP 100 mcg,100's,70.33,Anti-Thyroid,levothyroxine:0.1,tab,ir
+333,Dexamethasone Tablets IP 0.5 mg,10's,1.88,Steroids & Hormones,dexamethasone:0.5,tab,ir
+336,Allopurinol Tablets IP 100 mg,10's,10.31,Ortho,allopurinol:100,tab,ir
+337,Clomiphene Citrate Tablets IP 50mg,10's,20.63,Gynaecology,clomiphene citrate:50,tab,ir
+360,Mifepristone Tablets IP 200 mg,1's,62.81,Gynaecology,mifepristone:200,tab,ir
+366,Glipizide 5mg and Metformin Hydrochloride 500mg Tablets,10's,9.28,Anti-Diabetic,glipizide:5;metformin:500,tab,ir
+367,Voglibose Tablets IP 0.3 mg,10's,15.88,Anti-Diabetic,voglibose:0.3,tab,ir
+368,Gliclazide Extended release Tablets 60 mg,10's,45.38,Anti-Diabetic,gliclazide:60,tab,mr
+369,Acarbose Tablets IP 50 mg,10's,63.94,Anti-Diabetic,acarbose:50,tab,ir
+371,Voglibose Tablets IP 0.2 mg,10's,12.47,Anti-Diabetic,voglibose:0.2,tab,ir
+372,Metformin Hydrochloride Prolonged release Tablets IP 500 mg,10's,10.79,Anti-Diabetic,metformin:500,tab,mr
+373,Artesunate Injection IP 60 mg,1 vial,21.56,Anti-Malarial,artesunate:60,inj,ir
+375,Quinine Sulphate Tablets IP 300 mg,10's,30.40,Anti-Malarial,quinine sulphate:300,tab,ir
+376,Imipenem 500mg and Cilastatin 500mg Injection IP,Vial & Wfi,309.38,Antibiotics,imipenem:500;cilastatin:500,inj,ir
+377,Clindamycin Capsules IP 300 mg,10's,84.38,Antibiotics,clindamycin:300,cap,ir
+380,Clarithromycin Tablets IP 500 mg,4's,67.50,Antibiotics,clarithromycin:500,tab,ir
+381,Cefixime 200mg and Ofloxacin 200mg Tablets,10's,52.18,Antibiotics,cefixime:200;ofloxacin:200,tab,ir
+382,Linezolid Tablets IP 600 mg,10's,154.69,Antibiotics,linezolid:600,tab,ir
+383,Cefpodoxime 200mg and Potassium Clavulanate 125mg Tablets,6's,74.25,Antibiotics,cefpodoxime:200;clavulanate:125,tab,ir
+384,Itraconazole Capsules 100 mg,4's,24.96,Anti-Fungal,itraconazole:100,cap,ir
+385,Cefixime 200mg and Potassium Clavulanate 125mg Tablets,10's,120.00,Antibiotics,cefixime:200;clavulanate:125,tab,ir
+386,Diethylcarbamazine Tablets IP 50 mg,30's,9.00,Anthelmintic,diethylcarbamazine:50,tab,ir
+387,Terbinafine Tablets IP 250mg,7's,42.28,Anti-Fungal,terbinafine:250,tab,ir
+391,Moxifloxacin Tablets 400 mg,5's,61.88,Antibiotics,moxifloxacin:400,tab,ir
+392,Griseofulvin Tablets IP 250 mg,10's,9.50,Anti-Fungal,griseofulvin:250,tab,ir
+393,Aciclovir Dispersible Tablets IP 800 mg,5's,45.38,Anti-Viral,aciclovir:800,tab,ir
+395,Cefuroxime Axetil 500mg and Potassium Clavulanate 125mg Tablets IP,6's,112.41,Antibiotics,cefuroxime axetil:500;clavulanate:125,tab,ir
+400,Ketoconazole Tablets IP 200 mg,10's,28.88,Anti-Fungal,ketoconazole:200,tab,ir
+401,Amoxycillin 250mg and Potassium Clavulanate 125mg Tablets IP,6's,45.39,Antibiotics,amoxycillin:250;clavulanate:125,tab,ir
+402,Amoxycillin 875mg and Potassium Clavulanate 125mg Tablets IP,6's,79.41,Antibiotics,amoxycillin:875;clavulanate:125,tab,ir
+407,Ivermectin Dispersible Tablets 12 mg,10's,21.66,Anthelmintic,ivermectin:12,tab,ir
+410,Trastuzumab Injection 440 mg With Wfi,1's,12180.00,Oncology,trastuzumab:440,inj,ir
+412,Azathioprine Tablets IP 50 mg,10's,45.00,Immunosuppressant,azathioprine:50,tab,ir
+413,Methotrexate Tablets IP 7.5 mg,10's,25.00,Oncology,methotrexate:7.5,tab,ir
+414,Tranexamic Acid 500mg and Mefenamic Acid 250mg Tablets,10's,76.88,Coagulants,tranexamic acid:500;mefenamic acid:250,tab,ir
+416,Prazosin Tablets IP 5 mg,15's,31.77,Cardiovascular System (CVS),prazosin:5,tab,ir
+417,Telmisartan 40mg and Amlodipine 5mg Tablets IP,15's,24.96,Cardiovascular System (CVS),telmisartan:40;amlodipine:5,tab,ir
+418,Rosuvastatin Tablets IP 20 mg,10's,29.49,Cardiovascular System (CVS),rosuvastatin:20,tab,ir
+420,Atorvastatin 10mg and Clopidogrel 75mg Capsules,10's,39.70,Cardiovascular System (CVS),atorvastatin:10;clopidogrel:75,cap,ir
+421,Nebivolol Tablets IP 5 mg,10's,25.78,Cardiovascular System (CVS),nebivolol:5,tab,ir
+422,Torasemide Tablets IP 10mg,15's,17.53,Diuretic,torasemide:10,tab,ir
+423,Bisoprolol Tablets 5 mg,10's,15.47,Cardiovascular System (CVS),bisoprolol:5,tab,ir
+424,Carvedilol Tablets IP 3.125 mg,10's,7.94,Cardiovascular System (CVS),carvedilol:3.125,tab,ir
+425,Diltiazem Sustained Release Tablets 90 mg,10's,37.43,Cardiovascular System (CVS),diltiazem:90,tab,mr
+426,Acenocoumarol Tablets IP 2 mg,30's,33.75,Cardiovascular System (CVS),acenocoumarol:2,tab,ir
+427,S(-)Amlodipine Tablets IP 2.5 mg,10's,12.47,Cardiovascular System (CVS),s amlodipine:2.5,tab,ir
+428,Digoxin Tablets IP 0.25 mg,10's,8.44,Cardiovascular System (CVS),digoxin:0.25,tab,ir
+429,Atorvastatin 10mg and Fenofibrate 160mg Tablets IP,15's,30.94,Cardiovascular System (CVS),atorvastatin:10;fenofibrate:160,tab,ir
+430,Amiodarone Tablets IP 200 mg,10's,60.84,Cardiovascular System (CVS),amiodarone:200,tab,ir
+431,Ramipril 5mg and Hydrochlorothiazide 12.5mg Tablets IP,10's,13.13,Cardiovascular System (CVS),ramipril:5;hydrochlorothiazide:12.5,tab,ir
+432,Olmesartan Medoxomil Tablets IP 40 mg,10's,37.43,Cardiovascular System (CVS),olmesartan medoxomil:40,tab,ir
+433,Isosorbide Mononitrate Sustained Release Tablets 30 mg,30's,65.63,Cardiovascular System (CVS),isosorbide mononitrate:30,tab,mr
+434,Propranolol Tablets IP 40 mg,10's,6.81,Cardiovascular System (CVS),propranolol:40,tab,ir
+435,Rosuvastatin 10mg and Fenofibrate 160mg Tablets IP,10's,35.17,Cardiovascular System (CVS),rosuvastatin:10;fenofibrate:160,tab,ir
+436,Telmisartan 40mg and Chlorthalidone 12.5mg Tablets,10's,22.69,Cardiovascular System (CVS),telmisartan:40;chlorthalidone:12.5,tab,ir
+437,Nifedipine Prolonged release Tablets IP 20mg,10's,9.28,Cardiovascular System (CVS),nifedipine:20,tab,mr
+438,Indapamide Tablets IP 1.5 mg,10's,24.38,Cardiovascular System (CVS),indapamide:1.5,tab,ir
+439,Olmesartan Medoxomil 40mg and Hydrochlorothiazide 12.5mg Tablets IP,10's,30.94,Cardiovascular System (CVS),olmesartan medoxomil:40;hydrochlorothiazide:12.5,tab,ir
+440,Metoprolol 50mg (Prolonged release) and Amlodipine Besilate 5mg Tablets IP,7's,11.34,Cardiovascular System (CVS),metoprolol:50;amlodipine:5,tab,mr
+441,Losartan 50mg and Amlodipine 5mg Tablets IP,10's,22.69,Cardiovascular System (CVS),losartan:50;amlodipine:5,tab,ir
+442,Fenofibrate Tablets IP 160 mg,10's,30.62,Cardiovascular System (CVS),fenofibrate:160,tab,ir
+443,Isosorbide Dinitrate Tablets IP 5 mg,50's,18.75,Cardiovascular System (CVS),isosorbide dinitrate:5,tab,ir
+444,Enalapril 10mg and Hydrochlorothiazide 25mg Tablets IP,30's,56.25,Cardiovascular System (CVS),enalapril:10;hydrochlorothiazide:25,tab,ir
+445,Olmesartan 20mg and Amlodipine 5mg Tablets,10's,25.78,Cardiovascular System (CVS),olmesartan:20;amlodipine:5,tab,ir
+446,Amlodipine 5mg and Hydrochlorothiazide 12.5mg Tablets,10's,17.02,Cardiovascular System (CVS),amlodipine:5;hydrochlorothiazide:12.5,tab,ir
+447,Moxonidine Tablets 0.3 mg,10's,48.47,Cardiovascular System (CVS),moxonidine:0.3,tab,ir
+448,Ramipril 5mg and Amlodipine 5mg Tablets,10's,23.44,Cardiovascular System (CVS),ramipril:5;amlodipine:5,tab,ir
+449,Spironolactone Tablets IP 25 mg,15's,20.63,Diuretic,spironolactone:25,tab,ir
+450,Labetalol Hydrochloride Tablets IP 100mg,10's,42.19,Cardiovascular System (CVS),labetalol:100,tab,ir
+452,Warfarin Tablets IP 5 mg,10's,16.88,Cardiovascular System (CVS),warfarin:5,tab,ir
+453,Bisoprolol 5mg and Hydrochlorothiazide 6.25mg Tablets IP,10's,15.47,Cardiovascular System (CVS),bisoprolol:5;hydrochlorothiazide:6.25,tab,ir
+454,Valsartan Tablets IP 80 mg,10's,34.03,Cardiovascular System (CVS),valsartan:80,tab,ir
+455,Verapamil Tablets IP 80 mg,10's,8.56,Cardiovascular System (CVS),verapamil:80,tab,ir
+456,Atorvastatin Tablets IP 40 mg,10's,22.69,Cardiovascular System (CVS),atorvastatin:40,tab,ir
+457,Torsemide Tablets IP 20 mg,10's,20.42,Diuretic,torsemide:20,tab,ir
+465,Pantoprazole 40mg (Gastro-resistant) and Domperidone 30mg (Prolonged Release) Capsules IP,10's,22.69,Gastrointestinal (GIT),pantoprazole:40;domperidone:30,cap,mr
+466,Ursodeoxycholic Acid Tablets IP 300 mg,10's,176.66,Hepato-Protective,ursodeoxycholic acid:300,tab,ir
+467,Dicyclomine Hydrochloride 10mg and Mefenamic Acid 250mg Tablets IP,10's,13.62,Analgesic/Antipyretic/Anti-Inflammatory,dicyclomine:10;mefenamic acid:250,tab,ir
+472,Esomeprazole 40mg (Enteric-Coated) and Domperidone 30mg (Sustained Release) Capsules,10's,22.69,Gastrointestinal (GIT),esomeprazole:40;domperidone:30,cap,mr
+473,Pantoprazole 40mg (Enteric Coated) and Levosulpiride 75mg (Sustained Release) Capsules,10's,56.72,Gastrointestinal (GIT),pantoprazole:40;levosulpiride:75,cap,mr
+474,Doxylamine Succinate 10mg and Pyridoxine Hydrochloride 10mg Tablets,30's,21.56,Gynaecology,doxylamine:10;pyridoxine:10,tab,ir
+477,Chlordiazepoxide 5mg and Clidinium Bromide 2.5mg Tablets,10's,9.28,Gastrointestinal (GIT),chlordiazepoxide:5;clidinium bromide:2.5,tab,ir
+478,Sodium Picosulphate Tablets 10 mg,10's,11.34,Gastrointestinal (GIT),picosulphate:10,tab,ir
+480,Esomeprazole 40mg (Enteric-coated) and Levosulpiride 75mg (Sustained release) Capsules,10's,68.07,Gastrointestinal (GIT),esomeprazole:40;levosulpiride:75,cap,mr
+481,Rifaximin Tablets 400 mg,10's,134.06,Antibiotics,rifaximin:400,tab,ir
+482,Rabeprazole 20mg (Enteric Coated) and Levosulpiride 75mg (Sustained Release) Capsules,10's,37.13,Gastrointestinal (GIT),rabeprazole:20;levosulpiride:75,cap,mr
+483,Loperamide Capsules IP 2 mg,10's,7.22,Gastrointestinal (GIT),loperamide:2,cap,ir
+484,Esomeprazole Tablets IP 40 mg,10's,21.55,Gastrointestinal (GIT),esomeprazole:40,tab,ir
+485,Promethazine Tablets IP 25 mg,10's,6.56,Anti-Emetic,promethazine:25,tab,ir
+486,Pancreatin 170mg and Activated Dimethicone 80mg Tablets,10's,51.56,Gastrointestinal (GIT),pancreatin:170;activated dimethicone:80,tab,ir
+488,Lansoprazole Capsules IP 15 mg,10's,20.63,Gastrointestinal (GIT),lansoprazole:15,cap,ir
+489,Sulfasalazine Gastro-resistant Tablets 1000mg,10's,72.19,Gastrointestinal (GIT),sulfasalazine:1000,tab,dr
+491,Itopride Tablets IP 50 mg,10's,37.13,Gastrointestinal (GIT),itopride:50,tab,ir
+492,Sulfasalazine Delayed Release Tablets 500mg,10's,25.36,Gastrointestinal (GIT),sulfasalazine:500,tab,dr
+496,Dydrogesterone Tablets IP 10 mg,10's,328.13,Gynaecology,dydrogesterone:10,tab,ir
+497,Combipack of Mifepristone Tablets IP 200mg (1 Tablet) & Misoprostol Tablets IP 200mcg (4 Tablets),1's,69.38,Gynaecology,combipack of mifepristone:200;misoprostol:0.2,tab,ir
+498,Ferrous Ascorbate 100mg and Folic Acid 1.5mg Tablets,10's,23.83,Supplement/Vitamin/Mineral,ferrous ascorbate:100;folic acid:1.5,tab,ir
+499,Norethisterone Tablets IP 5 mg,10's,13.13,Gynaecology,norethisterone:5,tab,ir
+500,Levo-Thyroxine Sodium Tablets IP 100 mcg,100's,60.00,Anti-Thyroid,levo-thyroxine:0.1,tab,ir
+501,Betamethasone Sodium Phosphate Tablets IP 0.5 mg,20's,8.25,Steroids & Hormones,betamethasone phosphate:0.5,tab,ir
+502,Deflazacort Tablets 6 mg,6's,14.75,Anti-Histaminic,deflazacort:6,tab,ir
+503,Methylprednisolone Sodium Succinate Injection 1000mg,Vial & Wfi,297.19,Steroids & Hormones,methylprednisolone:1000,inj,ir
+505,Carbimazole Tablets IP 10 mg,100's,79.41,Anti-Thyroid,carbimazole:10,tab,ir
+507,Carbimazole Tablets IP 5 mg,10's,11.34,Anti-Thyroid,carbimazole:5,tab,ir
+508,Levetiracetam Tablets IP 500 mg,10's,69.83,Central Nervous System (CNS),levetiracetam:500,tab,ir
+509,Hydroxychloroquine Tablets IP 200 mg,10's,34.18,Anti-Malarial,hydroxychloroquine:200,tab,ir
+510,Paracetamol 325mg and Tramadol 37.5mg Tablets,10's,13.62,Analgesic/Antipyretic/Anti-Inflammatory,paracetamol:325;tramadol:37.5,tab,ir
+511,Paracetamol Tablets IP 650 mg,15's,15.47,Analgesic/Antipyretic/Anti-Inflammatory,paracetamol:650,tab,ir
+512,"Aceclofenac 100mg, Paracetamol 325mg and Serratiopeptidase 15mg Tablets",10's,19.59,Analgesic/Antipyretic/Anti-Inflammatory,aceclofenac:100;paracetamol:325;serratiopeptidase:15,tab,ir
+513,Piroxicam Capsules IP 20 mg,10's,9.28,Analgesic/Antipyretic/Anti-Inflammatory,piroxicam:20,cap,ir
+516,Aceclofenac Sustained Release Tablets 200mg,10's,18.75,Analgesic/Antipyretic/Anti-Inflammatory,aceclofenac:200,tab,mr
+517,Thiocolchicoside 4mg and Aceclofenac 100mg Tablets,10's,51.57,Analgesic/Antipyretic/Anti-Inflammatory,thiocolchicoside:4;aceclofenac:100,tab,ir
+518,Baclofen Tablets IP 10 mg,10's,12.10,Analgesic/Antipyretic/Anti-Inflammatory,baclofen:10,tab,ir
+519,Ketorolac Tromethamine Tablets IP 10mg,10's,9.38,Analgesic/Antipyretic/Anti-Inflammatory,ketorolac tromethamine:10,tab,ir
+521,Tramadol Prolonged Release Tablets IP 100 mg,10's,36.09,Analgesic/Antipyretic/Anti-Inflammatory,tramadol:100,tab,mr
+523,Naproxen Tablets IP 500 mg,15's,45.00,Analgesic/Antipyretic/Anti-Inflammatory,naproxen:500,tab,ir
+528,"Paracetamol 325mg, Phenylephrine 10mg and Chlorpheniramine 2mg Tablets",10's,22.69,Analgesic/Antipyretic/Anti-Inflammatory,paracetamol:325;phenylephrine:10;chlorpheniramine:2,tab,ir
+529,Levosalbutamol 1.25mg and Ipratropium 500mcg Respules,3 ml,9.28,Respiratory,levosalbutamol:1.25;ipratropium:0.5,inhaler,ir
+530,Formoterol 6mcg and Budesonide 200mcg Rotacaps,30's,79.69,Respiratory,formoterol:0.006;budesonide:0.2,inhaler,ir
+532,Salmeterol 50mcg and Fluticasone 250mcg Rotacaps,30's,112.50,Respiratory,salmeterol:0.05;fluticasone:0.25,inhaler,ir
+537,"Ambroxol Hydrochloride 15 mg, Guaifenesin 50 mg and Levosalbutamol Sulphate 1 mg Syrup",100 ml Bottle,21.56,Respiratory,ambroxol:15;guaifenesin:50;levosalbutamol sulphate:1,syr,ir
+539,Acetylcysteine Tablets 600 mg,10's,30.00,Respiratory,acetylcysteine:600,tab,ir
+540,Levosalbutamol 1.25mg and Budesonide 1mg Respules,2 ML,28.36,Respiratory,levosalbutamol:1.25;budesonide:1,inhaler,ir
+541,Acebrophylline Capsules 100 mg,10's,22.69,Respiratory,acebrophylline:100,cap,ir
+555,Doxofylline Tablets IP 400 mg,10's,17.53,Respiratory,doxofylline:400,tab,ir
+556,Montelukast Sodium 10mg and Fexofenadine Hydrochloride 120 mg Tablets,10's,45.38,Respiratory,montelukast:10;fexofenadine:120,tab,ir
+558,Azelastine Hydrochloride 140mcg and Fluticasone Propionate 50mcg Nasal Spray,70 MD,178.13,Respiratory,azelastine:0.14;fluticasone propionate:0.05,other,ir
+560,Fluticasone Propionate Nasal Spray IP 50 mcg,100 MD,75.00,Respiratory,fluticasone propionate nasal spray:0.05,other,ir
+562,Loratadine Tablets IP 10mg,10's,9.38,Anti-Histaminic,loratadine:10,tab,ir
+564,Tiotropium Bromide 18mcg and Formoterol Fumarate Dihydrate 12mcg Rotacaps,15's,70.31,Respiratory,tiotropium bromide:0.018;formoterol fumarate dihydrate:0.012,inhaler,ir
+565,"Tiotropium Bromide 18mcg, Formoterol Fumarate Dihydrate 12mcg and Ciclesonide 400mcg Rotacaps",15's,140.63,Respiratory,tiotropium bromide:0.018;formoterol fumarate dihydrate:0.012;ciclesonide:0.4,inhaler,ir
+566,Ipratropium Bromide Respirator Solution 250mcg,15 ML,26.25,Respiratory,ipratropium bromide respirator:0.25,other,ir
+567,Salbutamol 100mcg and Ipratropium 20mcg Inhaler,200 MDI,103.13,Respiratory,salbutamol:0.1;ipratropium:0.02,inhaler,ir
+568,Salmeterol 25mcg and Fluticasone Propionate 250mcg Inhaler IP,100 MD,234.38,Respiratory,salmeterol:0.025;fluticasone propionate:0.25,inhaler,ir
+569,Sildenafil Tablets IP 50 mg,4's,10.21,Urology,sildenafil:50,tab,ir
+570,Tadalafil Tablets IP 20 mg,4's,17.02,Urology,tadalafil:20,tab,ir
+571,Tamsulosin Hydrochloride (Modified Release) 0.4mg and Dutasteride 0.5mg Tablets,15's,27.23,Urology,tamsulosin:0.4;dutasteride:0.5,tab,mr
+583,Cyproheptadine Tablets IP 4 mg,10's,4.13,Gastrointestinal (GIT),cyproheptadine:4,tab,ir
+586,"Methylcobalamin 1500mcg, L- Carnitine L- Tartrate 500mg and Folic Acid 1.5mg Tablets",10's,103.13,Supplement/Vitamin/Mineral,methylcobalamin:1.5;l- carnitine l-:500;folic acid:1.5,tab,ir
+588,Vitamin E Softgel Capsules 400 mg,10's,22.69,Supplement/Vitamin/Mineral,vitamin e softgel:400,cap,ir
+591,Methylcobalamin Injection 500 mcg,1 ML,7.22,Supplement/Vitamin/Mineral,methylcobalamin:0.5,inj,ir
+593,"Folic Acid 15mg, Cyanocobalamine 500mcg and Nicotinamide 200mg Injection",10 ML,37.50,Supplement/Vitamin/Mineral,folic acid:15;cyanocobalamine:0.5;nicotinamide:200,inj,ir
+597,Pyridoxine Tablets IP 50 mg,10's,8.44,Supplement/Vitamin/Mineral,pyridoxine:50,tab,ir
+598,Pregabalin 75mg and Methylcobalamin 750mcg Tablets,10's,39.19,Central Nervous System (CNS),pregabalin:75;methylcobalamin:0.75,tab,ir
+599,Pregabalin Tablets 75 mg,10's,24.96,Central Nervous System (CNS),pregabalin:75,tab,ir
+601,Disulfiram Tablets IP 500 mg,4's,6.56,Anti-Alcoholism,disulfiram:500,tab,ir
+603,"Cetirizine Dihydrochloride 5mg, Phenylephrine Hydrochloride 10mg and Paracetamol 325mg Tablets",10's,17.54,Analgesic/Antipyretic/Anti-Inflammatory,cetirizine dihydrochloride:5;phenylephrine:10;paracetamol:325,tab,ir
+610,"Paracetamol 125mg, Phenylephrine Hydrochloride 5mg and Cetirizine Dihydrochloride 2mg Suspension",60 ML,14.07,Respiratory,paracetamol:125;phenylephrine:5;cetirizine dihydrochloride:2,syr,ir
+611,Cyproheptadine Hydrochloride Syrup IP 2mg,200 ml,28.13,Gastrointestinal (GIT),cyproheptadine:2,syr,ir
+613,"Diclofenac Potassium 50mg, Paracetamol 325mg and Serratiopeptidase 10mg Tablets",10's,20.42,Analgesic/Antipyretic/Anti-Inflammatory,diclofenac:50;paracetamol:325;serratiopeptidase:10,tab,ir
+625,Bromhexine Hydrochloride 8mg and Phenylephrine Hydrochloride 5mg Tablets,15's,11.25,Respiratory,bromhexine:8;phenylephrine:5,tab,ir
+627,Etophylline 115mg and Theophylline 35mg Prolonged Release Tablets IP,10's,7.50,Respiratory,etophylline:115;theophylline:35,tab,mr
+628,Etophylline 231mg and Theophylline 69mg Prolonged Release Tablets IP,10's,14.75,Respiratory,etophylline:231;theophylline:69,tab,mr
+629,"Inhalent Softgel Capsules (Camphor 25mg, Chlorothymol 5mg, Eucalyptol 130mg, Menthol 55mg, Turpineol 110mg)",10's,26.25,Respiratory,camphor:25;chlorothymol:5;eucalyptol:130;menthol:55;turpineol:110,cap,ir
+631,Etamsylate Tablets 500 mg,10's,12.19,Coagulants,etamsylate:500,tab,ir
+632,Etamsylate Tablets 250 mg,10's,8.44,Coagulants,etamsylate:250,tab,ir
+637,"Aceclofenac 100mg, Paracetamol 325mg and Chlorzoxazone 250mg Tablets",10's,16.50,Analgesic/Antipyretic/Anti-Inflammatory,aceclofenac:100;paracetamol:325;chlorzoxazone:250,tab,ir
+643,"Paracetamol 125mg, Chlorpheniramine 1mg and Sodium Citrate 60mg Syrup in Flavour base",60 ml Bottle,16.88,Respiratory,paracetamol:125;chlorpheniramine:1;sodium citrate:60,syr,ir
+644,Phenylephrine Hydrochloride 5mg and Chlorpheniramine Maleate 2mg Drops,15 ml Bottle,18.75,Respiratory,phenylephrine:5;chlorpheniramine:2,drops,ir
+645,"Nimesulid 100mg, Paracetamol 325mg and Chlorzoxazone 375mg Tablets",10's,18.75,Analgesic/Antipyretic/Anti-Inflammatory,nimesulid:100;paracetamol:325;chlorzoxazone:375,tab,ir
+649,Dicyclomine Hydrochloride 10mg and Simethicone 40mg Oral Drops,10 ml Bottle,10.31,Gastrointestinal (GIT),dicyclomine:10;simethicone:40,drops,ir
+650,Mefenamic Acid 500mg and Paracetamol 325mg Tablets,10's,17.53,Analgesic/Antipyretic/Anti-Inflammatory,mefenamic acid:500;paracetamol:325,tab,ir
+666,Pheniramine Maleate Injection IP 22.75 mg,2 ML,3.75,Anti-Histaminic,pheniramine:22.75,inj,ir
+670,"Glucosamine 750mg , Diacerein 50mg and Methylsulfonylmethane 250mg Tablets",10's,51.05,Ortho,glucosamine:750;diacerein:50;methylsulfonylmethane:250,tab,ir
+671,Glucosamine 500mg and Diacerein 50mg Tablets,10's,51.56,Ortho,glucosamine:500;diacerein:50,tab,ir
+673,Biotin Tablets 10mg,10's,31.88,Supplement/Vitamin/Mineral,biotin:10,tab,ir
+677,Flupentixol Tablets 0.5 mg,10's,10.31,Central Nervous System (CNS),flupentixol:0.5,tab,ir
+679,Nalidixic Acid Tablets IP 500 mg,10's,15.94,Urology,nalidixic acid:500,tab,ir
+680,Finasteride Tablets IP 5mg,10's,41.25,Urology,finasteride:5,tab,ir
+682,Rabeprazole 20mg and Domperidone 10mg Capsules,10's,20.63,Gastrointestinal (GIT),rabeprazole:20;domperidone:10,cap,ir
+683,Rabeprazole Sodium (Gastro-resistant) 20mg and Itopride Hydrochloride Prolonged release 150mg Capsules IP,10's,41.25,Gastrointestinal (GIT),rabeprazole:20;itopride:150,cap,mr
+685,Pantoprazole Sodium 40 mg (Enteric Coated) and Itopride Hydrochloride 150 mg (Sustained Release) Capsules,10's,46.88,Gastrointestinal (GIT),pantoprazole:40;itopride:150,cap,mr
+689,Clotrimazole Vaginal Tablets IP 100mg,10's,15.47,Antibiotics,clotrimazole vaginal:100,tab,ir
+707,Piroxicam Dispersible Tablets 10 mg,10's,9.38,Analgesic/Antipyretic/Anti-Inflammatory,piroxicam:10,tab,ir
+708,Piroxicam Dispersible Tablets 20 mg,10's,19.69,Analgesic/Antipyretic/Anti-Inflammatory,piroxicam:20,tab,ir
+709,Piroxicam with bezyl alcohol Injection 20 mg,1 ml,5.63,Analgesic/Antipyretic/Anti-Inflammatory,piroxicam with bezyl alcohol:20,inj,ir
+710,Piroxicam with bezyl alcohol Injection 40 mg,2 ml,11.25,Analgesic/Antipyretic/Anti-Inflammatory,piroxicam with bezyl alcohol:40,inj,ir
+713,Glibenclamide 5mg and Metformin Hydrochloride 500mg Tablets IP,10's,12.38,Anti-Diabetic,glibenclamide:5;metformin:500,tab,ir
+717,Etodolac Tablets IP 300mg,10's,35.06,Analgesic/Antipyretic/Anti-Inflammatory,etodolac:300,tab,ir
+718,Escitalopram Oxelate 10mg and Clonazepam 0.5mg Tablets IP,10's,15.47,Central Nervous System (CNS),escitalopram oxelate:10;clonazepam:0.5,tab,ir
+733,Progesterone Sustained Release Tablets 200 mg,10's,152.81,Gynaecology,progesterone:200,tab,mr
+734,Dehydroepiandrosterone (Micronized) 25 mg Capsule,10's,65.63,Gynaecology,dehydroepiandrosterone:25,cap,ir
+736,Megestrol Acetate Tablets IP 40mg,10's,131.25,Oncology,megestrol acetate:40,tab,ir
+739,Cefuroxime Axetil Tablets IP 125mg,6's,32.81,Antibiotics,cefuroxime axetil:125,tab,ir
+740,Clarithromycin Tablets IP 250 mg,10's,76.88,Antibiotics,clarithromycin:250,tab,ir
+741,Cefpodoxime Proxetil Dispersible Tablets 50 mg,10's,27.19,Antibiotics,cefpodoxime proxetil:50,tab,ir
+746,Valganciclovir Hydrochloride Tablets USP 450 mg,10's,1740.00,Anti-viral,valganciclovir:450,tab,ir
+747,Glimepiride Tablets IP 3mg,10's,6.81,Anti-Diabetic,glimepiride:3,tab,ir
+748,Glimepiride Tablets IP 4mg,10's,8.25,Anti-Diabetic,glimepiride:4,tab,ir
+757,Cefuroxime Injection IP 1500mg,Vial & Wfi,65.63,Antibiotics,cefuroxime:1500,inj,ir
+759,Rosuvastatin Tablets IP 10mg,15's,19.28,Cardiovascular System (CVS),rosuvastatin:10,tab,ir
+762,Nortriptyline Tablets IP 25mg,10's,15.00,Central Nervous System (CNS),nortriptyline:25,tab,ir
+764,Etizolam Tablets IP 0.5mg,10's,10.21,Central Nervous System (CNS),etizolam:0.5,tab,ir
+766,L-Methylfolate calcium 7.5mg Tablet,10's,55.31,Supplement/Vitamin/Mineral,l-methylfolate calcium:7.5,tab,ir
+767,Metformin Hydrochloride 1000mg (Prolonged Release) and Glimepiride 2mg Tablets IP,10's,37.43,Anti-Diabetic,metformin:1000;glimepiride:2,tab,mr
+768,Acetazolamide Tablets IP 250mg,10's,18.00,Altitude Sickness,acetazolamide:250,tab,ir
+769,Acetylsalicylic Acid (Aspirin) Gastro-resistant Tablets IP 325mg,14's,7.50,Cardiovascular System (CVS),acetylsalicylic acid:325,tab,dr
+781,Alprazolam 0.25mg and Fluoxetine 20mg Tablets,10's,13.13,Central Nervous System (CNS),alprazolam:0.25;fluoxetine:20,tab,ir
+784,Amisulpride Tablets IP 50mg,10's,29.06,Central Nervous System (CNS),amisulpride:50,tab,ir
+785,Amitriptyline Hydrochloride Tablets IP 25mg,15's,9.08,Central Nervous System (CNS),amitriptyline:25,tab,ir
+786,Amitriptyline Hydrochloride Tablets IP 10mg,10's,6.81,Central Nervous System (CNS),amitriptyline:10,tab,ir
+788,Anastrozole Tablets IP 1mg,10's,44.00,Oncology,anastrozole:1,tab,ir
+790,Aspirin Enteric Coated Tablets IP 75mg,14's,2.81,Cardiovascular System (CVS),aspirin:75,tab,dr
+791,Atenolol 25mg and Amlodipine 5mg Tablets IP,14's,16.50,Cardiovascular System (CVS),atenolol:25;amlodipine:5,tab,ir
+793,Atenolol Tablets IP 25mg,14's,6.19,Cardiovascular System (CVS),atenolol:25,tab,ir
+796,Aspirin Gastro-resistant 75mg and Atorvastatin 10mg Capsules IP,10's,16.50,Cardiovascular System (CVS),aspirin:75;atorvastatin:10,cap,dr
+806,Bicalutamide Tablets IP 50mg,10's,60.00,Oncology,bicalutamide:50,tab,ir
+809,Bortezomib Injection IP 3.5 mg,Vial,1020.94,Oncology,bortezomib:3.5,inj,ir
+812,Bromocriptine Mesylate Tablets IP 2.5mg,10's,82.50,Central Nervous System (CNS),bromocriptine:2.5,tab,ir
+814,Cabergoline Tablets IP 0.5mg,4's,159.38,Gynaecology,cabergoline:0.5,tab,ir
+816,Calcium Acetate Tablets 667mg,10's,26.25,Supplement/Vitamin/Mineral,calcium acetate:667,tab,ir
+821,Carvedilol Tablets IP 6.25mg,10's,7.94,Cardiovascular System (CVS),carvedilol:6.25,tab,ir
+830,Chlordiazepoxide 10mg and Trifluoperazine 1mg Tablets,10's,14.06,Central Nervous System (CNS),chlordiazepoxide:10;trifluoperazine:1,tab,ir
+832,Chlorthalidone Tablets IP 12.5mg,10's,14.75,Cardiovascular System (CVS),chlorthalidone:12.5,tab,ir
+835,Glucosamine Sulphate 500mg and Chondroitin 400mg Tablets,10's,79.69,Ortho,glucosamine sulphate:500;chondroitin:400,tab,ir
+837,Cilnidipine Tablets IP 20mg,10's,20.42,Cardiovascular System (CVS),cilnidipine:20,tab,ir
+838,Cilostazol Tablets IP 50mg,10's,68.07,Cardiovascular System (CVS),cilostazol:50,tab,ir
+840,Citicoline Tablets IP 500mg,10's,207.28,Central Nervous System (CNS),citicoline:500,tab,ir
+844,Clonazepam Tablets IP 1mg,10's,9.08,Central Nervous System (CNS),clonazepam:1,tab,ir
+850,Cyclosporin capsules IP 50mg,5's,120.00,Immunosuppressant,cyclosporin:50,cap,ir
+851,Dacarbazine Injection IP 200mg,VIAL,176.25,Oncology,dacarbazine:200,inj,ir
+853,Daunorubicin Hydrochloride Injection IP 20mg,vial,204.00,Oncology,daunorubicin:20,inj,ir
+865,Diacerein Capsules IP 50mg,10's,42.19,Ortho,diacerein:50,cap,ir
+875,Donepezil Hydrochloride Tablets IP 10mg,10's,23.44,Central Nervous System (CNS),donepezil:10,tab,ir
+878,Drotaverine Hydrochloride 80mg and Mefenamic Acid 250mg Tablets,10's,18.75,Gastrointestinal (GIT),drotaverine:80;mefenamic acid:250,tab,ir
+879,Drotaverine Hydrochloride Tablets IP 40mg,10's,7.50,Gastrointestinal (GIT),drotaverine:40,tab,ir
+881,Ebastine Tablets IP 10mg,10's,18.75,Anti-Histaminic,ebastine:10,tab,ir
+882,Efavirenz Tablets IP 600mg,30's,510.00,Anti-Retroviral,efavirenz:600,tab,ir
+885,Ethinylestradiol 0.05mg and Levonorgestrel 0.25mg Tablets IP,21's,30.00,Gynaecology,ethinylestradiol:0.05;levonorgestrel:0.25,tab,ir
+888,Febuxostat Tablets 40mg,10's,20.63,Ortho,febuxostat:40,tab,ir
+889,Febuxostat Tablets 80mg,10's,35.07,Ortho,febuxostat:80,tab,ir
+897,Formoterol 6mcg and Fluticasone Propionate 250mcg Inhaler,120 MDI,271.88,Respiratory,formoterol:0.006;fluticasone propionate:0.25,inhaler,ir
+899,Frusemide 20mg and Spironolactone 50mg Tablets,10's,28.88,Diuretic,frusemide:20;spironolactone:50,tab,ir
+900,Gabapentin 100mg and Methylcobalamin 500mcg Tablets,10's,37.43,Central Nervous System (CNS),gabapentin:100;methylcobalamin:0.5,tab,ir
+901,Gabapentin Capsules IP 300mg,10's,28.36,Central Nervous System (CNS),gabapentin:300,cap,ir
+904,Metformin Hydrochloride 500mg (Prolonged release) and Glimepiride 1mg Tablets IP,10's,18.15,Anti-Diabetic,metformin:500;glimepiride:1,tab,mr
+906,Glyceryl Trinitrate Controlled Release Tablets 2.6mg (Nitroglycerin Controlled Release Tablets),30's,51.57,Cardiovascular System (CVS),glyceryl trinitrate:2.6,tab,mr
+912,Hydrochlorothiazide Tablets IP 12.5mg,10's,5.63,Cardiovascular System (CVS),hydrochlorothiazide:12.5,tab,ir
+913,Hydrocortisone Sodium Succinate Injection IP 100mg,Vial,20.00,Steroids & Hormones,hydrocortisone:100,inj,ir
+915,Hydroxyzine Hydrochloride Tablets IP 10mg,10's,7.94,Anti-Histaminic,hydroxyzine:10,tab,ir
+916,Imatinib Mesylate Tablets IP 400mg,10's,232.03,Oncology,imatinib:400,tab,ir
+917,Imipramine Hydrochloride Tablets IP 25mg,10's,4.69,Central Nervous System (CNS),imipramine:25,tab,ir
+923,Isosorbidemononitrate Tablets IP 20mg,10's,8.25,Cardiovascular System (CVS),isosorbidemononitrate:20,tab,ir
+924,Isoxsuprine Hydrochloride Tablets IP 10mg,50's,42.19,Cardiovascular System (CVS),isoxsuprine:10,tab,ir
+931,Lamotrigine Tablets 100mg,10's,41.25,Central Nervous System (CNS),lamotrigine:100,tab,ir
+933,Leflunomide Tablets IP 20mg,10's,76.32,Ortho,leflunomide:20,tab,ir
+934,Lenalidomide Capsules 10mg,10's,294.00,Oncology,lenalidomide:10,cap,ir
+935,Letrozole Tablets IP 2.5mg,10's,31.88,Oncology,letrozole:2.5,tab,ir
+936,Leuprolide Acetate Injections 3.75mg,1's,1687.50,Oncology,leuprolide acetate:3.75,other,ir
+938,Levocarnitine Injections 1gm,5 ml,65.63,Supplement/Vitamin/Mineral,levocarnitine:1000,other,ir
+939,Levocarnitine Tablets 500mg,10's,52.50,Supplement/Vitamin/Mineral,levocarnitine:500,tab,ir
+944,Levosalbutamol Inhaler 50mcg,200 Mdi,77.81,Respiratory,levosalbutamol:0.05,inhaler,ir
+945,Levosulpiride Tablets 25mg,10's,10.31,Gastrointestinal (GIT),levosulpiride:25,tab,ir
+947,Lithium Carbonate Prolonged Release Tablets IP 450mg,10's,18.75,Central Nervous System (CNS),lithium carbonate:450,tab,mr
+948,Lorazepam Tablets IP 1mg,10's,10.31,Central Nervous System (CNS),lorazepam:1,tab,ir
+949,Lorazepam Tablets IP 2mg,10's,12.38,Central Nervous System (CNS),lorazepam:2,tab,ir
+954,Medroxyprogesterone Acetate Tablets IP 10mg,10's,24.38,Gynaecology,medroxyprogesterone acetate:10,tab,ir
+956,Mefloquine Hydrochloride Tablets IP 250mg,4's,106.88,Anti-Malarial,mefloquine:250,tab,ir
+957,Memantine Hydrochloride Tablets IP 10mg,10's,23.44,Central Nervous System (CNS),memantine:10,tab,ir
+960,Metformin Sustained Release Tablets IP 850mg,10's,20.42,Anti-Diabetic,metformin:850,tab,mr
+968,Mirtazapine Tablets IP 15mg,10's,30.94,Central Nervous System (CNS),mirtazapine:15,tab,ir
+972,Mycophenolate Mofetil Tablets IP 500mg,10's,180.00,Immunosuppressant,mycophenolate mofetil:500,tab,ir
+974,Natural Micronised Progesterone Capsules 100mg,10's,62.81,Gynaecology,natural micronised progesterone:100,cap,ir
+975,Nebivolol 5mg and Hydrochlorothiazide 12.5mg Tablets,10's,61.88,Cardiovascular System (CVS),nebivolol:5;hydrochlorothiazide:12.5,tab,ir
+976,Nebivolol Tablets IP 2.5mg,10's,16.50,Cardiovascular System (CVS),nebivolol:2.5,tab,ir
+986,Nitrazepam Tablets I.P 10mg,10's,9.28,Central Nervous System (CNS),nitrazepam:10,tab,ir
+987,Nitrofurantoin Tablets I.P 100mg,10's,18.15,Urology,nitrofurantoin:100,tab,ir
+990,Olanzapine Tablets IP 10mg,10's,9.08,Central Nervous System (CNS),olanzapine:10,tab,ir
+991,Olanzapine Tablets IP 5mg,10's,6.81,Central Nervous System (CNS),olanzapine:5,tab,ir
+992,Olmesartan Medoxomil Tablets IP 20mg,10's,17.53,Cardiovascular System (CVS),olmesartan medoxomil:20,tab,ir
+994,Oxaliplatin Injections IP 50mg,Vial,445.31,Oncology,oxaliplatin:50,other,ir
+999,Paroxetine Prolonged Release Tablets IP 37.5mg,10's,60.00,Central Nervous System (CNS),paroxetine:37.5,tab,mr
+1005,Phenobarbitone Tablets IP 30mg,30's,15.94,Central Nervous System (CNS),phenobarbitone:30,tab,ir
+1009,Pioglitazone Tablets IP 15 mg,10's,9.08,Anti-Diabetic,pioglitazone:15,tab,ir
+1012,Piracetam Tablets 400mg,10's,17.53,Central Nervous System (CNS),piracetam:400,tab,ir
+1026,Propranolol Tablets IP 10mg,10's,5.68,Cardiovascular System (CVS),propranolol:10,tab,ir
+1031,Quetiapine Fumarate Tablets IP 200mg,10's,60.94,Central Nervous System (CNS),quetiapine fumarate:200,tab,ir
+1032,Quetiapine Tablets IP 100mg,10's,34.03,Central Nervous System (CNS),quetiapine:100,tab,ir
+1041,Risperidone 4mg and Trihexiphenidyl 2mg Tablets,10's,14.75,Central Nervous System (CNS),risperidone:4;trihexiphenidyl:2,tab,ir
+1042,Risperidone Tablets IP 4mg,10's,8.44,Central Nervous System (CNS),risperidone:4,tab,ir
+1044,Rosuvastatin Tablets IP 5mg,10's,13.62,Cardiovascular System (CVS),rosuvastatin:5,tab,ir
+1049,Sertraline Tablets IP 50mg,10's,18.57,Central Nervous System (CNS),sertraline:50,tab,ir
+1050,Sertraline Tablets IP 100mg,10's,20.63,Central Nervous System (CNS),sertraline:100,tab,ir
+1051,Sertraline Tablets IP 25mg,10's,14.06,Central Nervous System (CNS),sertraline:25,tab,ir
+1059,Sodium Valproate Enteric Coated Tablets IP 200mg,10's,17.53,Central Nervous System (CNS),valproate:200,tab,dr
+1060,Sodium Valproate Gastro-Resistant Tablets IP 300mg,10's,20.63,Central Nervous System (CNS),valproate:300,tab,dr
+1062,Sofosbuvir Tablets IP 400mg,28's in a bottle,4125.00,Hepato-Protective,sofosbuvir:400,tab,ir
+1072,Tamsulosin Hydrochloride Prolonged Release Capsules IP 0.4mg,10's,22.69,Urology,tamsulosin:0.4,cap,mr
+1073,Telmisartan 40mg and Metoprolol 25mg Tablets,10's,30.94,Cardiovascular System (CVS),telmisartan:40;metoprolol:25,tab,ir
+1074,Telmisartan 80mg and Hydrochlorothiazide 12.5mg Tablets IP,10's,23.72,Cardiovascular System (CVS),telmisartan:80;hydrochlorothiazide:12.5,tab,ir
+1075,Teneligliptin Tablets IP 20mg,10's,20.63,Anti-Diabetic,teneligliptin:20,tab,ir
+1076,Tenofovir Disoproxil Fumarate Tablets IP 300 mg,30's,202.13,Anti-Retroviral,tenofovir disoproxil fumarate:300,tab,ir
+1081,Tizanidine Tablets I.P 2mg,10's,10.31,Analgesic/Antipyretic/Anti-Inflammatory,tizanidine:2,tab,ir
+1087,Trihexyphenidyl Hydrochloride Tablets IP 2mg (Benzhexol Hydrochloride Tablets IP 2mg),10's,6.81,Central Nervous System (CNS),trihexyphenidyl:2;benzhexol:2,tab,ir
+1088,Trimetazidine Hydrochloride Modified Release Tablets 35 mg,10's,22.69,Cardiovascular System (CVS),trimetazidine:35,tab,mr
+1091,Vecuronium Bromide Injection I.P 4mg,Vial,45.00,Anaesthetics,vecuronium bromide:4,inj,ir
+1098,Metformin Hydrochloride 500mg (Sustained Release) and Voglibose 0.2mg Tablets,10's,14.44,Anti-Diabetic,metformin:500;voglibose:0.2,tab,mr
+1099,Metformin Hydrochloride 500mg and Voglibose 0.3mg Tablets,10's,17.02,Anti-Diabetic,metformin:500;voglibose:0.3,tab,ir
+1105,Zolpidem Tablets IP 10mg,10's,18.57,Central Nervous System (CNS),zolpidem:10,tab,ir
+1106,Metoprolol Succinate 50mg (Extended Release) and Telmisartan 40mg Tablets,10's,32.90,Cardiovascular System (CVS),metoprolol:50;telmisartan:40,tab,mr
+1108,Sildenafil Tablets IP 100 mg,4's,10.32,Urology,sildenafil:100,tab,ir
+1110,Clobazam Tablet IP 5mg,10's,15.47,Central Nervous System (CNS),clobazam:5,tab,ir
+1111,Gabapentin 400mg and Nortriptyline 10mg Tablets,10's,56.72,Central Nervous System (CNS),gabapentin:400;nortriptyline:10,tab,ir
+1112,Cinnarizine Tablets IP 25mg,10's,7.94,Central Nervous System (CNS),cinnarizine:25,tab,ir
+1123,Clomipramine Hydrochloride Sustained release Tablets 75mg,10's,51.56,Central Nervous System (CNS),clomipramine:75,tab,mr
+1124,Fluvoxamine Maleate Tablets IP 100mg,10's,69.38,Central Nervous System (CNS),fluvoxamine:100,tab,ir
+1125,Aripiprazole Tablets IP 5mg,10's,13.13,Central Nervous System (CNS),aripiprazole:5,tab,ir
+1129,Teneligliptin 20mg and Metformin Hydrochloride 500mg (Sustained Release) Tablets IP,10's,30.94,Anti-Diabetic,teneligliptin:20;metformin:500,tab,mr
+1130,Teneligliptin 20mg and Metformin Hydrochloride 1000mg (Sustained Release) Tablets IP,10's,41.25,Anti-Diabetic,teneligliptin:20;metformin:1000,tab,mr
+1131,Natural Micronised Progesterone Capsules 200mg,10's,117.19,Gynaecology,natural micronised progesterone:200,cap,ir
+1135,Diacerein 50mg and Glucosamine Sulphate 750mg Tablets,10's,46.88,Ortho,diacerein:50;glucosamine sulphate:750,tab,ir
+1149,Lisinopril Tablets IP 10mg,15's,21.56,Cardiovascular System (CVS),lisinopril:10,tab,ir
+1152,Carbamazepine Prolonged-release Tablets IP 200mg,10's,14.06,Central Nervous System (CNS),carbamazepine:200,tab,mr
+1154,Diethylcarbamazine Citrate Tablets IP 100mg,30's,17.00,Anthelmintic,diethylcarbamazine citrate:100,tab,ir
+1156,Metoprolol Succinate 25mg (Extended Release) and Amlodipine Besilate 5mg Tablets IP,7's,12.00,Cardiovascular System (CVS),metoprolol:25;amlodipine:5,tab,mr
+1157,Doxylamine Succinate 20mg and Pyridoxine Hydrochloride 20mg Tablets,10's,14.06,Gynaecology,doxylamine:20;pyridoxine:20,tab,ir
+1166,Mefenamic Acid Tablets 250 mg,10's,9.38,Analgesic/Antipyretic/Anti-Inflammatory,mefenamic acid:250,tab,ir
+1167,Mefenamic Acid Tablets 500 mg,10's,17.53,Analgesic/Antipyretic/Anti-Inflammatory,mefenamic acid:500,tab,ir
+1178,5-Flurouracil Injection 500mg,10 ml,11.50,Oncology,flurouracil:500,inj,ir
+1181,Carboplatin Injection IP 150mg,15 ml Vial,386.72,Oncology,carboplatin:150,inj,ir
+1182,Carboplatin Injection IP 450mg,45 ml Vial,1600.31,Oncology,carboplatin:450,inj,ir
+1183,Cyclophosphamide Injection IP 500 mg,VIAL,35.00,Oncology,cyclophosphamide:500,inj,ir
+1186,Cyclosporin Capulses IP 25mg,5's,72.00,Immunosuppressant,cyclosporin capulses:25,other,ir
+1187,Cyclosporine Capsules IP 100 mg,5's,230.00,Immunosuppressant,cyclosporine:100,cap,ir
+1191,Glycopyrrolate Injection IP 0.2mg,1 ml,6.56,Gastrointestinal (GIT),glycopyrrolate:0.2,inj,ir
+1199,Hydroxyurea Capsules IP 500mg,10's,44.00,Oncology,hydroxyurea:500,cap,ir
+1201,Ifosfamide Injection IP 1gm,VIAL,159.38,Oncology,ifosfamide:1000,inj,ir
+1211,Docetaxel Injection IP 80 mg,VIAL,1687.50,Oncology,docetaxel:80,inj,ir
+1212,Docetaxel Injection IP 120 mg,VIAL,2531.25,Oncology,docetaxel:120,inj,ir
+1213,Erlotinib Tablets IP 150 mg,10's Bottle,656.25,Oncology,erlotinib:150,tab,ir
+1214,Gefitinib Tablets IP 250 mg,10's,412.50,Oncology,gefitinib:250,tab,ir
+1215,Pemetrexed Injection IP 100 mg,VIAL,759.38,Oncology,pemetrexed:100,inj,ir
+1216,Pemetrexed Injection IP 500 mg,VIAL,2165.63,Oncology,pemetrexed:500,inj,ir
+1217,Temozolomide Capsules IP 100mg,5's in Bottle,1371.56,Oncology,temozolomide:100,cap,ir
+1218,Temozolomide Capsules IP 250 mg,5's,649.00,Oncology,temozolomide:250,cap,ir
+1220,Oseltamivir Capsules IP 75mg,10's,178.13,Anti-Viral,oseltamivir:75,cap,ir
+1221,Thyroxine Sodium Tablets IP 50mcg,100's in Bottle,55.65,Anti-Thyroid,levothyroxine:0.05,tab,ir
+1222,Artemether 80mg and Lumefantrine 480mg Tablets,6's,28.13,Anti-Malarial,artemether:80;lumefantrine:480,tab,ir
+1223,"Carbonyl Iron 50mg, Folic Acid 0.5mg and Zinc 61.8mg Capsules",15's,22.69,Supplement/Vitamin/Mineral,carbonyl iron:50;folic acid:0.5;zinc:61.8,cap,ir
+1225,Orlistat Capsules 120 mg,10's,147.47,Weight management,orlistat:120,cap,ir
+1227,Triamcinolone Tablets IP 4mg,10's,32.81,Steroids & Hormones,triamcinolone:4,tab,ir
+1228,Gabapentin 300mg and Amitriptyline 10mg Tablets,10's,56.72,Respiratory,gabapentin:300;amitriptyline:10,tab,ir
+1236,Albendazole Tablets IP 400mg,1's,3.40,Anthelmintic,albendazole:400,tab,ir
+1238,Prazosin Hydrochloride Sustained Release Tablets 2.5 mg,30's,61.88,Cardiovascular System (CVS),prazosin:2.5,tab,mr
+1240,Gliclazide 80mg and Metformin Hydrochloride 500mg Tablets,10's,29.49,Anti-Diabetic,gliclazide:80;metformin:500,tab,ir
+1241,Cefaclor Dispersible Tablets 250 mg,10's,185.63,Antibiotics,cefaclor:250,tab,ir
+1246,Fluconazole Tablets IP 150 mg,1's,5.68,Anti-Fungal,fluconazole:150,tab,ir
+1248,"Haematinic Syrup of Iron 32mg ,Folic Acid 0.5mg and Vitamin B12 7.5mcg",200 ml Bottle,43.32,Supplement/Vitamin/Mineral,haematinic of iron:32;folic acid:0.5;vitamin b:0.008,syr,ir
+1251,Vitamin B6 (Pyridoxine Hydrochloride) Tablets IP 100mg,10's,20.63,Supplement/Vitamin/Mineral,vitamin b:100,tab,ir
+1254,"Diphenhydramine 13-15mg, Ammonium Chloride 135-150mg , Sodium Citrate 57-85mg, Menthol 0.9-2.6mg Cough Syrup",100 ml Bottle,18.57,Respiratory,diphenhydramine:15;ammonium chloride:150;sodium citrate:85;menthol:2.6,syr,ir
+1255,Acebrophylline 200mg (Sustained Release) and Montelukast 10mg Tablets,10's,56.72,Respiratory,acebrophylline:200;montelukast:10,tab,mr
+1257,Allylestrenol Tablets 5 mg,10's,30.94,Gynaecology,allylestrenol:5,tab,ir
+1261,Amiloride 2.5mg and Hydrochlorothiazide 25mg Tablet IP,10's,14.06,Cardiovascular System (CVS),amiloride:2.5;hydrochlorothiazide:25,tab,ir
+1263,Ampicillin Capsules IP 500 mg,10's,37.50,Antibiotics,ampicillin:500,cap,ir
+1281,Chlordiazepoxide Tablets IP 10 mg,10's,19.69,Central Nervous System (CNS),chlordiazepoxide:10,tab,ir
+1283,Chlorthalidone Tablets IP 6.25 mg,10's,10.32,Cardiovascular System (CVS),chlorthalidone:6.25,tab,ir
+1284,Cilnidipine 10mg and Telmisartan 40mg Tablets,10's,24.96,Cardiovascular System (CVS),cilnidipine:10;telmisartan:40,tab,ir
+1285,Cinitapride Tablets 1 mg,10's,28.13,Gastrointestinal (GIT),cinitapride:1,tab,ir
+1297,Ranitidine 150mg and Domperidone 10mg Tablets,15's,15.47,Gastrointestinal (GIT),ranitidine:150;domperidone:10,tab,ir
+1298,Donepezil Tablets IP 5 mg,10's,20.63,Central Nervous System (CNS),donepezil:5,tab,ir
+1301,Drotaverine 80mg and Aceclofenac 100mg Tablets,10's,34.03,Analgesic/Antipyretic/Anti-Inflammatory,drotaverine:80;aceclofenac:100,tab,ir
+1302,Duloxetine Gastro-resistant Tablets IP 20 mg,10's,27.84,Central Nervous System (CNS),duloxetine:20,tab,dr
+1306,Escitalopram Oxalate 5mg and Clonazepam 0.5mg Tablets IP,10's,14.75,Central Nervous System (CNS),escitalopram oxalate:5;clonazepam:0.5,tab,ir
+1307,Ethinylestradiol 0.03mg and Desogestrel 0.15mg Tablets,21's,90.00,Gynaecology,ethinylestradiol:0.03;desogestrel:0.15,tab,ir
+1308,Ethinylestradiol 0.03mg and Levonorgestrel 0.15mg Tablets IP,21's,35.00,Gynaecology,ethinylestradiol:0.03;levonorgestrel:0.15,tab,ir
+1310,Faropenem Tablets 200mg,6's,281.25,Antibiotics,faropenem:200,tab,ir
+1311,Fenofibrate Tablets IP 145 mg,10's,20.63,Cardiovascular System (CVS),fenofibrate:145,tab,ir
+1312,Flavoxate Tablets IP 200 mg,15's,56.25,Urology,flavoxate:200,tab,ir
+1315,Fluticasone Furoate Nasal Spray 27.5mcg,120 MDI,129.38,Respiratory,fluticasone furoate nasal spray:0.028,other,ir
+1319,Gabapentin Tablets IP 100 mg,10's,15.88,Central Nervous System (CNS),gabapentin:100,tab,ir
+1328,Isoxsuprine Injection IP 5 mg,2 ml Vial,9.38,Gynaecology,isoxsuprine:5,inj,ir
+1341,Mebendazole Tablets IP 100 mg,6's,8.44,Anthelmintic,mebendazole:100,tab,ir
+1342,Mebeverine Hydrochloride Tablets IP 200mg,10's,52.50,Gastrointestinal (GIT),mebeverine:200,tab,ir
+1344,Meropenem 1000mg and Sulbactam 500mg Injection,Vial & Wfi,268.13,Antibiotics,meropenem:1000;sulbactam:500,inj,ir
+1345,Meropenem Injection IP 500 mg,Vial & Wfi,154.69,Antibiotics,meropenem:500,inj,ir
+1348,Methylprednisolone Tablets IP 4mg,10's,17.02,Steroids & Hormones,methylprednisolone:4,tab,ir
+1353,Mirtazapine Tablets IP 7.5mg,10's,12.19,Central Nervous System (CNS),mirtazapine:7.5,tab,ir
+1354,Modafinil Tablets IP 200mg,10's,78.75,Central Nervous System (CNS),modafinil:200,tab,ir
+1359,Naproxen Tablets IP 250 mg,15's,23.72,Analgesic/Antipyretic/Anti-Inflammatory,naproxen:250,tab,ir
+1367,"Olmesartan 20mg, Amlodipine 5mg and Hydrochlorothiazide 12.5mg Tablets",10's,43.11,Cardiovascular System (CVS),olmesartan:20;amlodipine:5;hydrochlorothiazide:12.5,tab,ir
+1368,Olmesartan Medoxomil 20mg and Hydrochlorothiazide 12.5mg Tablets IP,10's,27.84,Cardiovascular System (CVS),olmesartan medoxomil:20;hydrochlorothiazide:12.5,tab,ir
+1375,Phenobarbitone Tablets IP 60 mg,30's,28.88,Central Nervous System (CNS),phenobarbitone:60,tab,ir
+1382,Prasugrel Tablets IP 10 mg,10's,68.07,Cardiovascular System (CVS),prasugrel:10,tab,ir
+1383,Pregabalin 75mg and Nortriptyline 10mg Tablets,10's,35.17,Central Nervous System (CNS),pregabalin:75;nortriptyline:10,tab,ir
+1384,Quetiapine Tablets IP 25 mg,10's,10.31,Central Nervous System (CNS),quetiapine:25,tab,ir
+1392,Aspirin Gastro Resistant 75mg and Rosuvastatin 10mg Capsules IP,10's,38.16,Cardiovascular System (CVS),aspirin:75;rosuvastatin:10,cap,dr
+1393,Rosuvastatin 10mg and Clopidogrel 75mg Capsules,10's,43.32,Cardiovascular System (CVS),rosuvastatin:10;clopidogrel:75,cap,ir
+1409,Teicoplanin Injection IP 400mg,1 ml Vial,750.00,Antibiotics,teicoplanin:400,inj,ir
+1410,"Telmisartan 40mg, Amlodipine 5mg and Hydrochlorothiazide 12.5mg Tablets",10's,21.55,Cardiovascular System (CVS),telmisartan:40;amlodipine:5;hydrochlorothiazide:12.5,tab,ir
+1411,Telmisartan 40mg and Chlorthalidone 6.25mg Tablets,10's,20.63,Cardiovascular System (CVS),telmisartan:40;chlorthalidone:6.25,tab,ir
+1417,Thiocolchicoside Capsules IP 4mg,10's,46.41,Analgesic/Antipyretic/Anti-Inflammatory,thiocolchicoside:4,cap,ir
+1418,Tigecycline Injection IP 50 mg,5 ml Vial,618.75,Antibiotics,tigecycline:50,inj,ir
+1427,"Trypsin 48mg, Bromelain 90mg and Rutoside Trihydrate 100mg Tablets",10's,65.63,Analgesic/Antipyretic/Anti-Inflammatory,trypsin:48;bromelain:90;rutoside trihydrate:100,tab,ir
+1435,Capecitabine Tablets IP 500mg,10's,257.81,Oncology,capecitabine:500,tab,ir
+1437,Cefpodoxime Proxetil Oral Suspension IP 50mg,30 ml,28.13,Antibiotics,cefpodoxime proxetil:50,syr,ir
+1438,"Metformin Hydrochloride 500mg (Sustained Release), Glimepiride 2mg and Voglibose 0.2mg Tablets",10's,32.90,Anti-Diabetic,metformin:500;glimepiride:2;voglibose:0.2,tab,mr
+1440,Janaushadhi Protein Powder 250g,1's Tin 250g,200.00,Nutraceuticals,janaushadhi protein:250000,other,ir
+1441,Janaushadhi Nirmal (Nicotine Polacrilex Chewing Gum 2 mg)),1 x 9's (mono carton pack),46.20,Smoking Cessation,nicotine polacrilex chewing gum:2,other,ir
+1442,Janaushadhi Urja (Glucose Powder (Orange Flavour) 300 g),300 g Box,62.29,Nutraceuticals,janaushadhi urja:300000,other,ir
+1443,Janaushadhi Urja (Glucose Powder (Orange Flavour) 100 g),100 gm Tetra pack,26.69,Nutraceuticals,janaushadhi urja:100000,other,ir
+1447,Janaushadhi Janani 250g,1's Tin 250g,200.21,Nutraceuticals,janaushadhi janani:250000,other,ir
+1448,Lamotrigine Dispersible Tablets IP 100mg,10's,37.50,Central Nervous System (CNS),lamotrigine:100,tab,ir
+1451,Theophylline Prolonged-release Tablets IP 400 mg,10's,28.13,Respiratory,theophylline:400,tab,mr
+1452,Pyridoxine Hydrochloride Sustained release tablets 100mg,10's,32.81,Supplement/Vitamin/Mineral,pyridoxine:100,tab,mr
+1453,Levetiracetam Oral Solution IP 100mg,100 ml,79.69,Central Nervous System (CNS),levetiracetam:100,syr,ir
+1455,L-Arginine Granules 3g,5 gm,16.50,Supplement/Vitamin/Mineral,l-arginine:3000,other,ir
+1456,Itraconazole Capsules 200 mg,4's,36.30,Anti-Fungal,itraconazole:200,cap,ir
+1459,"Janaushadhi Poshan (Malt based food, 500gm)",1's Screw Cap Plastic Jar,167.00,Nutraceuticals,malt based food:500000,other,ir
+1461,Vildagliptin Tablets IP 50mg,15's,20.63,Anti-Diabetic,vildagliptin:50,tab,ir
+1462,Vildagliptin 50mg and Metformin Hydrochloride 500mg Tablets IP,15's,30.94,Anti-Diabetic,vildagliptin:50;metformin:500,tab,ir
+1463,Vildagliptin 50mg and Metformin Hydrochloride 1000mg Tablets IP,15's,36.09,Anti-Diabetic,vildagliptin:50;metformin:1000,tab,ir
+1466,Janaushadhi Protein Powder (Vanilla) 250 gm,1's Tin 250g,195.00,Nutraceuticals,janaushadhi protein:250000,other,ir
+1467,Janaushadhi Protein Powder (Kesar Pista) 250 gm,1's Tin 250g,195.00,Nutraceuticals,janaushadhi protein:250000,other,ir
+1472,Janaushadhi Janani (Vanilla) 250 gm,1's Tin 250g,200.21,Nutraceuticals,janaushadhi janani:250000,other,ir
+1476,Hydroxychloroquine Tablet IP 400 mg,10's,74.18,Anti-Malarial,hydroxychloroquine:400,tab,ir
+1479,Canagliflozin Tablets 100 mg,10's,174.38,Anti-Diabetic,canagliflozin:100,tab,ir
+1480,Metformin 500mg (Prolonged release) and Glimepiride 0.5mg Tablets IP,10's,18.15,Anti-Diabetic,metformin:500;glimepiride:0.5,tab,mr
+1481,Metformin 1000mg (Prolonged release) and Glimepiride 1mg Tablets IP,10's,29.49,Anti-Diabetic,metformin:1000;glimepiride:1,tab,mr
+1482,Metformin 1000mg (Prolonged release) and Glimepiride 3mg Tablets IP,15's,43.11,Anti-Diabetic,metformin:1000;glimepiride:3,tab,mr
+1483,Metformin 1000mg (Prolonged release) and Glimepiride 4mg Tablets IP,15's,43.13,Anti-Diabetic,metformin:1000;glimepiride:4,tab,mr
+1485,Mesalazine Prolonged release Tablets IP 1200 mg,10's,129.38,Gastrointestinal (GIT),mesalazine:1200,tab,mr
+1488,Acarbose Tablets IP 25 mg,10's,37.50,Anti-Diabetic,acarbose:25,tab,ir
+1489,Acebrophylline 100mg and Acetylcysteine 600mg Tablets,10's,61.88,Respiratory,acebrophylline:100;acetylcysteine:600,tab,ir
+1490,Acebrophylline Sustained Release Tablets 200 mg,10's,28.13,Respiratory,acebrophylline:200,tab,mr
+1492,Aceclofenac 200mg (Sustained release) and Rabeprazole Sodium 20mg (Enteric-coated) Capsules,10's,28.13,Analgesic/Antipyretic/Anti-Inflammatory,aceclofenac:200;rabeprazole:20,cap,mr
+1493,"Aceclofenac 100mg, Paracetamol 325mg and Thiocolchicoside 4mg Tablets",10's,56.72,Analgesic/Antipyretic/Anti-Inflammatory,aceclofenac:100;paracetamol:325;thiocolchicoside:4,tab,ir
+1495,"Aceclofenac 100mg, Paracetamol 325mg and Tizanidine 2mg Tablets",10's,18.75,Analgesic/Antipyretic/Anti-Inflammatory,aceclofenac:100;paracetamol:325;tizanidine:2,tab,ir
+1496,Aciclovir Dispersible Tablets IP 400 mg,5's,28.13,Anti-Viral,aciclovir:400,tab,ir
+1497,Acitretin Capsules IP 25 mg,10's,257.81,Derma Care,acitretin:25,cap,ir
+1498,Acotiamide Tablets 100mg,10's,68.44,Gastrointestinal (GIT),acotiamide:100,tab,ir
+1501,Amantadine Hydrochloride Capsules IP 100 mg,10's,46.88,Central Nervous System (CNS),amantadine:100,cap,ir
+1502,Amiodarone Tablets IP 100 mg,10's,31.97,Cardiovascular System (CVS),amiodarone:100,tab,ir
+1503,Amlodipine Besilate 5mg and Bisoprolol Fumarate 5mg Tablets,10's,18.56,Cardiovascular System (CVS),amlodipine:5;bisoprolol fumarate:5,tab,ir
+1505,Amoxycillin 400mg and Potassium Clavulanate 57mg Oral Suspension IP,30 ml,46.88,Antibiotics,amoxycillin:400;clavulanate:57,syr,ir
+1506,Amoxycillin 80mg and Potassium Clavulanate 11.4mg Oral Suspension IP,10 ml,36.09,Antibiotics,amoxycillin:80;clavulanate:11.4,syr,ir
+1507,"Amoxycillin 250mg, Dicloxacillin 250mg and Lactic Acid Bacillus 2.5 billion Capsules",10's,45.00,Antibiotics,amoxycillin:250;dicloxacillin:250,cap,ir
+1508,Ampicillin 250mg and Cloxacillin 250mg Capsules,10's,28.13,Antibiotics,ampicillin:250;cloxacillin:250,cap,ir
+1509,Ampicillin 250mg and Di-Cloxacillin 250mg Capsules,10's,42.19,Antibiotics,ampicillin:250;di-cloxacillin:250,cap,ir
+1512,Apremilast Tablets IP 10mg,10's,75.00,Derma Care,apremilast:10,tab,ir
+1513,Apremilast Tablets IP 20mg,10's,93.75,Derma Care,apremilast:20,tab,ir
+1514,Apremilast Tablets IP 30mg,10's,129.38,Derma Care,apremilast:30,tab,ir
+1515,Atorvastatin 10mg and Aspirin 150mg Capsules,15's,24.38,Cardiovascular System (CVS),atorvastatin:10;aspirin:150,cap,ir
+1516,Atorvastatin 20mg and Clopidogrel 75mg Capsules,10's,39.70,Cardiovascular System (CVS),atorvastatin:20;clopidogrel:75,cap,ir
+1517,"Atorvastatin 20mg, Clopidogrel 75mg and Aspirin 75mg Capsules",10's,45.38,Cardiovascular System (CVS),atorvastatin:20;clopidogrel:75;aspirin:75,cap,ir
+1518,Azilsartan 40mg and Chlorthalidone 6.25mg Tablet,10's,60.94,Cardiovascular System (CVS),azilsartan:40;chlorthalidone:6.25,tab,ir
+1519,Azilsartan Medoxomil 40mg and Chlorthalidone 12.5mg Tablets,10's,68.44,Cardiovascular System (CVS),azilsartan medoxomil:40;chlorthalidone:12.5,tab,ir
+1520,Azilsartan Medoxomil Tablets IP 40mg,10's,66.00,Cardiovascular System (CVS),azilsartan medoxomil:40,tab,ir
+1521,Azithromycin Oral Suspension IP 200 mg,15 ml,22.69,Antibiotics,azithromycin:200,syr,ir
+1524,Bepotastine Besilate Tablets 10mg,10's,60.94,Anti-Histaminic,bepotastine:10,tab,ir
+1525,Betahistine Tablets IP 16 mg,15's,16.50,Central Nervous System (CNS),betahistine:16,tab,ir
+1526,Betahistine Tablets IP 24 mg,15's,22.50,Central Nervous System (CNS),betahistine:24,tab,ir
+1528,Bilastine Tablets 20 mg,10's,32.81,Anti-Histaminic,bilastine:20,tab,ir
+1531,Bisoprolol Fumarate Tablets 2.5 mg,10's,11.34,Cardiovascular System (CVS),bisoprolol fumarate:2.5,tab,ir
+1540,Calcium (from Coral Grains) 500mg and Vitamin D-3 500IU Tablets,10's,28.13,Supplement/Vitamin/Mineral,calcium:500,tab,ir
+1543,Camylofin Dihydrochloride 25mg and Paracetamol 300mg Tablets,10's,18.75,Analgesic/Antipyretic/Anti-Inflammatory,camylofin dihydrochloride:25;paracetamol:300,tab,ir
+1544,"Coenzyme Q10 100mg, Lycopene 4000mcg, Selenium 70mcg and Omega-3 Fatty Acids (EPA 90mg and DHA 60mg) Capsules",10's,140.63,Supplement/Vitamin/Mineral,coenzyme q:100;lycopene:4;selenium:0.07;omega- fatty acids epa:90;dha:60,cap,ir
+1551,Cefoperazone 1g and Sulbactam 500mg Injection,1 Vial,60.94,Antibiotics,cefoperazone:1000;sulbactam:500,inj,ir
+1552,Cefoperazone 2g and Sulbactam 1g Injection,1 Vial,107.81,Antibiotics,cefoperazone:2000;sulbactam:1000,inj,ir
+1553,Cefpodoxime Oral Suspension IP 100mg,30 ml,37.50,Antibiotics,cefpodoxime:100,syr,ir
+1554,Ceftriaxone 250mg and Tazobactam 31.25mg Injection,1 Vial & wfi,22.50,Antibiotics,ceftriaxone:250;tazobactam:31.25,inj,ir
+1555,Ceftriaxone Injection IP 2 g,1 Vial & wfi,56.25,Antibiotics,ceftriaxone:2000,inj,ir
+1556,Cephalexin Extended Release Tablets 750mg,10's,107.81,Antibiotics,cephalexin:750,tab,mr
+1557,Cerebroprotein Hydrolysate Injection 30mg,1 vial,187.50,Central Nervous System (CNS),cerebroprotein hydrolysate:30,inj,ir
+1559,Chloramphenicol Capsules IP 250 mg,10's,37.50,Antibiotics,chloramphenicol:250,cap,ir
+1560,Chloramphenicol Capsules IP 500 mg,10's,60.94,Antibiotics,chloramphenicol:500,cap,ir
+1562,Chlordiazepoxide 5mg and Amitriptyline Hydrochloride 12.5mg Tablets,10's,8.44,Central Nervous System (CNS),chlordiazepoxide:5;amitriptyline:12.5,tab,ir
+1565,Cilnidipine Tablets IP 10 mg,10's,17.02,Cardiovascular System (CVS),cilnidipine:10,tab,ir
+1566,Cilnidipine Tablets IP 5 mg,10's,11.34,Cardiovascular System (CVS),cilnidipine:5,tab,ir
+1567,Pantoprazole Gastro-resistant 40mg and Cinitapride Sustained release 3mg Capsules,10's,51.56,Gastrointestinal (GIT),pantoprazole:40;cinitapride:3,cap,mr
+1568,Cinnarizine Tablets IP 75mg,10's,14.06,Central Nervous System (CNS),cinnarizine:75,tab,ir
+1570,Citicoline 500mg and Piracetam 800mg Tablets,10's,206.25,Central Nervous System (CNS),citicoline:500;piracetam:800,tab,ir
+1571,"Clidinium Bromide 2.5mg, Chlordiazepoxide 5mg and Dicyclomine Hydrochloride 10mg Tablets",10's,13.13,Gastrointestinal (GIT),clidinium bromide:2.5;chlordiazepoxide:5;dicyclomine:10,tab,ir
+1574,Clobazam Tablets IP 10 mg,15's,30.00,Central Nervous System (CNS),clobazam:10,tab,ir
+1581,Clopidogrel 75mg and Aspirin 150mg Capsules,15's,58.13,Cardiovascular System (CVS),clopidogrel:75;aspirin:150,cap,ir
+1590,Dabigatran Etexilate Mesilate Capsules 110 mg,10's,128.91,Anticoagulant,dabigatran etexilate mesilate:110,cap,ir
+1591,Dabigatran Etexilate Mesilate Capsules 150 mg,10's,165.00,Anticoagulant,dabigatran etexilate mesilate:150,cap,ir
+1592,Dapagliflozin Tablets 10 mg,10's,33.00,Anti-Diabetic,dapagliflozin:10,tab,ir
+1593,Desloratadine 5mg and Montelukast 10mg Tablets,10's,23.44,Anti-Histaminic,desloratadine:5;montelukast:10,tab,ir
+1596,Diclofenac Potassium 50mg and Metaxalone 400mg Tablets,10's,46.88,Analgesic/Antipyretic/Anti-Inflammatory,diclofenac:50;metaxalone:400,tab,ir
+1597,Diclofenac Prolonged release Tablets IP 75 mg,10's,9.38,Analgesic/Antipyretic/Anti-Inflammatory,diclofenac:75,tab,mr
+1599,Diltiazem Hydrochloride Extended Release Capsules 120 mg,10's,32.81,Cardiovascular System (CVS),diltiazem:120,cap,mr
+1601,Diphenoxylate Hydrochloride 2.5mg and Atropine sulphate 0.025mg Tablet,10's,5.63,Gastrointestinal (GIT),diphenoxylate:2.5;atropine sulphate:0.025,tab,ir
+1602,Divalproex Tablets IP 500 mg,10's,36.09,Central Nervous System (CNS),divalproex:500,tab,ir
+1605,Dosulepin (or Dothiepin) Tablets 25 mg,10's,16.50,Central Nervous System (CNS),dosulepin:25,tab,ir
+1606,Dosulepine (or Dothiepin) Tablets IP 75mg,10's,67.50,Central Nervous System (CNS),dosulepine:75,tab,ir
+1607,Drotaverine Hydrochloride Tablets IP 80 mg,15's,20.63,Gastrointestinal (GIT),drotaverine:80,tab,ir
+1608,"Efavirenz 600mg, Emtricitabine 200mg and Tenofovir Disoproxil Fumarate 300mg Tablets IP",30's,1031.25,Anti-Retroviral,efavirenz:600;emtricitabine:200;tenofovir disoproxil fumarate:300,tab,ir
+1609,Empagliflozin Tablets 10 mg,10's,37.50,Anti-Diabetic,empagliflozin:10,tab,ir
+1610,Empagliflozin Tablets 25 mg,10's,61.88,Anti-Diabetic,empagliflozin:25,tab,ir
+1611,Emtricitabine 200mg and Tenofovir Disoproxil Fumarate 300mg Tablets IP,30's,984.38,Anti-Retroviral,emtricitabine:200;tenofovir disoproxil fumarate:300,tab,ir
+1612,Entecavir Tablets IP 0.5 mg,10's,93.75,Hepato-Protective,entecavir:0.5,tab,ir
+1613,Eplerenone Tablets IP 25 mg,10's,134.07,Cardiovascular System (CVS),eplerenone:25,tab,ir
+1615,Erythromycin Stearate Tablets IP 500mg,10's,53.44,Antibiotics,erythromycin stearate:500,tab,ir
+1617,Etoricoxib 60mg and Paracetamol 325mg Tablets,10's,25.31,Analgesic/Antipyretic/Anti-Inflammatory,etoricoxib:60;paracetamol:325,tab,ir
+1618,Etoricoxib 60mg and Thiocolchicoside 4mg Tablets,10's,56.25,Analgesic/Antipyretic/Anti-Inflammatory,etoricoxib:60;thiocolchicoside:4,tab,ir
+1620,Evening Primrose Oil 1000 mg,15's,79.69,Supplement/Vitamin/Mineral,evening primrose oil:1000,other,ir
+1621,Evening Primrose Oil 500 mg,15's,51.56,Supplement/Vitamin/Mineral,evening primrose oil:500,other,ir
+1622,"Ferrous Ascorbate 100mg, Folic Acid 1.5mg and Zinc Sulphate 22.5mg Tablets",10's,34.03,Supplement/Vitamin/Mineral,ferrous ascorbate:100;folic acid:1.5;zinc sulphate:22.5,tab,ir
+1624,Flupentixol 0.5mg and Melitracen 10mg Tablets,10's,18.75,Central Nervous System (CNS),flupentixol:0.5;melitracen:10,tab,ir
+1626,Formoterol Fumarate 6mcg and Budesonide 200mcg Inhaler,120 MD,154.69,Respiratory,formoterol fumarate:0.006;budesonide:0.2,inhaler,ir
+1627,Formoterol Fumarate 6mcg and Budesonide 400mcg Inhaler,120 MD,180.47,Respiratory,formoterol fumarate:0.006;budesonide:0.4,inhaler,ir
+1628,Formoterol Fumarate 12mcg and Budesonide 400mcg Powder for Inhalation IP,30's,93.75,Respiratory,formoterol fumarate:0.012;budesonide:0.4,other,ir
+1630,Formoterol Fumarate 6mcg and Budesonide 400mcg Powder for Inhalation IP,30's,79.69,Respiratory,formoterol fumarate:0.006;budesonide:0.4,other,ir
+1631,Formoterol Fumarate 20mcg and Budesonide 0.5mg Respirator Suspension,2 ml,15.47,Respiratory,formoterol fumarate:0.02;budesonide:0.5,syr,ir
+1632,Formoterol Fumarate 20mcg and Budesonide 1mg Respirator Suspension,2 ml,18.75,Respiratory,formoterol fumarate:0.02;budesonide:1,syr,ir
+1633,Formoterol Fumarate 6mcg and Fluticasone Propionate 250mcg Powder for Inhalation,30's,103.13,Respiratory,formoterol fumarate:0.006;fluticasone propionate:0.25,other,ir
+1639,Gabapentin 100 mg and Nortryptyline 10 mg Tablet,15's,23.44,Central Nervous System (CNS),gabapentin:100;nortryptyline:10,tab,ir
+1640,Gabapentin 300mg and Methylcobalamin 500mcg Tablet,10's,41.25,Central Nervous System (CNS),gabapentin:300;methylcobalamin:0.5,tab,ir
+1644,"Glibenclamide 5 mg, Metformin 500 mg and Pioglitazone 15 mg Tablet",10's,25.78,Anti-Diabetic,glibenclamide:5;metformin:500;pioglitazone:15,tab,ir
+1645,Gliclazide 60mg (Modified Release) and Metformin 500mg (Extended Release) Tablets,10's,28.13,Anti-Diabetic,gliclazide:60;metformin:500,tab,mr
+1646,"Metformin 500mg (Sustained Release), Glimepiride 2mg and Pioglitazone 15mg Tablets",10's,24.96,Anti-Diabetic,metformin:500;glimepiride:2;pioglitazone:15,tab,mr
+1647,Metformin 850mg (Prolonged release) and Glimepiride 3mg IP Tablets,10's,23.44,Anti-Diabetic,metformin:850;glimepiride:3,tab,mr
+1650,Glucosamine 750mg and Chondroitin 100mg Tablets,10's,173.44,Ortho,glucosamine:750;chondroitin:100,tab,ir
+1657,"Guaifenesin 50mg, Terbutaline 1.25 mg and Bromhexine 2 mg Expectorant",100 ml,25.78,Respiratory,guaifenesin:50;terbutaline:1.25;bromhexine:2,other,ir
+1662,Hydroxyzine Tablets IP 25mg,15's,11.25,Anti-Histaminic,hydroxyzine:25,tab,ir
+1663,Hyoscine Butylbromide 10mg and Mefenamic Acid 250mg Tablets,10's,46.88,Gastrointestinal (GIT),hyoscine butylbromide:10;mefenamic acid:250,tab,ir
+1664,Ibuprofen 100mg and Paracetamol/Acetaminophen 162.5mg Oral Suspension,100 ml,23.72,Analgesic/Antipyretic/Anti-Inflammatory,ibuprofen:100;paracetamol acetaminophen:162.5,syr,ir
+1665,Indacaterol 110mcg and Glycopyrronium 50mcg powder for Inhalation,30 capsules and 1 inhaler,515.47,Respiratory,indacaterol:0.11;glycopyrronium:0.05,other,ir
+1668,"Carbonyl Iron 100mg, Folic Acid 1.5mg and Vitamin B12 15mcg with Zinc Capsules",10's,14.06,Supplement/Vitamin/Mineral,carbonyl iron:100;folic acid:1.5;vitamin b:0.015,cap,ir
+1670,Isotretinoin Capsules IP 20mg,10's,46.88,Derma Care,isotretinoin:20,cap,ir
+1671,Ivabradine Tablets 5mg,15's,92.82,Cardiovascular System (CVS),ivabradine:5,tab,ir
+1673,"L-Methylfolate Calcium 2.8mg, Pyridoxal-5-Phosphate 25mg and Mecobalamin 2mg Tablets",10's,56.25,Supplement/Vitamin/Mineral,l-methylfolate calcium:2.8;pyridoxal- -phosphate:25;mecobalamin:2,tab,ir
+1674,"L-Methylfolate 1mg, Pyridoxal-5 Phosphate 0.5mg & Methylcobalamin 1500mcg Tablets",10's,37.50,Supplement/Vitamin/Mineral,l-methylfolate:1;pyridoxal- phosphate:0.5;methylcobalamin:1.5,tab,ir
+1676,Lactitol 10 gm and Ispaghula 3.5 gm Granules,180 gm,187.50,Gastrointestinal (GIT),lactitol:10000;ispaghula:3500,other,ir
+1679,Lecithin Capsules 1000mg,10's,56.25,Hepato-Protective,lecithin:1000,cap,ir
+1680,Levetiracetam Tablets IP 1000 mg,10's,112.50,Central Nervous System (CNS),levetiracetam:1000,tab,ir
+1681,Levetiracetam Tablets IP 250 mg,10's,28.13,Central Nervous System (CNS),levetiracetam:250,tab,ir
+1682,Levetiracetam Tablets IP 750 mg,10's,92.82,Central Nervous System (CNS),levetiracetam:750,tab,ir
+1683,Levocetirizine Dihydrochloride Tablets IP 10mg,15's,14.44,Anti-Histaminic,levocetirizine dihydrochloride:10,tab,ir
+1685,Levodropropizine 30mg and Chlorpheniramine Maleate 2mg Syrup,120 ml,38.44,Respiratory,levodropropizine:30;chlorpheniramine:2,syr,ir
+1686,Levosalbutamol 100mcg and Beclomethasone 100mcg Rotacaps,60 s in container,58.13,Respiratory,levosalbutamol:0.1;beclomethasone:0.1,inhaler,ir
+1688,Levosalbutamol 100mcg and Beclomethasone 200mcg Rotacaps,30's,58.99,Respiratory,levosalbutamol:0.1;beclomethasone:0.2,inhaler,ir
+1689,Levosalbutamol 1.25mg and Budesonide 0.5mg respules,2ml respules,25.31,Respiratory,levosalbutamol:1.25;budesonide:0.5,inhaler,ir
+1690,Levosalbutamol 100mcg and Ipratropium 40mcg Rotacap,60 s in container,70.31,Respiratory,levosalbutamol:0.1;ipratropium:0.04,inhaler,ir
+1694,Linagliptin 2.5mg and Metformin 1000mg Tablets,10's,36.56,Anti-Diabetic,linagliptin:2.5;metformin:1000,tab,ir
+1695,Linagliptin 2.5mg and Metformin 500mg Tablets,10's,32.81,Anti-Diabetic,linagliptin:2.5;metformin:500,tab,ir
+1696,Linagliptin Tablets 5mg,10's,39.19,Anti-Diabetic,linagliptin:5,tab,ir
+1701,"Megaldrate 540mg, Simethicone 50mg and Oxetacaine 10mg Oral Suspension",170 ml,39.38,Gastrointestinal (GIT),megaldrate:540;simethicone:50;oxetacaine:10,syr,ir
+1704,"Methylcobalamin 1500mcg with Alpha Lipoic Acid 100mg and B- Complex (Thiamine Mononitrate 10mg, Pyridoxine 3mg, Folic acid 1.5mg) Capsules",10's,68.07,Supplement/Vitamin/Mineral,methylcobalamin:1.5;alpha lipoic acid:100;b- complex thiamine mononitrate:10;pyridoxine:3;folic acid:1.5,cap,ir
+1706,Metoprolol 50mg (Extended Release) and Ramipril 5mg Tablet,10's,84.38,Cardiovascular System (CVS),metoprolol:50;ramipril:5,tab,mr
+1708,Metoprolol Succinate Prolonged release tablets IP 25mg,15's,17.02,Cardiovascular System (CVS),metoprolol:25,tab,mr
+1711,Montelukast 4mg and Levocetirizine 2.5mg Syrup,60 ml,20.63,Respiratory,montelukast:4;levocetirizine:2.5,syr,ir
+1714,Naproxen 250 mg and Domperidone 10 mg Tablet,10's,28.13,Analgesic/Antipyretic/Anti-Inflammatory,naproxen:250;domperidone:10,tab,ir
+1715,Naproxen 500 mg and Domperidone 10 mg Tablet,10's,48.75,Analgesic/Antipyretic/Anti-Inflammatory,naproxen:500;domperidone:10,tab,ir
+1716,Nebivolol 5 mg and S- Amlodipine 2.5 mg Tablet,10's,23.44,Cardiovascular System (CVS),nebivolol:5;s- amlodipine:2.5,tab,ir
+1718,Nicorandil Tablet IP 10mg,10's,51.57,Cardiovascular System (CVS),nicorandil:10,tab,ir
+1719,Nicorandil Tablet IP 5mg,10's,41.25,Cardiovascular System (CVS),nicorandil:5,tab,ir
+1720,Nicoumalone/Acenocoumarol Tablets IP 1 mg,10's,37.50,Cardiovascular System (CVS),nicoumalone acenocoumarol:1,tab,ir
+1721,Nicoumalone/Acenocoumarol Tablets IP 3 mg,10's,60.94,Cardiovascular System (CVS),nicoumalone acenocoumarol:3,tab,ir
+1722,Nicoumalone/Acenocoumarol Tablets IP 4 mg,30's,46.88,Cardiovascular System (CVS),nicoumalone acenocoumarol:4,tab,ir
+1723,Nifedipine Sustained Release Tablets IP 10mg,15's,11.25,Cardiovascular System (CVS),nifedipine:10,tab,mr
+1725,"Nimesulide 100 mg, Paracetamol 325 mg and Serratiopeptidase 15 mg Tablet",10's,23.44,Analgesic/Antipyretic/Anti-Inflammatory,nimesulide:100;paracetamol:325;serratiopeptidase:15,tab,ir
+1729,Ofloxaxin 200mg and Flavoxate 200 mg Tablet,10's,60.94,Urology,ofloxaxin:200;flavoxate:200,tab,ir
+1730,"Olmesartan 40mg, Amlodipine 5mg and Hydrochlorothiazide 12.5mg Tablets",10's,42.19,Cardiovascular System (CVS),olmesartan:40;amlodipine:5;hydrochlorothiazide:12.5,tab,ir
+1731,Olmesartan Medoxomil 20mg and Chlorthalidone 12.5mg Tablets,10's,28.13,Cardiovascular System (CVS),olmesartan medoxomil:20;chlorthalidone:12.5,tab,ir
+1732,Olmesartan Medoxomil 40mg and Chlorthalidone 12.5mg Tablets,10's,42.19,Cardiovascular System (CVS),olmesartan medoxomil:40;chlorthalidone:12.5,tab,ir
+1733,Omeprazole Gastro-resistant 20mg and Domperidone Sustained Release 30mg Capsules,15's,28.36,Gastrointestinal (GIT),omeprazole:20;domperidone:30,cap,mr
+1737,Oxaceprol Capsules 200mg,10's,93.75,Ortho,oxaceprol:200,cap,ir
+1738,L-Ornithine L-Aspartate 150mg and Pancreatin 100mg Tablets,10's,18.75,Enzyme Preparation,l-ornithine l-aspartate:150;pancreatin:100,tab,ir
+1741,Pantoprazole 20mg (Gastro-resistant) and Domperidone 10mg (Prolonged Release) Capsules IP,10's,20.63,Gastrointestinal (GIT),pantoprazole:20;domperidone:10,cap,mr
+1744,"Paracetamol 125 mg, Phenylephrine 2.5 mg and Chlorpheniramine 1 mg Drops",15 ml,18.75,Respiratory,paracetamol:125;phenylephrine:2.5;chlorpheniramine:1,drops,ir
+1745,"Paracetamol 125 mg, Phenylephrine 5 mg and Chlorpheniramine 1 mg Suspension",60 ML,22.69,Respiratory,paracetamol:125;phenylephrine:5;chlorpheniramine:1,syr,ir
+1747,Paracetamol 162.5 mg and Tramadol 18.75 mg Tablet,10's,9.38,Analgesic/Antipyretic/Anti-Inflammatory,paracetamol:162.5;tramadol:18.75,tab,ir
+1749,"Paracetamol 250 mg, Phenylephrine 5 mg and Chlorpheniramine 2 mg Suspension",60 ML,23.44,Respiratory,paracetamol:250;phenylephrine:5;chlorpheniramine:2,syr,ir
+1751,Paracetamol 500mg and Caffeine 25mg Tablet IP,10's,12.38,Analgesic/Antipyretic/Anti-Inflammatory,paracetamol:500;caffeine:25,tab,ir
+1752,Paracetamol 500mg and Chlorzoxazone 250mg Tablet,10's,15.00,Analgesic/Antipyretic/Anti-Inflammatory,paracetamol:500;chlorzoxazone:250,tab,ir
+1753,"Paracetamol 500 mg, Phenylephrine 10 mg and Chlorpheniramine 2 mg Tablet",10's,13.13,Analgesic/Antipyretic/Anti-Inflammatory,paracetamol:500;phenylephrine:10;chlorpheniramine:2,tab,ir
+1755,Paracetamol Suspension IP 120 mg,60 ml,12.19,Analgesic/Antipyretic/Anti-Inflammatory,paracetamol:120,syr,ir
+1758,"Phenylephrine 5 mg,Chlorpheniramine 2 mg and Dextromethorphan 10 mg Syrup",100 ml,23.44,Respiratory,phenylephrine:5;chlorpheniramine:2;dextromethorphan:10,syr,ir
+1759,"Phenylephrine 5 mg, Chlorpheniramine 2 mg and Dextromethorphan 15 mg Syrup",100 ml,28.13,Respiratory,phenylephrine:5;chlorpheniramine:2;dextromethorphan:15,syr,ir
+1760,Piracetam Tablet 800 mg,10's,31.88,Central Nervous System (CNS),piracetam:800,tab,ir
+1763,Prazosin Extended Release Tablets 5mg,10's,28.88,Cardiovascular System (CVS),prazosin:5,tab,mr
+1764,Pregabalin 75 mg and Methylcobalamin 1500 mcg and Nortriptyline 10 mg Tablets,10's,46.41,Central Nervous System (CNS),pregabalin:75;methylcobalamin:1.5;nortriptyline:10,tab,ir
+1765,Pregabalin 75mg and Methylcobalamin 750mcg Capsule IP,10's,39.70,Central Nervous System (CNS),pregabalin:75;methylcobalamin:0.75,cap,ir
+1767,Probiotic Microbes Capsules 5mg,10's,26.25,Gastrointestinal (GIT),probiotic microbes:5,cap,ir
+1769,Prucalopride Tablet 2 mg,10's,112.50,Gastrointestinal (GIT),prucalopride:2,tab,ir
+1770,Prucalopride Tablets 1mg,10's,84.38,Gastrointestinal (GIT),prucalopride:1,tab,ir
+1774,Racecadotril Capsule IP 100 mg,15's,103.13,Gastrointestinal (GIT),racecadotril:100,cap,ir
+1775,Metoprolol Succinate 25mg (Extended release) and Ramipril 2.5mg Tablets,10's,25.78,Cardiovascular System (CVS),metoprolol:25;ramipril:2.5,tab,mr
+1778,Ranolazine Extended Release Tablets 500mg,10's,56.72,Cardiovascular System (CVS),ranolazine:500,tab,mr
+1780,Rivaroxaban Tablets 10mg,30's,196.88,Cardiovascular System (CVS),rivaroxaban:10,tab,ir
+1781,Rivaroxaban Tablets 20mg,14's,140.63,Cardiovascular System (CVS),rivaroxaban:20,tab,ir
+1783,Rosuvastatin 20mg and Fenofibrate 160mg Tablets IP,10's,37.50,Cardiovascular System (CVS),rosuvastatin:20;fenofibrate:160,tab,ir
+1784,Rosuvastatin Tablets IP 40mg,10's,45.38,Cardiovascular System (CVS),rosuvastatin:40,tab,ir
+1785,"Rosuvastatin 10mg, Aspirin 75mg and Clopidogrel 75mg Capsules",10's,51.05,Cardiovascular System (CVS),rosuvastatin:10;aspirin:75;clopidogrel:75,cap,ir
+1786,"Rosuvastatin 20mg, Aspirin 75mg and Clopidogrel 75mg Capsules",10's,56.72,Cardiovascular System (CVS),rosuvastatin:20;aspirin:75;clopidogrel:75,cap,ir
+1787,S (-) Amlodipine Tablets IP 5mg,15's,10.32,Cardiovascular System (CVS),s amlodipine:5,tab,ir
+1789,S(-) Amlodipine 2.5mg and Atenolol 50mg Tablets,10's,14.06,Cardiovascular System (CVS),s amlodipine:2.5;atenolol:50,tab,ir
+1790,Saccharomyces Boulardii Capsule 250mg,5's,61.88,Gastrointestinal (GIT),saccharomyces boulardii:250,cap,ir
+1791,Saccharomyces Boulardii Powder 250mg,1’s Sachet,14.06,Gastrointestinal (GIT),saccharomyces boulardii:250,other,ir
+1792,Sacubitril 24mg and Valsartan 26mg Tablets,10's,67.50,Cardiovascular System (CVS),sacubitril:24;valsartan:26,tab,ir
+1793,Sacubitril 49mg and Valsartan 51mg Tablets,10's,131.25,Cardiovascular System (CVS),sacubitril:49;valsartan:51,tab,ir
+1794,Salbutamol Rotacaps 200mcg,60 s in Container,22.50,Respiratory,salbutamol:0.2,inhaler,ir
+1796,Salmeterol 50mcg and Fluticasone Propionate 100mcg Powder for Inhalation IP,30's,70.31,Respiratory,salmeterol:0.05;fluticasone propionate:0.1,other,ir
+1799,Saxagliptin Tablets 5mg,10's,87.19,Anti-Diabetic,saxagliptin:5,tab,ir
+1801,Sitagliptin Phosphate 50mg & Metformin Hydrochloride 1000mg Tablets,10's,61.88,Anti-Diabetic,sitagliptin phosphate:50;metformin:1000,tab,ir
+1802,Sitagliptin Phosphate 50mg & Metformin Hydrochloride 500mg Tablets,10's,56.72,Anti-Diabetic,sitagliptin phosphate:50;metformin:500,tab,ir
+1803,Sitagliptin Phosphate Tablets IP 100mg,10's,82.50,Anti-Diabetic,sitagliptin phosphate:100,tab,ir
+1804,Sitagliptin Phosphate Tablets IP 50mg,10's,44.34,Anti-Diabetic,sitagliptin phosphate:50,tab,ir
+1806,Sodium Valproate 200mg and Valproic acid 87mg Controlled Release Tablets,10's,25.78,Central Nervous System (CNS),valproate:200;valproic acid:87,tab,mr
+1807,Sodium Valproate 333mg and Valproic acid 145mg Controlled Release Tablets,10's,43.32,Central Nervous System (CNS),valproate:333;valproic acid:145,tab,mr
+1811,Telmisartan 80mg and Amlodipine 5mg Tablets IP,10's,28.13,Cardiovascular System (CVS),telmisartan:80;amlodipine:5,tab,ir
+1812,Telmisartan 80mg and Cilnidipine 10mg Tablets,10's,32.81,Cardiovascular System (CVS),telmisartan:80;cilnidipine:10,tab,ir
+1813,Telmisartan Tablets IP 80mg,10's,24.96,Cardiovascular System (CVS),telmisartan:80,tab,ir
+1814,"Telmisartan 40mg, Chlorthalidone 12.5mg and Amlodipine 5mg Tablets",10's,22.50,Cardiovascular System (CVS),telmisartan:40;chlorthalidone:12.5;amlodipine:5,tab,ir
+1815,"Telmisartan 40mg, Chlorthalidone 6.25mg and Amlodipine 5mg Tablets",10's,18.75,Cardiovascular System (CVS),telmisartan:40;chlorthalidone:6.25;amlodipine:5,tab,ir
+1816,"Telmisartan 40mg, Cilnidipine 10mg and Chlorthalidone 6.25mg Tablets",10's,28.13,Cardiovascular System (CVS),telmisartan:40;cilnidipine:10;chlorthalidone:6.25,tab,ir
+1818,Tetrabenazine Tablets 25mg,10's,178.13,Central Nervous System (CNS),tetrabenazine:25,tab,ir
+1819,Ticagrelor Tablets IP 90 mg,10's,134.07,Cardiovascular System (CVS),ticagrelor:90,tab,ir
+1822,Tiotropium Powder for Inhalation IP 18mcg Rotacaps,15's in Monocarton,65.63,Respiratory,tiotropium inhalation:0.018,inhaler,ir
+1824,Tolvaptan Tablets 15mg,10's,196.88,Diuretic,tolvaptan:15,tab,ir
+1825,Torsemide 10mg and Spironolactone 50mg Tablets,15's,33.00,Diuretic,torsemide:10;spironolactone:50,tab,ir
+1827,Torsemide Tablets IP 40mg,15's,46.88,Urology,torsemide:40,tab,ir
+1828,Torsemide Tablets IP 5mg,15's,10.32,Urology,torsemide:5,tab,ir
+1830,Trimetazidine Hydrochloride Controlled Release Capsules 60mg,10's,41.25,Cardiovascular System (CVS),trimetazidine:60,cap,mr
+1831,"Trypsin 48mg, Bromelain 90mg, Rutoside Trihydrate 100mg and Diclofenac Sodium 50mg Tablets",10's,46.88,Analgesic/Antipyretic/Anti-Inflammatory,trypsin:48;bromelain:90;rutoside trihydrate:100;diclofenac:50,tab,ir
+1833,Ursodeoxycholic Acid Tablets IP 150mg,15's,100.00,Hepato-Protective,ursodeoxycholic acid:150,tab,ir
+1834,Valacyclovir Tablets 1000mg,3's,103.13,Anti-Viral,valacyclovir:1000,tab,ir
+1837,Vildagliptin 50mg and Metformin Hydrochloride 850mg Tablets IP,15's,30.00,Anti-Diabetic,vildagliptin:50;metformin:850,tab,ir
+1843,"Voglibose 0.2mg, Glimepiride 1mg and Metformin Hydrochloride 500mg (Sustained Release) Tablets",10's,30.94,Anti-Diabetic,voglibose:0.2;glimepiride:1;metformin:500,tab,mr
+1844,"Voglibose 0.2mg, Glimepiride 2mg and Metformin Hydrochloride 1000mg (Sustained Release) Tablets",10's,25.78,Anti-Diabetic,voglibose:0.2;glimepiride:2;metformin:1000,tab,mr
+1845,"Voglibose 0.3mg, Glimepiride 2mg and Metformin Hydrochloride 1000mg (Sustained Release) Tablets",10's,37.13,Anti-Diabetic,voglibose:0.3;glimepiride:2;metformin:1000,tab,mr
+1849,Vitamin-C Chewable Tablets 500mg,10's,14.06,Supplement/Vitamin/Mineral,vitamin-c:500,tab,ir
+1850,Thyroxine Sodium Tablets IP 12.5mcg,100's Bottle,60.94,Anti-Thyroid,levothyroxine:0.013,tab,ir
+1851,Thyroxine Sodium Tablets IP 25mcg,100's Bottle,42.19,Anti-Thyroid,levothyroxine:0.025,tab,ir
+1852,Thyroxine Sodium Tablets IP 75mcg,100's Bottle,56.25,Anti-Thyroid,levothyroxine:0.075,tab,ir
+1853,Thyroxine Sodium Tablets IP 125mcg,100's Bottle,71.25,Anti-Thyroid,levothyroxine:0.125,tab,ir
+1854,Alfuzosin Prolonged-release Tablets IP 10mg,10's,42.19,Urology,alfuzosin:10,tab,mr
+1855,Alfuzosin 10mg and Dutasteride 0.5mg Tablets,10's,56.25,Urology,alfuzosin:10;dutasteride:0.5,tab,ir
+1858,Darifenacin Prolonged Release Tablets IP 7.5mg,10's,89.06,Urology,darifenacin:7.5,tab,mr
+1860,Dutasteride Capsule IP 0.5 mg,10's,46.88,Urology,dutasteride:0.5,cap,ir
+1861,Finasteride Tablets IP 1mg,10's,14.06,Urology,finasteride:1,tab,ir
+1862,Mirabegron Extended-release Tablets 25 mg,10's,93.75,Urology,mirabegron:25,tab,mr
+1863,Mirabegron Extended-release Tablets 50 mg,10's,135.94,Urology,mirabegron:50,tab,mr
+1864,Potassium Citrate 1100mg and Magnesium Citrate 375mg Oral Solution,200ml Bottle,51.56,Nephrology,potassium citrate:1100;magnesium citrate:375,syr,ir
+1865,Silodosin Capsules 4 mg,10's,46.88,Urology,silodosin:4,cap,ir
+1866,Silodosin Capsules 8 mg,10's,77.34,Urology,silodosin:8,cap,ir
+1867,Silodosin 4mg and Dutasteride 0.5mg Capsules,10's,93.75,Urology,silodosin:4;dutasteride:0.5,cap,ir
+1868,Silodosin 8mg and Dutasteride 0.5mg Capsules,10's,144.38,Urology,silodosin:8;dutasteride:0.5,cap,ir
+1869,Solifenacin Succinate Tablets IP 5 mg,10's,60.94,Urology,solifenacin:5,tab,ir
+1870,Solifenacin Succinate Tablets IP 10 mg,10's,75.00,Urology,solifenacin:10,tab,ir
+1871,Tamsulosin Hydrochloride 0.4mg and Tolterodine Tartrate 2mg Extended Release Capsules,10's,56.25,Urology,tamsulosin:0.4;tolterodine:2,cap,mr
+1872,Tamsulosin Hydrochloride 0.4mg and Tolterodine Tartrate 4mg Extended Release Capsules,10's,75.00,Urology,tamsulosin:0.4;tolterodine:4,cap,mr
+1873,Tolterodine Tartrate Extended Release Capsules 2mg,10's,46.88,Urology,tolterodine:2,cap,mr
+1874,Tolterodine Tartrate Extended Release Capsules 4 mg,10's,65.63,Urology,tolterodine:4,cap,mr
+1880,Epalrestat Sustained Release Tablets 150 mg,10's,79.69,Central Nervous System (CNS),epalrestat:150,tab,mr
+1889,Artesunate Injection IP 120mg,Vial with Diluent,46.88,Anti-Malarial,artesunate:120,inj,ir
+1892,"Artesunate 200mg Tablets, Sulfadoxine 500mg and Pyrimethamine 25mg Tablets IP Combi kit",KIT,42.19,Anti-Malarial,artesunate:200;sulfadoxine:500;pyrimethamine:25,tab,ir
+1893,Primaquine Phosphate Tablets IP 7.5 mg,10's,12.19,Anti-Malarial,primaquine phosphate:7.5,tab,ir
+1894,Primaquine Phosphate Tablets IP 2.5 mg,10's,9.38,Anti-Malarial,primaquine phosphate:2.5,tab,ir
+1897,Quinine Sulphate Tablets IP 600 mg,10's,50.00,Anti-Malarial,quinine sulphate:600,tab,ir
+1898,Agomelatine Tablets 25 mg,10's,61.88,Central Nervous System (CNS),agomelatine:25,tab,ir
+1899,Alprazolam 0.25mg and Propranolol Hydrochloride 20mg Tablets,10's,15.00,Central Nervous System (CNS),alprazolam:0.25;propranolol:20,tab,ir
+1900,Alprazolam 0.25mg and Propranolol Hydrochloride 10mg Tablets,10's,14.06,Central Nervous System (CNS),alprazolam:0.25;propranolol:10,tab,ir
+1901,Alprazolam 0.5mg and Sertraline Hydrochloride 25mg Tablets,10's,23.44,Central Nervous System (CNS),alprazolam:0.5;sertraline:25,tab,ir
+1902,Alprazolam 0.5mg and Sertraline Hydrochloride 50mg Tablets,10's,32.81,Central Nervous System (CNS),alprazolam:0.5;sertraline:50,tab,ir
+1903,Amisulpride Tablets IP 100 mg,10's,37.50,Central Nervous System (CNS),amisulpride:100,tab,ir
+1904,Amisulpride Tablets IP 200 mg,10's,65.63,Central Nervous System (CNS),amisulpride:200,tab,ir
+1905,Amitriptyline Hydrochloride Tablets IP 75 mg,10's,18.75,Central Nervous System (CNS),amitriptyline:75,tab,ir
+1906,Amitriptyline Hydrochloride Tablets IP 50 mg,10's,14.06,Central Nervous System (CNS),amitriptyline:50,tab,ir
+1908,Amitriptyline Hydrochloride 25mg Chlordiazepoxide 10mg Tablets,10's,9.38,Central Nervous System (CNS),amitriptyline:25;chlordiazepoxide:10,tab,ir
+1909,Amoxapine Tablets IP 50mg,10's,48.28,Central Nervous System (CNS),amoxapine:50,tab,ir
+1910,Amoxapine Tablets IP 100mg,10's,69.38,Central Nervous System (CNS),amoxapine:100,tab,ir
+1911,Aripiprazole Tablets IP 2.5 mg,10's,9.38,Central Nervous System (CNS),aripiprazole:2.5,tab,ir
+1912,Aripiprazole Tablets IP 10 mg,10's,23.44,Central Nervous System (CNS),aripiprazole:10,tab,ir
+1913,Aripiprazole Tablets IP 15 mg,10's,32.81,Central Nervous System (CNS),aripiprazole:15,tab,ir
+1914,Aripiprazole Tablets IP 20 mg,10's,42.19,Central Nervous System (CNS),aripiprazole:20,tab,ir
+1915,Aripiprazole Tablets IP 7.5 mg,10's,21.56,Central Nervous System (CNS),aripiprazole:7.5,tab,ir
+1916,Aripiprazole Tablets IP 30 mg,10's,28.13,Central Nervous System (CNS),aripiprazole:30,tab,ir
+1919,Bromocriptine Mesylate Tablets IP 1.25 mg,10's,32.81,Central Nervous System (CNS),bromocriptine:1.25,tab,ir
+1920,Bupropion Prolonged-release Tablets IP 150 mg,10's,42.19,Central Nervous System (CNS),bupropion:150,tab,mr
+1921,Chlordiazepoxide Tablets IP 25 mg,10's,23.44,Central Nervous System (CNS),chlordiazepoxide:25,tab,ir
+1922,Chlorpromazine Tablets IP 100 mg,10's,6.19,Central Nervous System (CNS),chlorpromazine:100,tab,ir
+1923,Chlorpromazine Tablets IP 50 mg,10's,5.16,Central Nervous System (CNS),chlorpromazine:50,tab,ir
+1924,Chlorpromazine Tablets IP 25 mg,10's,3.38,Central Nervous System (CNS),chlorpromazine:25,tab,ir
+1927,Cinnarizine 20mg and Dimenhydrinate 40mg Tablets,10's,18.75,Central Nervous System (CNS),cinnarizine:20;dimenhydrinate:40,tab,ir
+1928,Citalopram Tablets IP 20mg,10's,18.75,Central Nervous System (CNS),citalopram:20,tab,ir
+1931,Clonazepam Mouth Dissolving Tablets 0.25 mg,10's,9.38,Central Nervous System (CNS),clonazepam:0.25,tab,ir
+1932,Clomipramine Hydrochloride Tablets 10mg,10's,11.25,Central Nervous System (CNS),clomipramine:10,tab,ir
+1933,Clomipramine Hydrochloride Tablets 25mg,10's,18.75,Central Nervous System (CNS),clomipramine:25,tab,ir
+1934,Clomipramine Hydrochloride Tablets 50mg,10's,32.81,Central Nervous System (CNS),clomipramine:50,tab,ir
+1935,Clozapine Tablets IP 25 mg,10's,14.06,Central Nervous System (CNS),clozapine:25,tab,ir
+1936,Clozapine Tablets IP 50 mg,10's,25.78,Central Nervous System (CNS),clozapine:50,tab,ir
+1937,Clozapine Tablets IP 100 mg,10's,41.25,Central Nervous System (CNS),clozapine:100,tab,ir
+1938,Diazepam Tablets IP 2 mg,10's,6.56,Central Nervous System (CNS),diazepam:2,tab,ir
+1939,Diazepam Tablets IP 10 mg,10's,18.75,Central Nervous System (CNS),diazepam:10,tab,ir
+1940,Doxepin Capsules IP 10mg,10's,14.06,Central Nervous System (CNS),doxepin:10,cap,ir
+1941,Doxepin Capsules IP 25mg,10's,37.50,Central Nervous System (CNS),doxepin:25,cap,ir
+1942,Doxepin Capsules IP 75mg,10's,56.25,Central Nervous System (CNS),doxepin:75,cap,ir
+1943,Duloxetine Gastro Resistant Tablets IP 30mg,10's,28.13,Central Nervous System (CNS),duloxetine:30,tab,dr
+1944,Escitalopram Tablets IP 5 mg,10's,8.25,Central Nervous System (CNS),escitalopram:5,tab,ir
+1945,Etizolam Tablets IP 0.25mg,10's,6.56,Central Nervous System (CNS),etizolam:0.25,tab,ir
+1946,Lamotrigine Dispersible Tablets IP 25mg,10's,14.06,Central Nervous System (CNS),lamotrigine:25,tab,ir
+1947,Lamotrigine Dispersible Tablets IP 50mg,10's,18.75,Central Nervous System (CNS),lamotrigine:50,tab,ir
+1948,Levosulpiride Tablets 50 mg,10's,20.63,Gastrointestinal (GIT),levosulpiride:50,tab,ir
+1949,Levosulpiride Tablets 75 mg,10's,30.94,Gastrointestinal (GIT),levosulpiride:75,tab,ir
+1950,Mirtazapine Tablets IP 30 mg,10's,42.19,Central Nervous System (CNS),mirtazapine:30,tab,ir
+1951,Rifaximin Tablets 200 mg,10's,65.63,Antibiotics,rifaximin:200,tab,ir
+1952,Rifaximin Tablets 550 mg,10's,159.38,Antibiotics,rifaximin:550,tab,ir
+1953,Olanzapine 5mg and Fluoxetine 20mg Tablets IP,10's,18.75,Central Nervous System (CNS),olanzapine:5;fluoxetine:20,tab,ir
+1955,Paroxetine Extended Release 12.5mg and Clonazepam 0.25mg Tablets,10's,37.50,Central Nervous System (CNS),paroxetine:12.5;clonazepam:0.25,tab,mr
+1957,Risperidone Tablets IP 1mg,10's,7.50,Central Nervous System (CNS),risperidone:1,tab,ir
+1958,Risperidone Tablets IP 2 mg,10's,9.38,Central Nervous System (CNS),risperidone:2,tab,ir
+1959,Eicosapentaenoic Acid 180mg and Docosahexaenoic Acid 120mg Soft Gelatin Capsule,30's Bottle,112.50,Supplement/Vitamin/Mineral,eicosapentaenoic acid:180;docosahexaenoic acid:120,cap,ir
+1961,Methylcobalamin Tablet 1500mcg,10's,25.78,Supplement/Vitamin/Mineral,methylcobalamin:1.5,tab,ir
+1962,Methylcobalamin Tablet 500mcg,10's,15.47,Supplement/Vitamin/Mineral,methylcobalamin:0.5,tab,ir
+1963,N-Acetylcysteine 150Mg And Taurine 500Mg Tablets,10's,30.94,Nephrology,n-acetylcysteine:150;taurine:500,tab,ir
+1966,Repaglinide Tablet IP 0.5mg,10's,14.06,Anti-Diabetic,repaglinide:0.5,tab,ir
+1967,Repaglinide Tablet IP 1mg,10's,23.44,Anti-Diabetic,repaglinide:1,tab,ir
+1968,Repaglinide Tablet IP 2mg,10's,32.81,Anti-Diabetic,repaglinide:2,tab,ir
+1969,Repaglinide 1mg and Metformin Hydrochloride (Sustained-release) 500mg Tablets IP,10's,28.13,Anti-Diabetic,repaglinide:1;metformin:500,tab,mr
+1970,Repaglinide 2mg and Metformin Hydrochloride (Sustained-release) 500mg Tablets IP,10's,32.81,Anti-Diabetic,repaglinide:2;metformin:500,tab,mr
+1971,"Amoxycillin 200Mg , Clavulanic Acid 28.5Mg And Lactic Acid Bacillus 60 Million Spore Dry syrup",30 ml Bottle,30.00,Antibiotics,amoxycillin:200;clavulanic acid:28.5,syr,ir
+1972,"Amoxycillin 500mg, Clavulanic Acid 125mg and Lactic Acid Bacillus 60 Million Spores Tablets",10's,103.13,Antibiotics,amoxycillin:500;clavulanic acid:125,tab,ir
+1976,"Amoxycillin 250Mg, Dicloxacillin 250Mg And Lactic Acid Bacillus 60 Million Spore Capsule",10's,32.82,Antibiotics,amoxycillin:250;dicloxacillin:250,cap,ir
+1978,Cefdinir Capsule IP 300mg,10's,154.69,Antibiotics,cefdinir:300,cap,ir
+1980,Tolperisone Tablet 150mg,10's,14.06,Central Nervous System (CNS),tolperisone:150,tab,ir
+1981,Cefixime 50Mg And Clavulanic Acid 31.25 Mg Dry syrup,30ml with Water for Reconstitution,37.50,Antibiotics,cefixime:50;clavulanic acid:31.25,syr,ir
+1982,Cefixime 100Mg And Clavulanic Acid 62.5 Mg Tablets,10's,65.63,Antibiotics,cefixime:100;clavulanic acid:62.5,tab,ir
+1986,Cefprozil Tablet 500 mg,6's,168.75,Antibiotics,cefprozil:500,tab,ir
+1987,Cefprozil Tablet 250 mg,10's,140.63,Antibiotics,cefprozil:250,tab,ir
+1989,Ceftazidime 250mg And Tazobactum 31.25mg Injection,Vial & Wfi,32.81,Antibiotics,ceftazidime:250;tazobactum:31.25,inj,ir
+1990,Ceftazidime 1000 mg And Tazobactum 125 mg Injection,Vial with WFI,84.38,Antibiotics,ceftazidime:1000;tazobactum:125,inj,ir
+1991,Moxifloxacin 400mg and Cefixime 400mg Tablet,10's,159.38,Antibiotics,moxifloxacin:400;cefixime:400,tab,ir
+1996,"Aceclofenac 100Mg, Paracetamol 325Mg And Trypsin-Chymotrypsin 150000Au Tablets",10's,37.50,Analgesic/Antipyretic/Anti-Inflammatory,aceclofenac:100;paracetamol:325,tab,ir
+1999,Carboprost Injection 125mcg,0.5ml Ampoule,45.94,Gynaecology,carboprost:0.125,inj,ir
+2000,Dinoprostone Gel 0.5 mg (Pre-filled syringe),3gm Pre-filled Syringe,113.44,Gynaecology,dinoprostone:0.5,other,ir
+2002,Ethinylestradiol 0.035 Mg And Cyproterone 2 Mg Tablet,21's Monopack,90.00,Gynaecology,ethinylestradiol:0.035;cyproterone:2,tab,ir
+2003,Calcium 500mg and Vitamin D3 500IU Tablets IP,10's,8.25,Supplement/Vitamin/Mineral,calcium:500,tab,ir
+2004,Ranolazine Extended Release Tablets 1000mg,10's,70.31,Cardiovascular System (CVS),ranolazine:1000,tab,mr
+2006,Sodium Bicarbonate Tablet 500 mg,10's,10.32,Gastrointestinal (GIT),sodium bicarbonate:500,tab,ir
+2007,Sodium Bicarbonate Tablet 1000 mg,10's,15.47,Gastrointestinal (GIT),sodium bicarbonate:1000,tab,ir
+2008,"Simethicone 40Mg , Dill Oil 0.005Ml And Fennel Oil 0.0007Ml Drops",30ml Oral Drops,18.75,Enzyme Preparation,simethicone:40,drops,ir
+2009,Silymarin Tablet 140 mg,10's,28.13,Hepato-Protective,silymarin:140,tab,ir
+2010,Racecadotril Sachet IP 10mg,1gm Sachet,4.69,Gastrointestinal (GIT),racecadotril:10,other,ir
+2011,Racecadotril Sachet IP 15mg,1gm Sachet,5.16,Gastrointestinal (GIT),racecadotril:15,other,ir
+2012,Racecadotril Sachet IP 30mg,3gm Sachet,5.63,Gastrointestinal (GIT),racecadotril:30,other,ir
+2014,Daclatasvir Tablets 60 mg,28's Bottle,959.06,Hepato-Protective,daclatasvir:60,tab,ir
+2015,Nebivolol 5mg and Telmisartan 40mg Tablets,10's,46.88,Cardiovascular System (CVS),nebivolol:5;telmisartan:40,tab,ir
+2016,Minoxidil Tablets IP 10mg,10's,18.75,Cardiovascular System (CVS),minoxidil:10,tab,ir
+2017,Ulipristal Acetate Tablets 5mg,10's,445.31,Gynaecology,ulipristal acetate:5,tab,ir
+2018,Mesalazine Prolonged release Tablets IP 500mg,10's,70.31,Gastrointestinal (GIT),mesalazine:500,tab,mr
+2022,Ropinirole Tablets IP 1 mg,10's,18.75,Central Nervous System (CNS),ropinirole:1,tab,ir
+2023,Ropinirole Tablets IP 2 mg,10's,28.13,Central Nervous System (CNS),ropinirole:2,tab,ir
+2026,Etoposide Capsules IP 50 mg,8's,202.50,Oncology,etoposide:50,cap,ir
+2027,Mesalazine Delayed release Tablets 800 mg,10's,91.41,Gastrointestinal (GIT),mesalazine:800,tab,dr
+2028,Tacrolimus Capsule IP 2 mg,10's,178.13,Immunosuppressant,tacrolimus:2,cap,ir
+2029,Tacrolimus Capsule IP 1 mg,10's,103.13,Immunosuppressant,tacrolimus:1,cap,ir
+2030,Tacrolimus Capsule IP 0.25 mg,10's,42.19,Immunosuppressant,tacrolimus:0.25,cap,ir
+2032,Atazanavir 300mg and Ritonavir 100mg Tablets IP,30's Bottle,845.63,Anti-Retroviral,atazanavir:300;ritonavir:100,tab,ir
+2034,Voriconazole Tablets IP 200mg,4's,328.13,Anti-Fungal,voriconazole:200,tab,ir
+2037,Esomeprazole Gastro-Resistance Tablets IP 20mg,10's,9.38,Gastrointestinal (GIT),esomeprazole gastro-resistance:20,tab,ir
+2038,Pantoprazole Gastro-Resistance Tablets IP 20mg,10's,7.22,Gastrointestinal (GIT),pantoprazole gastro-resistance:20,tab,ir
+2040,L-Ornithine L-Aspartate 150mg and Pancreatin 100mg Tablets,10's,30.94,Enzyme Preparation,l-ornithine l-aspartate:150;pancreatin:100,tab,ir
+2041,Tadalafil 10Mg And Dapoxetine 30 Mg Tablets,4's,65.63,Urology,tadalafil:10;dapoxetine:30,tab,ir
+2044,Levonorgestrel Tablet IP 1.5 mg,1's in Monopack,20.00,Gynaecology,levonorgestrel:1.5,tab,ir
+2045,"Ferrous Asparto Glycinate 100 mg, L-Methylfolate Calcium 300mcg, Methylcobalamin 500mcg Tablet",10's,37.50,Supplement/Vitamin/Mineral,ferrous asparto glycinate:100;l-methylfolate calcium:0.3;methylcobalamin:0.5,tab,ir
+2046,"Riboflavin 10Mg,Folic Acid 1.5Mg, Niacinamide 100Mg & Lactic Acid Bacillus 60 Million Spores Tablets",10's,22.50,Supplement/Vitamin/Mineral,riboflavin:10;folic acid:1.5;niacinamide:100,tab,ir
+2048,Methotrexate Tablets IP 2.5mg,10's,15.00,Oncology,methotrexate:2.5,tab,ir
+2049,Divalproex Prolonged release Tablets IP 500mg,10's,67.03,Central Nervous System (CNS),divalproex:500,tab,mr
+2050,Amlodipine Tablet IP 10mg,10's,10.32,Cardiovascular System (CVS),amlodipine:10,tab,ir
+2051,"L-Carnitine-L-Tartrate 1000Mg, Co-Enzyme Q10 60Mg, Zinc Oxide (As Elemental Zinc) 12.5Mg, Lycopene 2500Mcg Tablets",10's,194.06,Supplement/Vitamin/Mineral,l-carnitine-l-tartrate:1000;co-enzyme q:60;zinc oxide:12.5;lycopene:2.5,tab,ir
+2053,Telmisartan 40mg and Atorvastatin 10mg Tablet,10's,14.06,Cardiovascular System (CVS),telmisartan:40;atorvastatin:10,tab,ir
+2054,"Mecobalamin 1500 mcg, Alpha Lipoic Acid 100mg, Inositol 100mg, Folic Acid 1.5mg, Chromium Picolinate 200mcg, Selenium Dioxide 55mcg and Benfotiamine 150 mg Soft gel Capsule",10's,61.88,Supplement/Vitamin/Mineral,mecobalamin:1.5;alpha lipoic acid:100;inositol:100;folic acid:1.5;chromium picolinate:0.2;selenium dioxide:0.055;benfotiamine:150,cap,ir
+2060,Paracetamol Tablets IP 1000 Mg,10's,15.00,Analgesic/Antipyretic/Anti-Inflammatory,paracetamol:1000,tab,ir
+2061,Ketorolac Tromethamine Dispersible Tablet 10 mg,10's,9.38,Analgesic/Antipyretic/Anti-Inflammatory,ketorolac tromethamine:10,tab,ir
+2072,"Atorvastatin 10mg, Aspirin 75mg and Clopidogrel 75mg Capsules",10's,39.19,Cardiovascular System (CVS),atorvastatin:10;aspirin:75;clopidogrel:75,cap,ir
+2073,Atorvastatin 20mg and Aspirin 150mg Capsules IP,10's,18.75,Cardiovascular System (CVS),atorvastatin:20;aspirin:150,cap,ir
+2074,Atorvastatin 20mg and Aspirin 75mg Capsules IP,10's,17.34,Cardiovascular System (CVS),atorvastatin:20;aspirin:75,cap,ir
+2076,Atorvastatin Tablets IP 5mg,10's,10.32,Cardiovascular System (CVS),atorvastatin:5,tab,ir
+2079,Bisacodyl Suppositories IP 10mg,5's,23.44,Gastrointestinal (GIT),bisacodyl suppositories:10,other,ir
+2080,Bisoprolol 5mg and Hydrochlorothiazide 12.5mg Tablets,10's,18.75,Cardiovascular System (CVS),bisoprolol:5;hydrochlorothiazide:12.5,tab,ir
+2082,Calcium Dobesilate Monohydrate Capsules 500mg,10's,37.50,Ortho,calcium dobesilate monohydrate:500,cap,ir
+2084,Carbamazepine Prolonged release Tablets IP 400mg,10's,24.47,Central Nervous System (CNS),carbamazepine:400,tab,mr
+2088,Carvedilol Phosphate Extended Release Tablets 10mg,10's,15.94,Cardiovascular System (CVS),carvedilol phosphate:10,tab,mr
+2089,Carvedilol Phosphate Extended Release Tablets 20mg,10's,23.44,Cardiovascular System (CVS),carvedilol phosphate:20,tab,mr
+2090,Carvedilol Tablets IP 12.5 mg,10's,14.06,Cardiovascular System (CVS),carvedilol:12.5,tab,ir
+2091,Cilnidipine 10mg and Chlorthalidone 12.5mg Tablets,10's,18.75,Cardiovascular System (CVS),cilnidipine:10;chlorthalidone:12.5,tab,ir
+2092,Metoprolol Succinate (extended release) 25mg and Cilnidipine 10mg Tablets,10's,18.75,Cardiovascular System (CVS),metoprolol:25;cilnidipine:10,tab,mr
+2093,Metoprolol Succinate (extended release) 50mg and Cilnidipine 10mg Tablets,10's,21.56,Cardiovascular System (CVS),metoprolol:50;cilnidipine:10,tab,mr
+2094,Cinnarizine 20mg and Domperidone 15mg Tablet,10's,9.38,Anti-Emetic,cinnarizine:20;domperidone:15,tab,ir
+2096,"Cod liver oil 300MG, Evening primrose oil 300MG, Omega-3 fatty acid 90MG and Vitamin E 10MG Soft Gelatin Capsules",10's,42.19,Cardiovascular System (CVS),cod liver oil:300;evening primrose oil:300;omega- fatty acid:90;vitamin e:10,cap,ir
+2097,"Combipack of Clarithromycin 500mg Tablets IP, Esomeprazole 40mg Tablets IP (Gastro resistant) and Amoxycillin 750mg Tablets IP",Combipack of 6 Tablets in Mono Carton,79.69,Gastrointestinal (GIT),combipack of clarithromycin:500;esomeprazole:40;amoxycillin:750,tab,dr
+2098,Dabigatran Etexilate Mesilate Capsules 75 mg,10's,122.81,Anticoagulant,dabigatran etexilate mesilate:75,cap,ir
+2099,Dapagliflozin 10mg and Metformin Hydrochloride (Extended Release) 1000mg Tablets,10's,51.56,Anti-Diabetic,dapagliflozin:10;metformin:1000,tab,mr
+2100,Dapagliflozin 10mg and Metformin Hydrochloride (Extended Release) 500mg Tablets,10's,52.59,Anti-Diabetic,dapagliflozin:10;metformin:500,tab,mr
+2101,Dapagliflozin Tablets 5mg,10's,25.78,Anti-Diabetic,dapagliflozin:5,tab,ir
+2102,Desloratadine Tablets 5mg,10's,14.06,Anti-Histaminic,desloratadine:5,tab,ir
+2104,Divalproex Sodium Extended Release Tablets IP 250 mg,10's,25.78,Central Nervous System (CNS),divalproex:250,tab,mr
+2105,Dosulepin (Dothiepin) Tablets IP 50mg,10's,28.13,Central Nervous System (CNS),dosulepin:50,tab,ir
+2106,Doxofylline (Sustained-release) 400mg and Montelukast 10mg Tablets,10's,67.03,Respiratory,doxofylline:400;montelukast:10,tab,mr
+2107,Etizolam 0.5mg and Propranolol Hydrochloride 20mg Tablets,10's,20.63,Central Nervous System (CNS),etizolam:0.5;propranolol:20,tab,ir
+2109,Glucosamine Tablets USP 500mg,30's in Bottle,75.00,Ortho,glucosamine:500,tab,ir
+2111,Isotretinoin Capsules IP 10mg,10's,28.13,Derma Care,isotretinoin:10,cap,ir
+2113,Lacosamide Tablets 100mg,10's,57.75,Central Nervous System (CNS),lacosamide:100,tab,ir
+2114,Methotrexate Tablets IP 10mg,10's,30.00,Oncology,methotrexate:10,tab,ir
+2115,Methotrexate Tablets IP 5mg,10's,20.00,Oncology,methotrexate:5,tab,ir
+2116,Methylprednisolone Tablets IP 16mg,10's,37.50,Steroids & Hormones,methylprednisolone:16,tab,ir
+2117,"Metoprolol Succinate (Extended-relase) 50mg, Telmisartan 40mg and Chlorthalidone 12.5mg Tablets",10's,23.44,Cardiovascular System (CVS),metoprolol:50;telmisartan:40;chlorthalidone:12.5,tab,mr
+2118,Metoprolol Succinate Extended Release Tablets IP 12.5mg,10's,9.38,Cardiovascular System (CVS),metoprolol:12.5,tab,mr
+2122,Mycophenolate Sodium Gastro-resistant Tablets 360mg,10's,145.00,Immunosuppressant,mycophenolate:360,tab,dr
+2123,Metformin Hydrochloride (sustained-relase) 500mg and Myo-Inositol 600mg Tablets,10's,82.50,Polycystic ovary/ovarian Syndrome,metformin:500;myo-inositol:600,tab,mr
+2124,Nitroglycerin Controlled Release Tablets 6.4 mg,30's in Bottle,56.72,Cardiovascular System (CVS),nitroglycerin:6.4,tab,mr
+2125,Nortriptyline Tablets IP 10mg,10's,9.38,Central Nervous System (CNS),nortriptyline:10,tab,ir
+2126,Ondansetron Orally disintegrating Tablets IP 8mg,10's,10.31,Anti-Emetic,ondansetron:8,tab,ir
+2127,Oxcarbazepine Tablets IP 150mg,10's,36.09,Central Nervous System (CNS),oxcarbazepine:150,tab,ir
+2128,Paracetamol 650mg and Caffeine 50mg Tablets IP,10's,17.81,Analgesic/Antipyretic/Anti-Inflammatory,paracetamol:650;caffeine:50,tab,ir
+2129,Pirfenidone Tablets IP 400mg,10's,159.38,Respiratory,pirfenidone:400,tab,ir
+2132,Pregabalin (Sustained release) 75mg and Methylcobalamin 1500mcg Tablets,10's,46.88,Central Nervous System (CNS),pregabalin:75;methylcobalamin:1.5,tab,mr
+2133,Pregabalin Tablets IP 150mg,10's,28.13,Central Nervous System (CNS),pregabalin:150,tab,ir
+2134,Ribavirin Capsules USP 200mg,4's,50.00,Hepato-protective,ribavirin:200,cap,ir
+2135,Spironolactone 50mg and Torasemide 20mg Tablets,10's,39.38,Diuretic,spironolactone:50;torasemide:20,tab,ir
+2136,Sumatriptan 85mg and Naproxen 500mg Tablets,2's,46.88,Analgesic/Antipyretic/Anti-Inflammatory,sumatriptan:85;naproxen:500,tab,ir
+2137,"Telmisartan 40mg, Cilnidipine 10mg and Chlorthalidone 12.5mg Tablets",10's,28.13,Cardiovascular System (CVS),telmisartan:40;cilnidipine:10;chlorthalidone:12.5,tab,ir
+2138,Torsemide Tablets IP 100mg,10's,46.88,Diuretic,torsemide:100,tab,ir
+2139,Valsartan Tablets IP 40 mg,10's,18.75,Cardiovascular System (CVS),valsartan:40,tab,ir
+2140,Verapamil Tablets IP 40mg,10's,4.22,Cardiovascular System (CVS),verapamil:40,tab,ir
+2141,Warfarin Tablets IP 1mg,10's,13.23,Cardiovascular System (CVS),warfarin:1,tab,ir
+2142,Warfarin Tablets IP 2mg,10's,14.06,Cardiovascular System (CVS),warfarin:2,tab,ir
+2143,Zinc Sulphate Dispersible Tablets IP 20mg,10's,9.38,Supplement/Vitamin/Mineral,zinc sulphate:20,tab,ir
+2144,Pyridostigmine Bromide Tablets IP 60mg,10's,67.50,Central Nervous System (CNS),pyridostigmine bromide:60,tab,ir
+2145,Budesonide Powder for Inhalation IP 400mcg (Rotacaps),30's,102.54,Respiratory,budesonide inhalation:0.4,inhaler,ir
+2147,Estradiol Tablets 2mg,28's,103.13,Gynaecology,estradiol:2,tab,ir
+2148,Atorvastatin Tablets IP 80mg,10's,32.81,Cardiovascular System (CVS),atorvastatin:80,tab,ir
+2150,Beclomethasone Dipropionate Inhalation IP 200mcg,200 MDI,154.69,Respiratory,beclomethasone dipropionate inhalation:0.2,other,ir
+2151,Beclomethasone Dipropionate Inhalation IP 100mcg,200 MDI,124.69,Respiratory,beclomethasone dipropionate inhalation:0.1,other,ir
+2153,Beclomethasone Dipropionate Rotacaps 200mcg,30's in Plastic container with monocarton,66.43,Dermatology/Topical/External,beclomethasone dipropionate:0.2,inhaler,ir
+2154,Beclomethasone Dipropionate Rotacaps 400mcg,30's in Plastic container with monocarton,67.94,Dermatology/Topical/External,beclomethasone dipropionate:0.4,inhaler,ir
+2155,Benidipine Hydrochloride Tablets 4mg,10's,14.06,Cardiovascular System (CVS),benidipine:4,tab,ir
+2156,Bilastine 20mg Montelukast 10mg Tablets,10's,46.88,Respiratory,bilastine:20;montelukast:10,tab,ir
+2158,Calcium Pantothenate 100mg Tablets IP,10's,14.06,Ortho,calcium pantothenate:100,tab,ir
+2159,Cefpodoxime 200mg and Ofloxacin 200mg Tablets,10's,100.31,Antibiotics,cefpodoxime:200;ofloxacin:200,tab,ir
+2160,"Clindamycin 100mg, Clotrimazole 100mg and Tinidazole 100mg Soft Gelatin Capsule (For Vaginal Use)",7's,65.63,Dermatology/Topical/External,clindamycin:100;clotrimazole:100;tinidazole:100,cap,ir
+2161,Diethylcarbamazine 150mg Tablets,10's,10.00,Anthelmintic,diethylcarbamazine:150,tab,ir
+2163,Enalapril Maleate Tablets IP 2.5mg,10's,6.56,Cardiovascular System (CVS),enalapril:2.5,tab,ir
+2164,Esomeprazole Magnessium 40mg (Enteric Coated ) and Itopride Hydrochloride 150mg (Sustained Release) Capsules.,10's,46.88,Gastrointestinal (GIT),esomeprazole magnessium:40;itopride:150,cap,mr
+2168,Fenofibrate Capsules IP 200mg,10's,23.44,Cardiovascular System (CVS),fenofibrate:200,cap,ir
+2169,Flupirtine Maleate Capsules 100mg,10's,32.81,Analgesic/Antipyretic/Anti-Inflammatory,flupirtine:100,cap,ir
+2170,Glimepiride IP 0.5mg Tablets,10's,3.28,Anti-Diabetic,glimepiride:0.5,tab,ir
+2173,Ibandronic Acid Tablets 150mg,1's,304.69,Ortho,ibandronic acid:150,tab,ir
+2174,Ilaprazole Tablets 10mg,10's,23.44,Gastrointestinal (GIT),ilaprazole:10,tab,ir
+2176,Labetalol IP 200mg Tablets,10's,56.25,Cardiovascular System (CVS),labetalol:200,tab,ir
+2177,Lornoxicam 8mg and Paracetamol 325mg Tablets,10's,23.44,Analgesic/Antipyretic/Anti-Inflammatory,lornoxicam:8;paracetamol:325,tab,ir
+2180,Mesalamine Delayed Release Tablets 400mg,10's,37.50,Gastrointestinal (GIT),mesalamine:400,tab,dr
+2181,Metformin Hydrchloride 500mg (Sustained-release) and Glimipride 3mg Tablet IP,10's,30.94,Anti-Diabetic,metformin hydrchloride:500;glimipride:3,tab,mr
+2182,Metformin Hydrchloride 500mg (Sustained-release) and Glimipride 4mg Tablet IP,10's,36.09,Anti-Diabetic,metformin hydrchloride:500;glimipride:4,tab,mr
+2185,Moxonidine Tablets 0.2mg,10's,33.75,Cardiovascular System (CVS),moxonidine:0.2,tab,ir
+2186,Oxcarbazepine Tablets IP 450mg,10's,106.88,Central Nervous System (CNS),oxcarbazepine:450,tab,ir
+2187,Oxcarbazepine Tablets IP 600 mg,10's,126.84,Central Nervous System (CNS),oxcarbazepine:600,tab,ir
+2188,Paroxetin Prolonged-release Tablets IP 25mg,10's,37.50,Central Nervous System (CNS),paroxetin:25,tab,mr
+2189,Paroxetine Prolonged-release Tablets IP 12.5mg,10's,25.78,Central Nervous System (CNS),paroxetine:12.5,tab,mr
+2190,Pramipexole Dihydrochloride Tablets 0.25mg,10's,45.94,Central Nervous System (CNS),pramipexole dihydrochloride:0.25,tab,ir
+2192,Ramipril Tablets IP 10mg,10's,20.63,Cardiovascular System (CVS),ramipril:10,tab,ir
+2197,Risperidone Tablets IP 3 mg,10's,10.31,Central Nervous System (CNS),risperidone:3,tab,ir
+2198,Ropinirole Tablets IP 0.5mg,10's,14.06,Cardiovascular System (CVS),ropinirole:0.5,tab,ir
+2200,Selegiline Hydrochloride 5mg Tablets,10's,28.13,Central Nervous System (CNS),selegiline:5,tab,ir
+2201,Sevelamer Carbonate Tablets 400mg,10's,56.72,Nephrology,sevelamer carbonate:400,tab,ir
+2202,Propranolol Hydrochloride 40mg Sustained Release) and Flunarizine Dihydrochloride 10mg Tablets,10's,20.63,Cardiovascular System (CVS),propranolol:40;flunarizine dihydrochloride:10,tab,mr
+2203,"Telmisartan 80mg, Amlodipine 5mg and Hydrochlorothiazide 12.5mg Tablets",10's,37.50,Cardiovascular System (CVS),telmisartan:80;amlodipine:5;hydrochlorothiazide:12.5,tab,ir
+2204,Tenofovir Alafenamide Tablets IP 25mg,30's in Bottle,562.50,Hepato-protective,tenofovir alafenamide:25,tab,ir
+2206,Vitamin E Capsules 600mg,10's,26.25,Supplement/Vitamin/Mineral,vitamin e:600,cap,ir
+2207,"Metformin Hydrochloride 500mg (Sustained Release), Voglibose 0.3mg and Glimepiride 1mg and Tablets",10's,25.78,Anti-Diabetic,metformin:500;voglibose:0.3;glimepiride:1,tab,mr
+2208,"Metformin Hydrochloride 500mg (Sustained Release), Voglibose 0.3mg and Glimepiride 2mg and Tablets",10's,28.13,Anti-Diabetic,metformin:500;voglibose:0.3;glimepiride:2,tab,mr
+2209,Ziprasidone 20mg Capsules,10's,42.19,Central Nervous System (CNS),ziprasidone:20,cap,ir
+2210,Perindopril Erbumine 8mg Tablets,10's,75.00,Cardiovascular System (CVS),perindopril erbumine:8,tab,ir
+2211,Perindopril Erbumine 4mg and Indapamide 1.25mg Tablets,10's,65.63,Cardiovascular System (CVS),perindopril erbumine:4;indapamide:1.25,tab,ir
+2212,Micronized Purified flavanoid Fraction Tablets ( MPFF Diosmin 450mg and Hesperidin 50mg Tablets),10's,70.31,Cardiovascular System (CVS),mpff diosmin:450;hesperidin:50,tab,ir
+2213,Ziprasidone 40mg Capsules,10's,65.63,Central Nervous System (CNS),ziprasidone:40,cap,ir
+2218,Sacubitril 97mg and Valsartan 103mg Tablets,7’s,212.81,Cardiovascular System (CVS),sacubitril:97;valsartan:103,tab,ir
+2219,Hydroxyprogesterone Injection 250mg,1ml ampoule in Mono blister pack,28.13,Gynaecology,hydroxyprogesterone:250,inj,ir
+2220,Hydroxyprogesterone Injection IP 500mg,2ml Ampoule in Mono blister,46.88,Gynaecology,hydroxyprogesterone:500,inj,ir
+2222,Allopurinol Tablets IP 300 mg,10's,30.29,Respiratory,allopurinol:300,tab,ir
+2223,Amisulpride Tablets IP 300mg,10's,75.00,Ortho,amisulpride:300,tab,ir
+2224,Acarbose 50mg and Metformin Hydrochloride 500mg Tablets,10's,77.81,Anti-Diabetic,acarbose:50;metformin:500,tab,ir
+2225,Acetylcysteine Effervescent Tablets 600mg,10's,139.22,Respiratory,acetylcysteine effervescent:600,tab,ir
+2226,Alendronate Sodium Tablets USP 70mg,4's,18.75,Ortho,alendronate:70,tab,ir
+2227,"Amlodipine 5 mg, Losartan Potassium 50 mg & Hydrochlorothiazide 12.5 mg Tablets",10's,23.44,Cardiovascular System (CVS),amlodipine:5;losartan:50;hydrochlorothiazide:12.5,tab,ir
+2228,Amlodipine 5mg and Perindopril 4mg Tablets,10's,30.94,Cardiovascular System (CVS),amlodipine:5;perindopril:4,tab,ir
+2246,Janaushadhi Women Protein (Chocolate) 250g,250g Jar,260.00,Nutraceuticals,janaushadhi women protein:250000,other,ir
+2247,Janaushadhi Women Protein (Vanilla) 250 gm,250g Jar,235.00,Nutraceuticals,janaushadhi women protein:250000,other,ir
+2249,"Abacavir 600mg, Dolutegravir 50mg and Lamivudine 300mg Tablets",30's Bottle,2718.75,Anti-Retroviral,abacavir:600;dolutegravir:50;lamivudine:300,tab,ir
+2250,Abacavir 600mg and Lamivudine 300mg Tablets,30's Bottle,953.91,Anti-Retroviral,abacavir:600;lamivudine:300,tab,ir
+2255,Colchicine Tablets 0.5mg,10's,9.38,Ortho,colchicine:0.5,tab,ir
+2256,Midazolam Injection 10mg,10ml vial,28.13,Central Nervous System (CNS),midazolam:10,inj,ir
+2264,"Mecobalamin 1500mcg, Folic Acid 0.7mg and Niacinamide 100mg Injection (Painless)",2ml vial,18.75,Supplement/Vitamin/Mineral,mecobalamin:1.5;folic acid:0.7;niacinamide:100,inj,ir
+2266,Nicotine 2mg Oral Disintegrating Strips,12's in Mono Carton,74.00,Smoking Cessation,nicotine:2,other,ir
+2268,Ondansetron 4mg Oral Disintegrating Strips,12's in Mono Carton,51.56,Anti-Emetic,ondansetron:4,other,ir
+2269,Ondansetron 8mg Oral Disintegrating Strips,12's in Mono Carton,103.13,Anti-Emetic,ondansetron:8,other,ir
+2270,Sildenafil 50mg Oral Disintegrating Strips,5's in Mono Carton,46.88,Urology,sildenafil:50,other,ir
+2272,Dapagliflozin 5mg and Sitagliptin 50mg Tablets,10's,37.50,Anti-Diabetic,dapagliflozin:5;sitagliptin:50,tab,ir
+2273,Dapagliflozin 10mg and Sitagliptin 100mg Tablets,10's,65.63,Anti-Diabetic,dapagliflozin:10;sitagliptin:100,tab,ir
+2274,Pregabalin 75mg and Duloxetin (Delayed Release) 30mg Capsules,10's,51.56,Central Nervous System (CNS),pregabalin:75;duloxetin:30,cap,dr
+2275,Pregabalin 75mg and Duloxetin (Delayed Release) 20mg Capsules,10's,42.19,Central Nervous System (CNS),pregabalin:75;duloxetin:20,cap,dr
+2276,Pregabalin 50mg and Duloxetin (Delayed Release) 20mg Capsules,10's,32.81,Central Nervous System (CNS),pregabalin:50;duloxetin:20,cap,dr
+2277,Bempedoic Acid Tablets 180mg,10's,112.50,Cardiovascular System (CVS),bempedoic acid:180,tab,ir
+2283,Abiraterone Acetate Tablets 250mg,120's bottle,6000.00,Oncology,abiraterone acetate:250,tab,ir
+2284,Acamprosate Calcium Tablets 333mg,6's,51.56,Anti-Alcoholism,acamprosate calcium:333,tab,ir
+2289,Armodafinil 150mg Tablets,10's,121.88,Central Nervous System (CNS),armodafinil:150,tab,ir
+2290,Baclofen 20mg Extended Release (Gastric Retentive System) Tablets,10's,30.00,Analgesic/Antipyretic/Anti-Inflammatory,baclofen:20,tab,mr
+2291,Benazepril 5mg Tablets,10's,42.19,Cardiovascular System (CVS),benazepril:5,tab,ir
+2292,Benidipine 8mg Tablets,10's,23.44,Cardiovascular System (CVS),benidipine:8,tab,ir
+2293,Bosentan 62.5mg Tablets,10's,351.56,Cardiovascular System (CVS),bosentan:62.5,tab,ir
+2295,Brivaracetam Tablets IP 50mg,10's,79.69,Central Nervous System (CNS),brivaracetam:50,tab,ir
+2301,Dapoxetine Tablets IP 30mg,4's,14.06,Urology,dapoxetine:30,tab,ir
+2302,Dasatinib 50mg Tablets,60's Bottle,1031.25,Oncology,dasatinib:50,tab,ir
+2303,Deflazacort 30mg and Tamsulosin 0.4mg Tablets,10's,187.50,Urology,deflazacort:30;tamsulosin:0.4,tab,ir
+2304,Desvenlafaxine Extended Release 50mg and Clonazepam 0.5mg Tablets,10's,30.94,Central Nervous System (CNS),desvenlafaxine:50;clonazepam:0.5,tab,mr
+2305,Desvenlafaxine Extended Release 100mg and Clonazepam 0.5mg Tablets,10's,56.25,Central Nervous System (CNS),desvenlafaxine:100;clonazepam:0.5,tab,mr
+2306,Desvenlafaxine Extended Release Tablets 50mg,10's,25.78,Central Nervous System (CNS),desvenlafaxine:50,tab,mr
+2307,Desvenlafaxine Extended Release Tablets 100mg,10's,42.19,Central Nervous System (CNS),desvenlafaxine:100,tab,mr
+2308,Dexlansoprazole MR Capsules 60mg,10's,93.75,Gastrointestinal (GIT),dexlansoprazole:60,cap,mr
+2310,Donepezil 5mg and Memantine 5mg Tablets,10's,18.75,Central Nervous System (CNS),donepezil:5;memantine:5,tab,ir
+2311,Donepezil 5mg and Memantine 10mg Tablets,10's,23.44,Central Nervous System (CNS),donepezil:5;memantine:10,tab,ir
+2313,Etizolam 0.5mg and Propranolol Hydrochloride 40mg Tablets,10's,28.13,Central Nervous System (CNS),etizolam:0.5;propranolol:40,tab,ir
+2316,Flupentixole 0.5mg and Nortriptyline 10mg Tablets,10's,14.06,Central Nervous System (CNS),flupentixole:0.5;nortriptyline:10,tab,ir
+2321,Lapatinib Tablets IP 250mg,30's Bottle,2710.00,Oncology,lapatinib:250,tab,ir
+2325,Lorazepam Tablets IP 3mg,10's,16.88,Central Nervous System (CNS),lorazepam:3,tab,ir
+2326,"Lutein 10mg, Astaxanthin 2mg, Zeaxanthin 2mg, Omega 3 Fatty Acid 500mg Capsules",10's,37.50,Supplement/Vitamin/Mineral,lutein:10;astaxanthin:2;zeaxanthin:2;omega fatty acid:500,cap,ir
+2328,"Methylcobalamin 1500mcg, Vitamin B6 (Pyridoxine) 5mg Benfotiamine 50mg, Alpha Lipoic Acid 200mg, Folic Acid 5mg and Biotin 5mg Capsules",10's,75.00,Supplement/Vitamin/Mineral,methylcobalamin:1.5;vitamin b:5;benfotiamine:50;alpha lipoic acid:200;folic acid:5;biotin:5,cap,ir
+2330,Modafinil 100mg Tablets,10's,46.88,Central Nervous System (CNS),modafinil:100,tab,ir
+2332,Nicoumalone (Acenocoumarol) 2mg Tablets,10's,14.06,Cardiovascular System (CVS),nicoumalone:2,tab,ir
+2333,Nintedanib Soft gelatin Capsules 150mg,10's,399.84,Oncology,nintedanib:150,cap,ir
+2334,Nitazoxanide 500mg Tablets,10's,51.56,Gastrointestinal (GIT),nitazoxanide:500,tab,ir
+2335,Obeticholic Acid 10mg Tablets,10's,93.75,Hepato-Protective,obeticholic acid:10,tab,ir
+2336,Obeticholic Acid 5mg Tablets,10's,56.25,Hepato-Protective,obeticholic acid:5,tab,ir
+2338,Oxybutynin Chloride 2.5mg Tablets,10's,46.88,Urology,oxybutynin chloride:2.5,tab,ir
+2340,Pomalidomide 2mg Capsules,21's in bottle,703.13,Oncology,pomalidomide:2,cap,ir
+2341,Pramipexole 0.75mg Tablets,10's,15.00,Central Nervous System (CNS),pramipexole:0.75,tab,ir
+2342,Pramipexole 1.5mg Tablets,10's,24.38,Central Nervous System (CNS),pramipexole:1.5,tab,ir
+2344,Procyclidine 5mg Tablets,10's,32.81,Central Nervous System (CNS),procyclidine:5,tab,ir
+2347,S-Adenosyl L-Methionine 200mg Tablets,10's,112.50,Hepato-Protective,s-adenosyl l-methionine:200,tab,ir
+2348,S-Adenosyl L- Methionine 400mg Tablets,10's,234.38,Hepato-Protective,s-adenosyl l- methionine:400,tab,ir
+2349,Sevelamer 800mg Tablets,10's,75.00,Nephrology,sevelamer:800,tab,ir
+2350,Tapentadol 100mg Extended Release Tablets,10's,67.03,Analgesic/Antipyretic/Anti-Inflammatory,tapentadol:100,tab,mr
+2351,Tapentadol 50mg Tablets,10's,30.00,Analgesic/Antipyretic/Anti-Inflammatory,tapentadol:50,tab,ir
+2352,Teneligliptin 20mg and Pioglitazone 15mg Tablets,10's,20.63,Anti-Diabetic,teneligliptin:20;pioglitazone:15,tab,ir
+2353,Topiramate 100mg Tablets,10's,28.13,Central Nervous System (CNS),topiramate:100,tab,ir
+2354,Topiramate 50mg Tablets,10's,18.75,Central Nervous System (CNS),topiramate:50,tab,ir
+2356,Valacyclovir Tablets 500mg,3's in Mono Carton,51.56,Anti-Viral,valacyclovir:500,tab,ir
+2357,Venlafaxine Prolonged Release Capsules 37.5mg,10's,18.75,Central Nervous System (CNS),venlafaxine:37.5,cap,mr
+2358,Venlafaxine Prolonged Release Capsules 75mg,10's,28.13,Central Nervous System (CNS),venlafaxine:75,cap,mr
+2360,Vildaglipitin 100mg Extended Release Tablets,10's,42.19,Anti-Diabetic,vildaglipitin:100,tab,mr
+2361,Zonisamide 50mg Capsules,10's,55.02,Central Nervous System (CNS),zonisamide:50,cap,ir
+2362,Zonisamide 100mg Capsules,10's,103.13,Central Nervous System (CNS),zonisamide:100,cap,ir
+2363,Sitagliptin 100mg and Metformin 1000mg Extended Release Tablets,10's,84.38,Anti-Diabetic,sitagliptin:100;metformin:1000,tab,mr
+2364,Sitagliptin 50mg and Metformin 500mg Extended Release Tablets,10's,51.56,Anti-Diabetic,sitagliptin:50;metformin:500,tab,mr
+2368,Cilnidipine 10mg and Olmesartan Medoxomil 20mg Tablets,10's,23.44,Cardiovascular System (CVS),cilnidipine:10;olmesartan medoxomil:20,tab,ir
+2369,Cilnidipine 10mg and Olmesartan Medoxomil 40mg Tablets,10's,28.13,Cardiovascular System (CVS),cilnidipine:10;olmesartan medoxomil:40,tab,ir
+2370,Nebivolol 5mg and Cilnidipine 10mg Tablets,10's,32.81,Cardiovascular System (CVS),nebivolol:5;cilnidipine:10,tab,ir
+2371,Nebivolol 2.5mg and Cilnidipine 10mg Tablets,10's,23.44,Cardiovascular System (CVS),nebivolol:2.5;cilnidipine:10,tab,ir
+2372,Oxcarbazepine Tablets IP 300mg,15's,79.69,Central Nervous System (CNS),oxcarbazepine:300,tab,ir
+2374,Shilajit Capsule 500 mg,60's in Bottle,180.00,Ayurvedic,shilajit:500,cap,ir
+2375,Triphala Tablets 500 mg,60's in Bottle,50.00,Ayurvedic,triphala:500,tab,ir
+2376,Ashwagandha Tablets 250 mg,60's in Bottle,80.00,Ayurvedic,ashwagandha:250,tab,ir
+2377,Madhu (Makshik) 100g,100g PET Bottle,40.00,Nutraceuticals,madhu:100000,other,ir
+2378,Madhu (Makshik) 250g,250g PET Bottle,80.00,Nutraceuticals,madhu:250000,other,ir
+2380,Chyawanprash Special 500g Jar,500g Jar,165.00,Ayurvedic,chyawanprash special:500000,other,ir
+2385,Apixaban Tablets 2.5mg,10's,18.75,Anticoagulant,apixaban:2.5,tab,ir
+2386,Apixaban Tablets 5mg,10's,32.81,Anticoagulant,apixaban:5,tab,ir
+2389,Atorvastatin 10mg + Ezetimibe 10mg Tablets,10's,23.44,Cardiovascular System (CVS),atorvastatin:10;ezetimibe:10,tab,ir
+2390,Atorvastatin 20mg + Ezetimibe 10mg Tablets,10's,28.13,Cardiovascular System (CVS),atorvastatin:20;ezetimibe:10,tab,ir
+2392,Azelnidipine Tablets IP 16mg,10's,46.88,Cardiovascular System (CVS),azelnidipine:16,tab,ir
+2393,Azelnidipine 8mg + Telmisartan 40mg Tablets,10's,42.19,Cardiovascular System (CVS),azelnidipine:8;telmisartan:40,tab,ir
+2394,Azelnidipine Tablets IP 8mg,10's,28.13,Cardiovascular System (CVS),azelnidipine:8,tab,ir
+2397,Bethanechol Chloride 25mg Tablets,10's,87.19,Urology,bethanechol chloride:25,tab,ir
+2398,Bortezomib 2mg powder for Injection,Vial with WFI,665.63,Oncology,bortezomib:2,inj,ir
+2403,Ceftazidime 2gm and Avibactam 0.5gm for Concentrate for Solution for Infusion,Vial with WFI,1171.88,Antibiotics,ceftazidime:2000;avibactam:500,other,ir
+2406,Clopidogrel 150mg Tablets,10's,33.75,Cardiovascular System (CVS),clopidogrel:150,tab,ir
+2409,Dapagliflozin 10mg+ Vildagliptin (Sustained release)100mg Tablets,10's,56.25,Anti-Diabetic,dapagliflozin:10;vildagliptin:100,tab,mr
+2410,Dapagliflozin 5mg+ Vildagliptin (Sustained release)100mg Tablets,10's,46.88,Anti-Diabetic,dapagliflozin:5;vildagliptin:100,tab,mr
+2411,Dasatinib Tablets 20mg,60's Bottle in Monopack,1204.69,Oncology,dasatinib:20,tab,ir
+2412,Dasatinib Tablets 50mg,60's Bottle in Monopack,2217.19,Oncology,dasatinib:50,tab,ir
+2413,Dasatinib Tablets 70mg,60's Bottle in Monopack,2811.56,Oncology,dasatinib:70,tab,ir
+2415,Dolutegravir Tablets 50mg,30's Bottle,187.50,Anti-Retroviral,dolutegravir:50,tab,ir
+2416,Eltrombopag Tablets 25mg,7's,299.06,Treatment of Severe Aplastic Anemia,eltrombopag:25,tab,ir
+2417,Eltrombopag Tablets 50mg,7's,464.06,Treatment of Severe Aplastic Anemia,eltrombopag:50,tab,ir
+2418,Ezetimibe Tablets IP 10mg,10's,18.75,Cardiovascular System (CVS),ezetimibe:10,tab,ir
+2426,Leflunomide 10mg Tablets,10's,32.81,Ortho,leflunomide:10,tab,ir
+2427,Lenalidomide Capsules 25mg,30's in PET bottle in Mono Carton,1387.50,Oncology,lenalidomide:25,cap,ir
+2428,Lenalidomide Capsules 5mg,30's in PET bottle in Mono Carton,391.88,Oncology,lenalidomide:5,cap,ir
+2430,Levosalbutamol 50mcg and Beclomethasone 50mcg Inhaler,200 MDI,135.94,Respiratory,levosalbutamol:0.05;beclomethasone:0.05,inhaler,ir
+2431,Lincomycin 250mg Capsules,10's,27.19,Antibiotics,lincomycin:250,cap,ir
+2432,Lincomycin 500mg Capsules,10's,43.13,Antibiotics,lincomycin:500,cap,ir
+2437,Methotrexate Tablets IP 15mg,10's,32.81,Oncology,methotrexate:15,tab,ir
+2438,Methotrexate Tablets IP 20mg,10's,46.00,Oncology,methotrexate:20,tab,ir
+2440,Metoprolol Extended Release Tablets IP 100mg,10's,23.44,Cardiovascular System (CVS),metoprolol:100,tab,mr
+2442,Midodrine Hydrochloride Tablets 10mg,10's,150.00,Cardiovascular System (CVS),midodrine:10,tab,ir
+2443,Midodrine Hydrochloride Tablets 2.5mg,10's,51.56,Cardiovascular System (CVS),midodrine:2.5,tab,ir
+2444,Midodrine Hydrochloride Tablets 5mg,10's,93.75,Cardiovascular System (CVS),midodrine:5,tab,ir
+2446,Nebivolol 5mg + Amlodipine 5mg Tablets,10's,26.25,Cardiovascular System (CVS),nebivolol:5;amlodipine:5,tab,ir
+2447,Nintedanib Soft Gelatin Capsules 100mg,10's,499.69,Oncology,nintedanib:100,cap,ir
+2448,Olmesartan Medoxomil Tablets IP 10mg,10's,9.38,Cardiovascular System (CVS),olmesartan medoxomil:10,tab,ir
+2449,"Oral Rehydration Salts IP (WHO Formula) Orange Flavour Sachet, 21g",1's Sachet,10.00,Electrolytes,rehydration salts orange flavour:21000,other,ir
+2452,Pazopanib Tablets 200mg,30's bottle in Monopack,2062.50,Oncology,pazopanib:200,tab,ir
+2453,Pazopanib Tablets 400mg,30's bottle in Monopack,2906.25,Oncology,pazopanib:400,tab,ir
+2457,Propranolol Tablets IP 20mg,10's,5.63,Cardiovascular System (CVS),propranolol:20,tab,ir
+2458,Quetiapine Tablets IP 50mg,10's,16.88,Central Nervous System (CNS),quetiapine:50,tab,ir
+2459,Ramipril 2.5mg and Hydrochlorothiazide12.5mg Tablets,10's,70.31,Cardiovascular System (CVS),ramipril:2.5;hydrochlorothiazide:12.5,tab,ir
+2463,Repaglinide 0.5mg and Voglibose 0.2mg Tablets IP,10's,18.75,Anti-Diabetic,repaglinide:0.5;voglibose:0.2,tab,ir
+2464,Repaglinide 0.5mg and Voglibose 0.3mg Tablets IP,10's,23.44,Anti-Diabetic,repaglinide:0.5;voglibose:0.3,tab,ir
+2465,Repaglinide 1mg and Voglibose 0.2mg Tablets IP,10's,28.13,Anti-Diabetic,repaglinide:1;voglibose:0.2,tab,ir
+2466,Repaglinide 1mg and Voglibose 0.3mg Tablets IP,10's,32.81,Anti-Diabetic,repaglinide:1;voglibose:0.3,tab,ir
+2467,Salmeterol 50mcg and Fluticasone 500mcg Rotacaps,30's in Monocarton,140.63,Respiratory,salmeterol:0.05;fluticasone:0.5,inhaler,ir
+2468,Sorafenib Tablets 200mg,120's Bottle,3000.00,Oncology,sorafenib:200,tab,ir
+2469,Sunitinib Capsules 12.5mg,28's Bottle,499.00,Oncology,sunitinib:12.5,cap,ir
+2470,Sunitinib Capsules 25mg,28's Bottle,910.00,Oncology,sunitinib:25,cap,ir
+2471,Telmisartan 40mg + Cilnidipine 10mg + Metoprolol ER 25 Tablets,10's,30.00,Cardiovascular System (CVS),telmisartan:40;cilnidipine:10,tab,mr
+2472,Telmisartan 40mg + Cilnidipine 10mg + Metoprolol ER 50 Tablets,10's,32.81,Cardiovascular System (CVS),telmisartan:40;cilnidipine:10,tab,mr
+2473,Telmisartan 40mg + Metoprolol ER 25mg + Chlorthalidon 12.5mg Tablets,10's,32.81,Cardiovascular System (CVS),telmisartan:40;metoprolol:25;chlorthalidon:12.5,tab,mr
+2474,Temozolomide Capsules IP 20mg,5's in bottle,314.06,Oncology,temozolomide:20,cap,ir
+2475,Teneligliptin 20mg and Dapagliflozin 10mg Tablets,10's,32.81,Anti-Diabetic,teneligliptin:20;dapagliflozin:10,tab,ir
+2476,Teneligliptin 20mg and Dapagliflozin 5mg Tablets,10's,28.13,Anti-Diabetic,teneligliptin:20;dapagliflozin:5,tab,ir
+2477,Thalidomide Capsules 100mg,10's,165.00,Oncology,thalidomide:100,cap,ir
+2478,Thalidomide Capsules 200mg,10's,234.38,Oncology,thalidomide:200,cap,ir
+2479,Thalidomide Capsules 50mg,10's,92.81,Oncology,thalidomide:50,cap,ir
+2480,Thyroxine Sodium Tablets IP 150mcg,120's in Bottle,93.75,Anti-Thyroid,levothyroxine:0.15,tab,ir
+2481,Ticagrelor Tablets IP 60mg,10's,89.06,Cardiovascular System (CVS),ticagrelor:60,tab,ir
+2482,Topiroxostat Tablets 20mg,10's,46.88,Treatment of Gout,topiroxostat:20,tab,ir
+2483,Topiroxostat Tablets 40mg,10's,84.38,Treatment of Gout,topiroxostat:40,tab,ir
+2484,Topiroxostat Tablets 60mg,10's,121.88,Treatment of Gout,topiroxostat:60,tab,ir
+2485,Torasemide 10mg + Spironolactone 25mg Tablets,10's,19.59,Urology,torasemide:10;spironolactone:25,tab,ir
+2487,Vortioxetine Tablets 10mg,10's,60.94,Central Nervous System (CNS),vortioxetine:10,tab,ir
+2488,Vortioxetine Tablets 20mg,10's,89.06,Central Nervous System (CNS),vortioxetine:20,tab,ir
+2489,Vortioxetine Tablets 5mg,10's,32.81,Central Nervous System (CNS),vortioxetine:5,tab,ir
+2490,Amlodipine Tablets IP 2.5mg,15's,4.13,Cardiovascular System (CVS),amlodipine:2.5,tab,ir
+2492,Metoprolol Succinate 25mg (Extended Release) and Amlodipine Besilate 2.5mg Tablets IP,10's,11.25,Cardiovascular System (CVS),metoprolol:25;amlodipine:2.5,tab,mr
+2494,Rosuvastatin 20mg and Aspirin 75mg Capsules,10's,41.25,Cardiovascular System (CVS),rosuvastatin:20;aspirin:75,cap,ir
+2495,Telmisartan 80mg and Chlorthalidone 12.5mg Tablets,10's,28.13,Cardiovascular System (CVS),telmisartan:80;chlorthalidone:12.5,tab,ir
+2497,Dapagliflozin 5mg and Metformin Hydrochloride (Extended Release) 500mg Tablets,10's,28.13,Anti-Diabetic,dapagliflozin:5;metformin:500,tab,mr
+2498,Clozapine tablets IP 200mg,10's,75.00,Central Nervous System (CNS),clozapine:200,tab,ir
+2505,Azilsartan Medoxomil Tablets 80mg,10's,103.13,Cardiovascular System (CVS),azilsartan medoxomil:80,tab,ir
+2509,Bilastine 10mg and Montelukast 4mg Orodispersible Tablets,10's,35.63,Respiratory,bilastine:10;montelukast:4,tab,ir
+2514,"Cefixime 200 mg, Cloxacillin 500 mg (ER) and Lactic Acid Bacillus Tablets",10's,96.56,Antibiotics,cefixime:200;cloxacillin:500,tab,mr
+2521,Dapagliflozin 10mg and Sitagliptin 50mg Tablets,10's,28.13,Anti-Diabetic,dapagliflozin:10;sitagliptin:50,tab,ir
+2522,"Dapagliflozin 10mg, Sitagliptin 100mg and Metformin Hydrochloride (Extended Release) 1000mg Tablets",10's,70.31,Anti-Diabetic,dapagliflozin:10;sitagliptin:100;metformin:1000,tab,mr
+2523,"Dapagliflozin 10mg, Sitagliptin 100mg and Metformin Hydrochloride (Extended Release) 500mg Tablets",10's,67.50,Anti-Diabetic,dapagliflozin:10;sitagliptin:100;metformin:500,tab,mr
+2524,Dapagliflozin 5mg and Metformin Hydrochloride (Extended Release) 1000mg Tablets,10's,32.81,Anti-Diabetic,dapagliflozin:5;metformin:1000,tab,mr
+2525,Dapagliflozin 5mg and Sitagliptin 100mg Tablets,10's,46.88,Anti-Diabetic,dapagliflozin:5;sitagliptin:100,tab,ir
+2526,Deferasirox Dispersible Tablets 180mg,10's,46.88,Iron-Chelating Agents,deferasirox:180,tab,ir
+2527,Deferasirox Dispersible Tablets 250mg,30's,65.63,Iron-Chelating Agents,deferasirox:250,tab,ir
+2528,Deferasirox Dispersible Tablets 360mg,10's,79.69,Iron-Chelating Agents,deferasirox:360,tab,ir
+2529,Deferasirox Dispersible Tablets 400mg,10's,90.94,Iron-Chelating Agents,deferasirox:400,tab,ir
+2530,Deferasirox Dispersible Tablets 500mg,30's,112.50,Iron-Chelating Agents,deferasirox:500,tab,ir
+2531,Deferiprone Capsules 250mg,50's,137.16,Iron-Chelating Agents,deferiprone:250,cap,ir
+2532,Deferiprone Capsules 500mg,50's,257.81,Iron-Chelating Agents,deferiprone:500,cap,ir
+2538,Diclofenac Sodium 50mg and Thiocolchicoside 4mg Tablets,10's,48.47,Analgesic/Antipyretic/Anti-Inflammatory,diclofenac:50;thiocolchicoside:4,tab,ir
+2539,Diclofenac Sodium 50mg and Thiocolchicoside 8mg Tablets,10's,56.25,Analgesic/Antipyretic/Anti-Inflammatory,diclofenac:50;thiocolchicoside:8,tab,ir
+2545,Efonidipine Hydrochloride Ethanolate 40mg Tablets,10's,70.31,Cardiovascular System (CVS),efonidipine ethanolate:40,tab,ir
+2548,Eplerenone 50mg Tablets,10's,234.38,Cardiovascular System (CVS),eplerenone:50,tab,ir
+2549,Etizolam 0.5mg and Escitalopram Oxalate 10mg Tablets,10's,18.75,Central Nervous System (CNS),etizolam:0.5;escitalopram oxalate:10,tab,ir
+2550,Etizolam 0.5mg and Escitalopram Oxalate 5mg Tablets,10's,14.06,Central Nervous System (CNS),etizolam:0.5;escitalopram oxalate:5,tab,ir
+2552,Etoricoxib 60mg and Pregabalin 75mg (SR) Tablets,10's,37.50,Central Nervous System (CNS),etoricoxib:60;pregabalin:75,tab,mr
+2561,Gabapentin 200mg and Nortriptyline 10mg Tablets,10's,18.75,Central Nervous System (CNS),gabapentin:200;nortriptyline:10,tab,ir
+2568,Iguratimod Tablets 25mg,10's,93.75,Ortho,iguratimod:25,tab,ir
+2569,Ilaprazole (gastro-resistant) 10mg and Domperidone (Prolonged release) 30mg capsules,10's,32.81,Gastrointestinal (GIT),ilaprazole:10;domperidone:30,cap,mr
+2571,Imeglimin Hydrochloride Tablets 500mg,10's,55.31,Anti-Diabetic,imeglimin:500,tab,ir
+2577,Ivermectin 1.5mg and Albendazole 200mg Oral Suspension,10ml in Mono-carton,9.38,Anthelmintic,ivermectin:1.5;albendazole:200,syr,ir
+2581,L-Arginine 3g and Proanthocyanidin 75 mg Granules (Sugar Free),6.5g Sachet,23.44,Supplement/Vitamin/Mineral,l-arginine:3000;proanthocyanidin:75,other,ir
+2584,Levetiracetam Prolonged Release Tablets IP 1000mg,10's,117.19,Central Nervous System (CNS),levetiracetam:1000,tab,mr
+2585,"Levocetirizine Dihydrochloride 5mg, Montelukast 10mg and Ambroxol Hydrochloride (SR) 75mg Tablets",10's,32.81,Respiratory,levocetirizine dihydrochloride:5;montelukast:10;ambroxol:75,tab,mr
+2597,Linagliptin 2.5mg and Metformin 850mg Tablets,10's,33.75,Anti-Diabetic,linagliptin:2.5;metformin:850,tab,ir
+2598,Linagliptin 5mg and Dapagliflozin 10mg Tablets,10's,42.19,Anti-Diabetic,linagliptin:5;dapagliflozin:10,tab,ir
+2601,Lobeglitazone Sulfate Tablets 0.5mg,10's,46.88,Anti-Diabetic,lobeglitazone sulfate:0.5,tab,ir
+2606,Molnupiravir Capsules 200mg,10's,37.50,Covid-19,molnupiravir:200,cap,ir
+2607,Montelukast Sodium 10mg and Ebastine 10mg Tablets,10's,23.44,Respiratory,montelukast:10;ebastine:10,tab,ir
+2613,Nitrofurantoin 50mg Tablets,10's,13.50,Urology,nitrofurantoin:50,tab,ir
+2614,Nitrofurantoin Sustained Release Tablets 100mg,15's,28.13,Urology,nitrofurantoin:100,tab,mr
+2615,Norethisterone Acetate Controlled Release Tablets 10mg,10's,25.31,Gynaecology,norethisterone acetate:10,tab,mr
+2624,Quetiapine Prolonged release Tablets IP 300mg,10's,70.31,Central Nervous System (CNS),quetiapine:300,tab,mr
+2627,Selexipag Tablets 200mcg,10's,393.75,Cardiovascular System (CVS),selexipag:0.2,tab,ir
+2630,Sildenafil Tablets IP 20mg,10's,6.56,Cardiovascular System (CVS),sildenafil:20,tab,ir
+2631,Sirolimus Tablets 1mg,10's,187.50,Immunosuppressant,sirolimus:1,tab,ir
+2632,Sitagliptin 100mg and Metformin 500mg Extended Release Tablets,10's,65.63,Anti-Diabetic,sitagliptin:100;metformin:500,tab,mr
+2635,Telmisartan 40mg and Bisoprolol Fumarate 2.5mg Tablets,10's,18.75,Cardiovascular System (CVS),telmisartan:40;bisoprolol fumarate:2.5,tab,ir
+2636,Telmisartan 40mg and Bisoprolol Fumarate 5mg Tablets,10's,23.44,Cardiovascular System (CVS),telmisartan:40;bisoprolol fumarate:5,tab,ir
+2637,"Teneligliptin 20mg, Metformin Hydrochloride 1000mg (Sustained Release) and Pioglitazone 15mg Tablets IP",10's,70.31,Anti-Diabetic,teneligliptin:20;metformin:1000;pioglitazone:15,tab,mr
+2638,"Teneligliptin 20mg, Metformin Hydrochloride 500mg (Sustained Release) and Pioglitazone 15mg Tablets IP",10's,42.19,Anti-Diabetic,teneligliptin:20;metformin:500;pioglitazone:15,tab,mr
+2643,Tofacitinib Extended Release Tablets 11mg,10's,126.56,Ortho,tofacitinib:11,tab,mr
+2644,Tofacitinib Extended Release Tablets 22mg,10's,225.00,Ortho,tofacitinib:22,tab,mr
+2645,Tofacitinib Tablets 10mg,10's,93.75,Ortho,tofacitinib:10,tab,ir
+2646,Tofacitinib Tablets 5mg,10's,51.56,Ortho,tofacitinib:5,tab,ir
+2647,Tolperisone Hydrochloride 150mg and Diclofenac Sodium 50mg Tablets,10's,18.75,Analgesic/Antipyretic/Anti-Inflammatory,tolperisone:150;diclofenac:50,tab,ir
+2649,Tramadol Hydrochloride (IR) 50mg and Diclofenac Sodium (SR) 75mg Tablets,10's,18.75,Analgesic/Antipyretic/Anti-Inflammatory,tramadol:50;diclofenac:75,tab,mr
+2653,Vildagliptin 100mg and Metformin Hydrochloride (sustained release) 1000mg Tablets,10's,42.19,Anti-Diabetic,vildagliptin:100;metformin:1000,tab,mr
+2654,Vildagliptin 100mg and Metformin Hydrochloride (sustained release) 500mg Tablets,10's,37.50,Anti-Diabetic,vildagliptin:100;metformin:500,tab,mr
+2655,Vildagliptin 50mg and Metformin Hydrochloride (sustained release) 1000mg Tablets,15's,32.81,Anti-Diabetic,vildagliptin:50;metformin:1000,tab,mr
+2656,Vildagliptin 50mg and Metformin Hydrochloride (sustained release) 500mg Tablets,15's,28.13,Anti-Diabetic,vildagliptin:50;metformin:500,tab,mr
+2657,Acyclovir Dispersible Tablets IP 200 mg,5's,14.06,Anti-Viral,acyclovir:200,tab,ir
+2664,Cabozantinib Tablets 20 mg,30's bottle,1453.13,Oncology,cabozantinib:20,tab,ir
+2665,Cabozantinib Tablets 40 mg,30's bottle,2296.88,Oncology,cabozantinib:40,tab,ir
+2666,Cabozantinib Tablets 60 mg,30's bottle,3562.50,Oncology,cabozantinib:60,tab,ir
+2667,Cariprazine Capsules 1.5 mg,10's,50.63,Central Nervous System (CNS),cariprazine:1.5,cap,ir
+2668,Cariprazine Capsules 3 mg,10's,81.56,Central Nervous System (CNS),cariprazine:3,cap,ir
+2676,Gliclazide 60 mg (Extended Release) and Metformin Hydrochloride 1000 mg (Extended Release) Tablets,10's,68.44,Anti-Diabetic,gliclazide:60;metformin:1000,tab,mr
+2677,"Dapagliflozin 10mg, Vildagliptin 100mg (SR) and Metformin Hydrochloride 1000mg (SR) Tablets",15's,65.63,Anti-Diabetic,dapagliflozin:10;vildagliptin:100;metformin:1000,tab,mr
+2678,"Dapagliflozin 10mg, Vildagliptin 100mg (SR) and Metformin Hydrochloride 500mg (SR) Tablets",15's,60.94,Anti-Diabetic,dapagliflozin:10;vildagliptin:100;metformin:500,tab,mr
+2679,Desloratadine Tablets 10 mg,10's,23.44,Anti-Histaminic,desloratadine:10,tab,ir
+2682,Donepezil Hydrochloride Orally Disintegrating Strips 10 mg,10's in mono-carton,82.50,Central Nervous System (CNS),donepezil strips:10,other,ir
+2683,Donepezil Hydrochloride Orally Disintegrating Strips 5 mg,10's in mono-carton,57.19,Central Nervous System (CNS),donepezil strips:5,other,ir
+2684,Everolimus Tablets 0.25 mg,10's,250.00,Immunosuppressant,everolimus:0.25,tab,ir
+2685,Everolimus Tablets 0.5 mg,10's,450.00,Immunosuppressant,everolimus:0.5,tab,ir
+2686,Everolimus Tablets 5 mg,10's,3600.00,Immunosuppressant,everolimus:5,tab,ir
+2687,Everolimus Tablets 10 mg,10's,7000.00,Immunosuppressant,everolimus:10,tab,ir
+2691,Hydrochlorothiazide Tablets IP 25 mg,10's,8.44,Diuretic,hydrochlorothiazide:25,tab,ir
+2692,Hydrocortisone Tablets 10mg,10's,18.75,Steroids & Hormones,hydrocortisone:10,tab,ir
+2693,Hydrocortisone Tablets 5mg,10's,10.31,Steroids & Hormones,hydrocortisone:5,tab,ir
+2694,Inosine Pranobex Tablets 500 mg,10's,271.88,Anti-Viral,inosine pranobex:500,tab,ir
+2695,Itraconazole Capsules 130mg,10's,70.31,Anti-Fungal,itraconazole:130,cap,ir
+2696,Itraconazole Capsules 65mg,10's,42.19,Anti-Fungal,itraconazole:65,cap,ir
+2699,Levocetirizine Orally Disintegrating Strips 5 mg,10's in mono-carton,70.31,Anti-Histaminic,levocetirizine strips:5,other,ir
+2700,Linagliptin 5mg and Metformin Hydrochloride 1000mg Tablets,15's,65.63,Anti-Diabetic,linagliptin:5;metformin:1000,tab,ir
+2702,Lurasidone Hydrochloride Tablets 40 mg,10's,86.25,Central Nervous System (CNS),lurasidone:40,tab,ir
+2703,Lurasidone Hydrochloride Tablets 80 mg,10's,134.06,Central Nervous System (CNS),lurasidone:80,tab,ir
+2705,Mecobalamin Orally Disintegrating Strips 1500 mcg,10's in mono-carton,65.63,Supplement/Vitamin/Mineral,mecobalamin strips:1.5,other,ir
+2706,Metformin Hydrochloride Tablets IP 250 mg,10's,3.75,Anti-Diabetic,metformin:250,tab,ir
+2707,Metoprolol Tartrate 50mg and Hydrochlorothiazide 12.5 mg Tablets,10's,14.06,Cardiovascular System (CVS),metoprolol:50;hydrochlorothiazide:12.5,tab,ir
+2709,Omeprazole 20mg Powder for Oral suspension (Sodium bicarbonate as buffer),10 sachet in monocarton,74.06,Gastrointestinal (GIT),omeprazole:20,syr,ir
+2712,Nebivolol Hydrochloride Tablets IP 10 mg,10's,42.19,Cardiovascular System (CVS),nebivolol:10,tab,ir
+2713,Nifedipine Extended Release Tablets IP 30 mg,10's,14.06,Cardiovascular System (CVS),nifedipine:30,tab,mr
+2716,Octreotide long acting release Injection 30mg (Lyophilised),Vial,12000.00,Oncology,octreotide long acting:30,inj,ir
+2717,Octreotide injection 50 mcg,1ml Ampoule,80.00,Oncology,octreotide:0.05,inj,ir
+2718,Octreotide injection 100mcg,1ml Ampoule,140.00,Oncology,octreotide:0.1,inj,ir
+2721,Olmesartan 40mg and Amlodipine 5mg Tablets,10's,32.81,Cardiovascular System (CVS),olmesartan:40;amlodipine:5,tab,ir
+2722,"Olmesartan Medoxomil 20mg, Cilnidipine 10mg and Chlorthalidone 12.5mg Tablets",10's,32.81,Cardiovascular System (CVS),olmesartan medoxomil:20;cilnidipine:10;chlorthalidone:12.5,tab,ir
+2723,"Olmesartan Medoxomil 20mg, Cilnidipine 10mg and Chlorthalidone 6.25mg Tablets",10's,28.13,Cardiovascular System (CVS),olmesartan medoxomil:20;cilnidipine:10;chlorthalidone:6.25,tab,ir
+2724,"Olmesartan Medoxomil 40mg, Cilnidipine 10mg and Chlorthalidone 12.5mg Tablets",10's,37.50,Cardiovascular System (CVS),olmesartan medoxomil:40;cilnidipine:10;chlorthalidone:12.5,tab,ir
+2725,Oseltamivir Phosphate Capsules IP 30mg,10's,84.38,Anti-Viral,oseltamivir phosphate:30,cap,ir
+2728,Rebamipide Tablets 100 mg,10's,46.88,Gastrointestinal (GIT),rebamipide:100,tab,ir
+2729,Risperidone 2mg Trihexyphenidyl 2 mg Tablets (mouth Dissolving ),10's,9.38,Central Nervous System (CNS),risperidone:2;trihexyphenidyl:2,tab,ir
+2731,Rivaroxaban Tablet 15 mg,14's,117.19,Anticoagulant,rivaroxaban:15,tab,ir
+2732,Rivaroxaban Tablet 2.5 mg,14's,42.19,Anticoagulant,rivaroxaban:2.5,tab,ir
+2733,Rivastigmine Capsules 1.5mg,10's,46.88,Central Nervous System (CNS),rivastigmine:1.5,cap,ir
+2740,Rizatriptan Benzoate Orally Disintegrating Strips 5 mg,5's in Mono-carton,90.94,Central Nervous System (CNS),rizatriptan benzoate strips:5,other,ir
+2741,Rizatriptan Benzoate Orally Disintegrating Strips 10 mg,5's in Mono-carton,150.00,Central Nervous System (CNS),rizatriptan benzoate strips:10,other,ir
+2746,"Sitagliptin 50mg, Glimepiride 1mg and Metformin Hydrochloride 1000mg Tablets",10's,58.13,Anti-Diabetic,sitagliptin:50;glimepiride:1;metformin:1000,tab,ir
+2747,"Sitagliptin 50mg, Glimepiride 2mg and Metformin Hydrochloride 1000mg Tablets",10's,60.94,Anti-Diabetic,sitagliptin:50;glimepiride:2;metformin:1000,tab,ir
+2748,Spironolactone Tablets IP 50 mg,15's,34.22,Diuretic,spironolactone:50,tab,ir
+2749,Spironolactone Tablets IP 100mg,15's,79.69,Diuretic,spironolactone:100,tab,ir
+2750,Tadalafil Oral Disintegrating Strips 10 mg,1's,9.38,Urology,tadalafil strips:10,other,ir
+2751,Tadalafil Oral Disintegrating Strips 20 mg,1's,14.06,Urology,tadalafil strips:20,other,ir
+2752,Tadalafil Tablets IP 2.5 mg,10's,9.38,Urology,tadalafil:2.5,tab,ir
+2753,Tadalafil Tablets IP 5 mg,10's,11.25,Urology,tadalafil:5,tab,ir
+2754,Tadalafil Tablets IP 10 mg,4's,9.38,Urology,tadalafil:10,tab,ir
+2755,"Teneligliptin 20mg, Dapagliflozin 10mg and Metformin Hydrochloride (Sustained Release) 1000mg Tablets",10's,46.88,Anti-Diabetic,teneligliptin:20;dapagliflozin:10;metformin:1000,tab,mr
+2756,"Teneligliptin 20mg, Dapagliflozin 10mg and Metformin Hydrochloride (Sustained Release) 500mg Tablets",10's,42.19,Anti-Diabetic,teneligliptin:20;dapagliflozin:10;metformin:500,tab,mr
+2757,Thyroxine Sodium Tablets IP 62.5mcg,100's Bottle,54.38,Anti-Thyroid,levothyroxine:0.063,tab,ir
+2758,Torsemide 20 mg and Spironolactone 25 mg Tablets,15's,39.38,Diuretic,torsemide:20;spironolactone:25,tab,ir
+2759,Torsemide 5 mg and Spironolactone 50 mg Tablets,15's,42.19,Diuretic,torsemide:5;spironolactone:50,tab,ir
+2760,Trazodone Hydrochloride Tablets IP 100 mg,10's,46.88,Central Nervous System (CNS),trazodone:100,tab,ir
+2761,Trazodone Hydrochloride Tablets IP 25 mg,10's,14.06,Central Nervous System (CNS),trazodone:25,tab,ir
+2762,Trientine Hydrochloride Capsules 250 mg,100's in Bottle,10231.88,Hepato-Protective,trientine:250,cap,ir
+2763,Ubidecarenone (Co-enzyme Q10) Capsules 100 mg,10's,84.38,Supplement/Vitamin/Mineral,co-enzyme q:100,cap,ir
+2764,Ubidecarenone (Co-enzyme Q10) Capsules 300 mg,10's,234.38,Supplement/Vitamin/Mineral,co-enzyme q:300,cap,ir
+2770,Zolpidem Tablets IP 5mg,10's,9.38,Central Nervous System (CNS),zolpidem:5,tab,ir
+2771,Fluconazole Tablets IP 50 mg,4's,7.50,Anti-Fungal,fluconazole:50,tab,ir
+2772,Fluconazole Tablets IP 200 mg,4's,22.50,Anti-Fungal,fluconazole:200,tab,ir
+2773,Fluconazole Tablets IP 400 mg,1's,9.38,Anti-Fungal,fluconazole:400,tab,ir
+2780,"Janaushadhi Poshan (Malt based food, 1000gm)",1000g HDPE Container,300.00,Nutraceuticals,malt based food:1000000,other,ir
+2806,Enzalutamide Tablet 40Mg,28's in Bottle,2400.00,Oncology,enzalutamide:40,tab,ir
+2816,Glycopyrrolate Tablet 1Mg,10's,52.89,Gastrointestinal (GIT),glycopyrrolate:1,tab,ir
+2817,Glycopyrrolate Tablet 2Mg,10's,100.00,Gastrointestinal (GIT),glycopyrrolate:2,tab,ir
+2824,Lenvatinib Capsules IP 4Mg,10's bottle,530.00,Oncology,lenvatinib:4,cap,ir
+2825,Levetiracetam Tablets IP 500 Mg XR,10's,70.00,Central Nervous System (CNS),levetiracetam:500,tab,mr
+2838,Naltrexone 50Mg Tablets,10's,511.00,Anti-Alcoholism,naltrexone:50,tab,ir
+2845,Orlistat Capsules 60Mg,10's,90.00,Weight management,orlistat:60,cap,ir
+2871,Cefepime 1000Mg and Tazobactam 125Mg Injection,1.0 Injection in 1 vial,150.00,Antibiotics,cefepime:1000;tazobactam:125,inj,ir
+2876,Lamivudine 100 Mg Tablets,10's,50.00,Hepato-Protective,lamivudine:100,tab,ir
+2897,Rupatadine 10 Mg Tab,10's,65.00,Anti-Histaminic,rupatadine:10,tab,ir
+2898,Sumatriptan 50 Mg Tablets,10's,100.00,Anti-Migraine,sumatriptan:50,tab,ir
+2913,Clarithromycin Tablets IP 500mg,10's,214.00,Antibiotics,clarithromycin:500,tab,ir
+2914,Itraconazole Capsules IP 100mg,10's,89.00,Anti-Fungal,itraconazole:100,cap,ir
+2915,Itraconazole Capsules IP 200mg,10's,118.00,Anti-Fungal,itraconazole:200,cap,ir
+2916,Tolvaptan Tablets 15mg,4's,80.00,Diuretic,tolvaptan:15,tab,ir
+5001,Absorbent Cotton Wool IP 75 g,1's,27.19,Surgical & Medical Consumables,absorbent cotton wool:75000,other,ir
+5002,Absorbent Cotton Wool IP 200 g,1's,63.75,Surgical & Medical Consumables,absorbent cotton wool:200000,other,ir
+5003,Absorbent Cotton Wool IP 500 g,1's,161.25,Surgical & Medical Consumables,absorbent cotton wool:500000,other,ir
+5010,Syringe 2 ml with needle 24G,1's,2.57,Surgical & Medical Consumables,syringe ml with needle:24000,other,ir
+5011,Syringe 5 ml with needle 24G,1's,3.09,Surgical & Medical Consumables,syringe ml with needle:24000,other,ir
+5012,Syringe 10 ml with needle 21G,1's,4.64,Surgical & Medical Consumables,syringe ml with needle:21000,other,ir
+5013,Syringe 20 ml with needle 23G,1's,8.44,Surgical & Medical Consumables,syringe ml with needle:23000,other,ir
+5014,Needle 16G,1's,1.88,Surgical & Medical Consumables,needle:16000,other,ir
+5015,Needle 18G,1's,1.41,Surgical & Medical Consumables,needle:18000,other,ir
+5016,Needle 23G,1's,0.94,Surgical & Medical Consumables,needle:23000,other,ir
+5017,Needle 26G half inch,1's,1.41,Surgical & Medical Consumables,needle:26000,other,ir
+5024,Scalp Vein Set (Disposable) (18G),1's,6.56,Surgical & Medical Consumables,scalp vein set:18000,other,ir
+5025,Scalp Vein Set (Disposable) (20G),1's,6.56,Surgical & Medical Consumables,scalp vein set:20000,other,ir
+5026,Scalp Vein Set (Disposable) (22G),1's,6.56,Surgical & Medical Consumables,scalp vein set:22000,other,ir
+5027,Scalp Vein Set (Disposable) (24G),1's,6.56,Surgical & Medical Consumables,scalp vein set:24000,other,ir
+5037,"I.V Cannula (Sterile, Disposable), 26 G",1's pack,15.94,Surgical & Medical Consumables,i v cannula:26000,other,ir
+5039,Sterile Disposable Spinal Needle 22G x 3 ½ inch,1's,51.56,Surgical & Medical Consumables,sterile disposable spinal needle:22000,other,ir
+5040,Sterile Disposable Spinal Needle 25G x 3 ½ inch,1's,51.56,Surgical & Medical Consumables,sterile disposable spinal needle:25000,other,ir
+6035,"I.V Cannula (Sterile, Disposable), 18 G",1's,14.06,Surgical & Medical Consumables,i v cannula:18000,other,ir
+6036,"I.V Cannula (Sterile, Disposable), 20 G",1's,14.06,Surgical & Medical Consumables,i v cannula:20000,other,ir
+6037,"I.V Cannula (Sterile, Disposable), 22 G",1's,14.06,Surgical & Medical Consumables,i v cannula:22000,other,ir
+6038,"I.V Cannula (Sterile, Disposable), 24 G",1's,14.06,Surgical & Medical Consumables,i v cannula:24000,other,ir
+8120,"Lancets, Round Sterile, 28G",50 pcs/Box,37.50,Surgical & Medical Consumables,lancets round sterile:28000,other,ir

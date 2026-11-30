@@ -4,5 +4,8 @@
   "workspaces": ["shared", "functions", "infra", "web"],
   "scripts": {
     "test": "bun test"
+  },
+  "devDependencies": {
+    "csv-parse": "^7.0.3"
   }
 }

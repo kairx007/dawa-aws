@@ -4,6 +4,9 @@
   "workspaces": {
     "": {
       "name": "dawa-saathi",
+      "devDependencies": {
+        "csv-parse": "^7.0.3",
+      },
     },
     "functions": {
       "name": "@ds/functions",
