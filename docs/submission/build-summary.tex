@@ -1,219 +1,70 @@
 \documentclass[10pt]{article}
 \input{common}
 
-% AWS-style service box: \svc{name}{colour}{label}{sub}
-\tikzset{
-  svc/.style={rounded corners=3pt,draw=#1!80!black,fill=#1!10,line width=0.6pt,align=center,
-              font=\scriptsize,inner sep=3pt,minimum width=2.25cm,minimum height=1.05cm},
-  grp/.style={rounded corners=6pt,draw=#1,dashed,line width=0.6pt,inner sep=6pt},
-  grplabel/.style={font=\scriptsize\bfseries,text=#1,fill=white,anchor=west,inner sep=2pt,xshift=4mm},
-  flow/.style={-{Stealth[length=5pt]},line width=0.7pt,color=ink!75},
-  data/.style={-{Stealth[length=5pt]},line width=0.6pt,dotted,color=muted},
-  lbl/.style={font=\tiny,color=muted,fill=white,inner sep=1pt}}
-\newcommand{\svcnode}[2]{\textbf{#1}\\[-1pt]{\tiny\color{muted}#2}}
-
 \begin{document}
-\doctitle{Build Summary}{How it is built on AWS: services, architecture, data, security, cost and what we verified on the live system.}
+\doctitle{Build Summary}{Serverless on AWS, defined in one CDK stack. Live at dawasaathi.kairx.dev.}
 \teamline
 
 \section{At a glance}
 \begin{center}
-\keyfact{16}{AWS services, one CDK stack (\texttt{DawaSaathiStack}), ap-southeast-2}\hfill
-\keyfact{8}{Lambda functions (Node.js 22, ARM64), one least-privilege role each}\hfill
-\keyfact{6.6\,s}{live photo $\rightarrow$ full result through API Gateway and Step Functions}\hfill
-\keyfact{230}{automated tests (bun:test), incl.\ IAM and CDK assertions}
+\keyfact{16}{AWS services in one CDK stack}\hfill
+\keyfact{8}{Lambda functions, least-privilege IAM}\hfill
+\keyfact{6.6\,s}{live photo $\rightarrow$ full result}\hfill
+\keyfact{230}{automated tests}
 \end{center}
-Everything is serverless and defined as code (AWS CDK v2, TypeScript). There are no servers, VPCs or NAT gateways; it costs almost nothing when idle.
-Live: \href{https://dawasaathi.kairx.dev}{\color{brand}dawasaathi.kairx.dev} (Amplify Hosting + Amplify-managed TLS certificate) and
-API \texttt{https://cagdo63qt3.execute-api.ap-southeast-2.amazonaws.com/v1}.
 
-\section{As-built architecture}
-\begin{figure}[H]\centering
-\begin{tikzpicture}[x=1cm,y=1cm]
-  \tikzset{svc/.append style={minimum width=2.15cm}}
-  % Lane A: client, edge, HTTP API
-  \node[svc=ink] (phone) at (0,0) {\svcnode{Phone browser}{PWA · no login}};
-  \node[svc=awsred] (amp) at (2.8,0.8) {\svcnode{Amplify Hosting}{Next.js · custom domain}};
-  \node[svc=awspurple] (apigw) at (2.8,-0.8) {\svcnode{API Gateway}{REST v1 · 5 rps}};
-  \node[svc=awsorange] (up) at (6.0,0.8) {\svcnode{upload-url λ}{signs 5-min PUT}};
-  \node[svc=awsorange] (ken) at (8.6,0.8) {\svcnode{kendras λ}{PIN, then nearest}};
-  \node[svc=awsorange] (start) at (6.0,-0.8) {\svcnode{scan-start λ}{zod · CORS · 422}};
-  \node[svc=awspink] (sfn) at (9.3,-0.8) {\svcnode{Step Functions}{Express · sync · 27 s}};
-  % Lane B: pipeline
-  \node[svc=awsorange] (ext) at (6.0,-2.7) {\svcnode{extract λ}{vision · strict schema}};
-  \node[svc=awsorange] (match) at (9.3,-2.7) {\svcnode{match-price λ}{exact saltKey · saving}};
-  \node[svc=awsorange] (speak) at (12.4,-2.7) {\svcnode{speak λ}{6-language templates}};
-  % Lane C: AI
-  \node[svc=awsteal] (bed) at (4.7,-4.6) {\svcnode{Bedrock + Guardrails}{Claude vision · default}};
-  \node[svc=line] (groq) at (7.15,-4.6) {\svcnode{Groq (fallback)}{same interface}};
-  \node[svc=awsblue!50!gray] (ssm) at (7.15,-6.0) {\svcnode{SSM Parameter}{SecureString key}};
-  \node[svc=awsteal] (polly) at (12.4,-4.6) {\svcnode{Amazon Polly}{Kajal neural · hi-IN}};
-  % Lane D: data + weekly ETL
-  \node[svc=awsgreen] (s3) at (1.2,-7.9) {\svcnode{Amazon S3}{rx-images/ · audio/ · raw-data/}};
-  \node[svc=awsorange] (etl) at (4.7,-7.9) {\svcnode{etl-loader λ}{CSV $\rightarrow$ items}};
-  \node[svc=awspink] (sched) at (4.7,-9.25) {\svcnode{EventBridge Scheduler}{Sun 03:00 IST}};
-  \node[svc=awsblue] (ddb) at (9.3,-7.9) {\svcnode{DynamoDB}{1 table · GSI1 · GSI2 · TTL}};
-
-  % Requests
-  \draw[flow] (phone) |- node[lbl,above,pos=.75]{load app} (amp);
-  \draw[flow] (phone) |- node[lbl,below,pos=.75]{REST} (apigw);
-  \draw[flow] (apigw.east) -- ++(0.35,0) |- node[lbl,pos=.75,above]{POST /uploads} (up.west);
-  \draw[flow] (apigw.east) -- (start.west);
-  \draw[flow] (apigw.east) -- ++(0.35,0) |- ([yshift=4mm]up.north) -| node[lbl,pos=.25,above]{GET /kendras} (ken.north);
-  \draw[flow] (start) -- node[lbl,above]{StartSync} (sfn);
-  \draw[flow] (sfn.south) -- ++(0,-0.45) -| (ext.north);
-  \draw[flow] (sfn.south) -- (match.north);
-  \draw[flow] (sfn.south) -- ++(0,-0.45) -| (speak.north);
-  \draw[flow] (ext) -- (match); \draw[flow] (match) -- (speak);
-  \draw[flow] (ext.south) -- ++(0,-0.5) -| (bed.north);
-  \draw[flow] (ext.south) -- ++(0,-0.5) -| (groq.north);
-  \draw[flow] (speak) -- (polly);
-  \draw[flow] (sched) -- (etl);
-  % Data
-  \draw[data] (phone.south) -- ++(0,-0.3) -| node[lbl,pos=.25,left]{direct photo PUT} ([xshift=-6mm]s3.north);
-  \draw[data] (ext.west) -- ++(-0.3,0) -| node[lbl,pos=.6,left]{read photo} ([xshift=4mm]s3.north);
-  \draw[data] (groq) -- (ssm);
-  \draw[data] (match.south) -- node[lbl,pos=.5,right]{query / save scan} (ddb.north);
-  \draw[data] (ken.east) -- ++(4.9,0) |- node[lbl,pos=.25,right]{query by PIN} (ddb.east);
-  \draw[data] (polly.south) -- ++(0,-0.6) node[lbl,below]{MP3 $\rightarrow$ S3 audio/};
-  \draw[data] (etl) -- node[lbl,above]{read CSV} (s3);
-  \draw[data] (etl) -- node[lbl,above]{batch write} (ddb);
-
-  % Groups
-  \begin{scope}[on background layer]
-    \node[grp=brand,fit=(ext)(match)(speak),inner sep=7pt] (g1) {};
-    \node[grplabel=brand] at (g1.north west) {Scan workflow (Step Functions Express)};
-    \node[grp=awsteal,fit=(bed)(groq)(ssm)(polly),inner sep=7pt] (g2) {};
-    \node[grplabel=awsteal] at (g2.north west) {AI services};
-    \node[grp=awsgreen,fit=(s3)(etl)(sched)(ddb),inner sep=7pt] (g3) {};
-    \node[grplabel=awsgreen] at (g3.north west) {Data \& weekly refresh};
-  \end{scope}
-\end{tikzpicture}
-\caption*{\footnotesize\color{muted}As deployed on 30 Nov 2026 (ap-southeast-2). Solid arrows: requests and calls; dotted: data
-reads and writes. Cross-cutting (not drawn): IAM (one role per function), CloudWatch Logs + metrics, X-Ray, AWS Budgets,
-ACM certificate via Amplify, CloudFormation via CDK.}
-\end{figure}
-
-\needspace{14\baselineskip}
-\section{AWS services and how we use them}
-{\small
-\begin{tabularx}{\linewidth}{>{\bfseries}p{3.3cm}X}
+\section{AWS services}
+{\footnotesize\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{>{\bfseries\raggedright\arraybackslash}p{4.1cm}X}
 \toprule
-\rowcolor{brandLight} Service & Role in Dawa Saathi \\
+\rowcolor{brandLight} Service & Role \\
 \midrule
-Amazon API Gateway (REST) & Public API, stage \texttt{v1}: \texttt{GET /health}, \texttt{POST /uploads}, \texttt{POST /scans}, \texttt{GET /kendras}. Throttling 5 req/s, burst 10 (protection without login). CORS preflight for localhost + the live domains. X-Ray tracing and metrics on. \\
-AWS Lambda (8 functions) & Node.js 22 on ARM64, esbuild-bundled TypeScript, X-Ray active, 1-week logs. \emph{health}, \emph{upload-url}, \emph{kendras}, \emph{scan-start} (HTTP); \emph{extract}, \emph{match-price}, \emph{speak} (pipeline); \emph{etl-loader} (data). Every input and model output is validated with zod. \\
-AWS Step Functions (Express, sync) & The scan pipeline: \texttt{HasItems?} $\rightarrow$ extract $\rightarrow$ match-price $\rightarrow$ speak. Retries with backoff, \texttt{UnreadableImageError} $\rightarrow$ \texttt{UNREADABLE\_IMAGE} (HTTP 422), audio failures never fail a scan. 27 s timeout under API Gateway's 29 s limit. Logs level ALL \emph{without} execution data (privacy). \\
-Amazon Bedrock + Guardrails & Default vision provider: Converse API with an image block, a forced \texttt{record\_prescription} tool, temperature 0, cross-region inference profile. Guardrail \texttt{dawa-saathi-guardrail} denies medical advice and anonymises names, phones and emails. Implemented and unit-tested; see \emph{Plan vs.\ built}. \\
-Amazon Polly & Spoken summary: neural voice \emph{Kajal} (hi-IN / en-IN), standard \emph{Aditi} fallback. Rupee amounts are written by code (``1,155 rupaye''), never translated. MP3 in S3, 1-hour presigned link. \\
-Amazon S3 & One private bucket (block public access, SSE-S3, TLS only). \texttt{rx-images/} and \texttt{audio/} expire after 1 day; \texttt{raw-data/} holds the cleaned CSVs. Browser uploads directly with a presigned PUT that also enforces the content type. \\
-Amazon DynamoDB & Single on-demand table. Generics by \texttt{SALT\#<saltKey>}; brands by name with GSI1 by saltKey; Kendras by \texttt{PIN\#} with GSI2 by 3-digit PIN prefix; scan records \texttt{SCAN\#<ulid>} with a 30-day TTL. No Scans in request paths: brands load through a sparse GSI2 type key. \\
-Amazon EventBridge Scheduler & Weekly catalogue refresh (Sundays 03:00 Asia/Kolkata) invoking etl-loader. \\
-AWS Amplify Hosting & Static Next.js 15 export (PWA), custom domain \texttt{dawasaathi.kairx.dev} with an Amplify-managed (ACM) certificate. \\
-AWS Systems Manager Parameter Store & SecureString for the fallback provider's API key; the extract role can read only that one parameter. \\
-AWS IAM & One least-privilege role per function, asserted in tests (e.g.\ match-price: only \texttt{dynamodb:Query} + \texttt{PutItem}; upload-url: only \texttt{s3:PutObject} on \texttt{rx-images/*}). \\
-Amazon CloudWatch + AWS X-Ray & Structured logs (ids, counts, timings only), custom metrics \texttt{ScanCompleted}, \texttt{MonthlySavingRupees}, \texttt{MatchRate}, \texttt{ItemsPerScan}, \texttt{EtlRowsLoaded}; traces across API $\rightarrow$ Lambda $\rightarrow$ Step Functions. \\
-AWS Budgets & \$20/month cost budget with 50\% and 100\% email alerts. \\
-AWS CDK / CloudFormation & The whole system is one stack; every change ships as a reviewed pull request and \texttt{cdk deploy}. No console-created resources. \\
+API Gateway (REST) & \texttt{/uploads}, \texttt{/scans}, \texttt{/kendras}, \texttt{/health}; 5 req/s throttling instead of login; CORS \\
+AWS Lambda (Node.js 22, ARM64) & 8 functions: upload-url, kendras, scan-start, extract, match-price, speak, etl-loader, health \\
+Step Functions Express & Synchronous scan pipeline (extract $\rightarrow$ match-price $\rightarrow$ speak) with retries; unreadable photo $\rightarrow$ HTTP 422 \\
+Amazon Bedrock + Guardrails & Claude vision via the Converse API with a forced tool schema; the Guardrail blocks medical advice and masks names and phones \\
+Amazon Polly & Hindi neural voice (Kajal) reads the saving \\
+Amazon S3 & Private bucket; photos and audio auto-delete after 1 day; direct browser upload with presigned URLs \\
+Amazon DynamoDB & Single on-demand table: generics by saltKey, brands, Kendras by PIN (GSI), scans with a 30-day TTL \\
+EventBridge Scheduler & Weekly refresh of the PMBJP and Kendra catalogue \\
+Amplify Hosting & Next.js PWA on a custom domain with a managed TLS certificate (ACM) \\
+SSM Parameter Store & Encrypted secret for the fallback vision provider \\
+IAM · CloudWatch · X-Ray & One role per function; logs without personal data; custom metrics (scans, savings, match rate); tracing \\
+Budgets · CDK/CloudFormation & \$20/month budget alerts; the whole system is code (\texttt{cdk deploy}) \\
 \bottomrule
 \end{tabularx}}
 
-\section{The scan, step by step}
-\begin{figure}[H]\centering
-\begin{tikzpicture}[node distance=5mm,
-  st/.style={rounded corners=4pt,draw=brand,fill=brandLight,font=\scriptsize,align=center,minimum height=9mm,text width=2.25cm},
-  ch/.style={diamond,aspect=2,draw=saffron,fill=saffronLight,font=\scriptsize,inner sep=1pt},
-  bad/.style={rounded corners=4pt,draw=awsred,fill=awsred!8,font=\scriptsize,align=center,text width=2.1cm,minimum height=9mm},
-  arr/.style={-{Stealth[length=5pt]},thick,color=ink!70}]
-  \node[ch] (c) {HasItems?};
-  \node[st,right=7mm of c,yshift=8mm] (p) {UseConfirmedItems\\{\tiny user-edited items}};
-  \node[st,right=7mm of c,yshift=-8mm] (e) {Extract\\{\tiny retry ×2 · 2 s backoff}};
-  \node[st,right=9mm of e,yshift=8mm] (m) {MatchPrice\\{\tiny exact saltKey · retry ×2}};
-  \node[st,right=5mm of m] (s) {Speak\\{\tiny retry ×1 · catch}};
-  \node[st,right=5mm of s,text width=1.4cm] (d) {Done\\{\tiny ScanResult}};
-  \node[bad,below=5mm of e] (u) {Fail\\UNREADABLE\_IMAGE $\rightarrow$ 422};
-  \node[st,below=5mm of s,text width=2.1cm,fill=line!40,draw=muted] (w) {WithoutAudio\\{\tiny result, no audio}};
-  \draw[arr] (c) |- node[lbl,pos=.25,left]{yes} (p); \draw[arr] (c) |- node[lbl,pos=.25,left]{no} (e);
-  \draw[arr] (p) -| ([xshift=-4mm]m.west) -- (m.west); \draw[arr] (e) -| ([xshift=-4mm]m.west) -- (m.west);
-  \draw[arr] (m) -- (s); \draw[arr] (s) -- (d); \draw[arr] (e) -- (u); \draw[arr] (s) -- (w); \draw[arr] (w) -| (d);
-\end{tikzpicture}
-\caption*{\footnotesize\color{muted}Step Functions Express state machine \texttt{dawa-saathi-scan} (verified from its execution logs: the confirmed-items flow skips Extract).}
-\end{figure}
+\section{How a scan works}
+\begin{enumerate}
+  \item The browser compresses the photo and uploads it straight to S3 through a 5-minute presigned URL.
+  \item \texttt{POST /scans} starts the Express workflow. \textbf{extract} reads the medicines with a vision model; only a strict,
+        validated schema is accepted.
+  \item \textbf{match-price} converts each medicine to a \textbf{saltKey}, finds the cheapest \emph{exact} generic in DynamoDB, and computes the
+        saving in integer paise.
+  \item \textbf{speak} writes the summary from language templates and Polly reads it aloud. Kendras are looked up by PIN code.
+\end{enumerate}
 
-\subsection{Correctness: ``AI reads, the database decides''}
-\begin{itemize}
-  \item The vision model must call a tool whose JSON schema (derived from zod) allows only short, pattern-restricted fields: names,
-        strengths, dose codes. Free text such as advice cannot pass validation; one retry is made with the validation errors.
-  \item Post-processing derives release type and form from the \emph{written} text (SR $\rightarrow$ \texttt{mr}, EC $\rightarrow$ \texttt{dr}, Tab/Cap/Syp),
-        normalises salts, parses dose patterns (1-0-1, OD, BD, TDS, SOS) and lowers confidence when a strength is missing.
-  \item match-price trusts the catalogue's saltKey over the model, checks that written strengths agree (``Glycomet SR 500'' vs ``1000''), and
-        returns a generic only for an \emph{exact} saltKey, so a combination with a missing salt is \texttt{NO\_GENERIC}, never a partial match.
-  \item Money is integer paise end to end: unit price from pack size, saving \(\max(0,(\textit{brand}-\textit{generic})\times\textit{doses}\times30)\).
-\end{itemize}
+\section{Security and privacy}
+No login or cookies. Photos and audio are deleted after 24\,h and scan records after 30 days. Logs hold ids and timings only. Every function
+has least-privilege IAM, the bucket is private, and a pharmacist disclaimer appears on every screen.
 
-\subsection{Data pipeline}
-Official exports (30 Nov 2026): PMBJP product list (2,453 rows) and the Kendra list (21,912 rows). TypeScript cleaners parse generic names into
-salts, strength, form and release (95\% of tablets/capsules; liquids and creams priced by concentration are skipped rather than guessed), normalise 135
-state spellings to the 36 official names, and \textbf{drop Kendra owners' personal names}. The weekly etl-loader streams the CSVs from S3, validates every row,
-and batch-writes 1,389 generics and 21,912 Kendras.
-
-\section{Security, privacy and safety}
-\begin{itemize}
-  \item \textbf{No medical advice:} Bedrock Guardrail (denied topic) and the strict output schema; the disclaimer ``Confirm with your pharmacist or doctor before
-        switching medicines'' is on every screen in every language.
-  \item \textbf{Data minimisation:} no login or cookies; photos and audio auto-delete after 1 day (S3 lifecycle); scan records after 30 days (DynamoDB TTL);
-        logs contain only ids, counts and timings, never prescription contents.
-  \item \textbf{Least privilege and safe defaults:} per-function IAM; private bucket; presigned URLs (5-min PUT, 1-h GET); keys accepted only under \texttt{rx-images/};
-        CORS limited to the app's own origins; secrets only in SSM.
-  \item \textbf{Abuse and cost control:} API throttling, Lambda and state-machine timeouts, the \$20 budget with alerts.
-\end{itemize}
-
-\section{Cost}
-All components are pay-per-request, so idle cost is close to zero. Per scan: one API call, one Express execution, a few short Lambda invocations, a handful of
-DynamoDB reads plus one write, one Polly request ($\approx$\,100 characters) and one vision-model call. The account runs on AWS free-plan credits; a \$20 monthly budget
-alerts at 50\% and 100\%.
-
-\section{Verified on the live system}
-\label{sec:verified}
-{\small
-\begin{tabularx}{\linewidth}{>{\bfseries}p{4.6cm}X}
+\section{Verified on the live system (30 Nov 2026)}
+{\footnotesize
+\begin{tabularx}{\linewidth}{>{\bfseries}p{4.1cm}X}
 \toprule
-\rowcolor{brandLight} Check & Result (30 Nov 2026) \\
-\midrule
-Photo $\rightarrow$ full result (live API) & 200 in \textbf{6.6 s}: 4/4 medicines matched to the exact generic (incl.\ a 2-salt combination and a 25 mcg strength), Hindi summary, audio URL \\
-Confirmed-items scan & 200 in 4.3 s (cold); execution log path \texttt{HasItems?} $\rightarrow$ \texttt{UseConfirmedItems} $\rightarrow$ MatchPrice $\rightarrow$ Speak \\
-Unreadable image & 422 \texttt{UNREADABLE\_IMAGE} in 2.0 s \\
-Uploads & presigned PUT 200; wrong content type 403 \\
-Kendras & \texttt{EXACT\_PIN} for 400076; nearest-PIN fallback; invalid PIN 400 \\
-CORS & live domain and Amplify URL allowed on API and S3; foreign origins not echoed \\
-Web (Lighthouse mobile) & Performance 89--90, Accessibility 100, Best Practices 100 \\
-Tests & 230 automated tests: saltKey (25+ cases), money, parsers, matcher (28 cases), pipeline, CDK/IAM assertions \\
+Photo scan & 200 in \textbf{6.6\,s}; 4/4 medicines matched to the exact generic \\
+Unreadable photo & 422 \texttt{UNREADABLE\_IMAGE} \\
+Kendras & exact PIN match, nearest-PIN fallback \\
+Web (Lighthouse mobile) & Performance 89--90 · Accessibility 100 · Best Practices 100 \\
 \bottomrule
 \end{tabularx}}
-
-\needspace{14\baselineskip}
-\section{Plan vs.\ built, and next steps}
-\label{sec:status}
-{\small
-\begin{tabularx}{\linewidth}{>{\bfseries}p{2.4cm}>{\raggedright\arraybackslash}p{3.4cm}X}
-\toprule
-\rowcolor{brandLight} Area & Planned (Appendix A) & Built, and why \\
-\midrule
-Region & ap-south-1 (Mumbai) & \textbf{ap-southeast-2 (Sydney)}: the hackathon account is locked to one Region by policy. Moving back is a one-line change. \\
-Vision model & Bedrock Claude only & Bedrock path implemented (default) \textbf{plus a fallback provider} behind the same interface; the account's Free plan blocks Bedrock model calls, so the live stack runs the fallback. \\
-Translation & Amazon Translate & \textbf{Hand-written templates for all 6 languages}: Translate is blocked on the Free plan, and numbers should not be machine-translated anyway. \\
-Hosting & Amplify from GitHub & Amplify app in CDK with \textbf{manual zip deploys} (\texttt{web/scripts/deploy.sh}) plus a custom domain. \\
-Brand prices & 150 curated brands & Pipeline and matching are live; the sourced brand list is being collected (live results show the generic and its price until then). \\
-Dashboard & CloudWatch impact dashboard & Metrics are emitted; the dashboard and SNS alarms are next. \\
-\bottomrule
-\end{tabularx}}
-\textbf{Next:} upgrade to enable Bedrock, accuracy evaluation on 40+ anonymised prescriptions, CloudWatch dashboard and alarms, native-speaker review,
-voice input (Amazon Transcribe), a Kendra map (Amazon Location Service).
 
 \clearpage
-\section*{Appendix A: target system design}
+\section*{System design}
 \begin{figure}[H]\centering
 \includegraphics[width=0.86\textheight,angle=90]{figures/target-design.png}
-\caption*{\footnotesize\color{muted}The original target design. Differences from the as-built system are listed under \emph{Plan vs.\ built}.}
+\caption*{\footnotesize\color{muted}Deployed in ap-southeast-2 (the account's only allowed Region). On the current Free plan the live
+stack uses hand-written language templates instead of Amazon Translate and a fallback vision provider while Bedrock is unavailable,
+and the web app is published to Amplify by script.}
 \end{figure}
 \end{document}

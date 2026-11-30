@@ -2,110 +2,61 @@
 \input{common}
 
 \begin{document}
-\doctitle{Idea Brief}{Same medicine. Lower price. \ A photo of a prescription becomes the exact Jan Aushadhi generic, the saving, and the nearest store.}
+\doctitle{Idea Brief}{Same medicine. Lower price. A photo of a prescription becomes the exact Jan Aushadhi generic, the saving and the nearest store.}
 \teamline
 
-\section{The problem}
-Indian patients on long-term medicines (diabetes, blood pressure, thyroid, cholesterol, acidity) buy
-the same prescriptions every month, usually as branded products. The Government's
-\textbf{Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP)} sells quality generics through Jan
-Aushadhi Kendras, which PMBJP states are priced 50--90\% below branded equivalents. Our cleaned copy of the
-official lists has \textbf{1,389 priced tablet/capsule-type generics} and \textbf{21,912 Kendras in all
-36 states and union territories}. Yet the switch rarely happens, because of three gaps:
+\section{Problem}
+Patients with chronic conditions (diabetes, BP, thyroid, cholesterol) buy the same branded medicines every month. Jan Aushadhi
+Kendras (PMBJP) sell generics that PMBJP states are 50--90\% cheaper, but few people switch, for three reasons:
+\begin{itemize}
+  \item \textbf{Prescriptions can't be read.} They are handwritten and list brands (``Glycomet SR 500''), not salts.
+  \item \textbf{A near match is unsafe.} ``Same medicine'' means the same salts, strength, form \emph{and} release type (SR $\neq$ plain).
+  \item \textbf{Trust and access.} Many users read Hindi or a regional language best, and don't know the saving or the nearest Kendra.
+\end{itemize}
 
-\begin{enumerate}
-  \item \textbf{Reading.} Prescriptions are handwritten and list \emph{brands} (``Glycomet SR 500'',
-        ``Telma-AM''), not salts. A patient cannot tell which generic is the same medicine.
-  \item \textbf{Exactness.} ``Same medicine'' means the same salts, strength, dosage form \emph{and} release
-        type. Metformin 500\,mg sustained-release is not metformin 500\,mg immediate-release. A near match is
-        unsafe, and a pharmacist will rightly refuse it.
-  \item \textbf{Trust and access.} Many patients and caregivers read Hindi or a regional language best, don't know
-        how much they would save, and don't know where the nearest Kendra is.
-\end{enumerate}
-
-\section{Proposed solution}
-\textbf{Dawa Saathi} (``medicine companion'') is a mobile web app with no login. The user photographs a
-prescription; within seconds they see each medicine, its exact Jan Aushadhi generic, the monthly and yearly
-saving, a spoken Hindi summary, and the nearest Kendras.
+\section{Solution: Dawa Saathi}
+A mobile web app with no login: photograph the prescription and get, in seconds, each medicine's exact Jan Aushadhi generic,
+the monthly and yearly saving, a spoken Hindi summary and the nearest Kendras.
 
 \begin{center}
 \begin{tikzpicture}[
-  box/.style={rounded corners=6pt,fill=brandLight,draw=brand!40,text width=2.55cm,minimum height=1.55cm,align=center,font=\small},
+  box/.style={rounded corners=6pt,fill=brandLight,draw=brand!40,text width=2.55cm,minimum height=1.35cm,align=center,font=\small},
   ai/.style={box,fill=saffronLight,draw=saffron!50},
   arr/.style={-{Stealth[length=6pt]},thick,color=brand}]
-  \node[box] (a) {\textbf{1. Photo}\\[1pt]\scriptsize camera or gallery, compressed on the phone};
-  \node[ai,right=0.35cm of a] (b) {\textbf{2. AI reads}\\[1pt]\scriptsize vision model transcribes each medicine};
-  \node[box,right=0.35cm of b] (c) {\textbf{3. Database decides}\\[1pt]\scriptsize exact \emph{saltKey} match in the PMBJP catalogue};
-  \node[box,right=0.35cm of c] (d) {\textbf{4. Saving}\\[1pt]\scriptsize per unit $\times$ doses/day $\times$ 30, integer paise};
-  \node[box,right=0.35cm of d] (e) {\textbf{5. Speak \& locate}\\[1pt]\scriptsize Hindi audio, 6 languages, nearest Kendras};
+  \node[box] (a) {\textbf{Photo}\\[1pt]\scriptsize compressed on the phone};
+  \node[ai,right=0.35cm of a] (b) {\textbf{AI reads}\\[1pt]\scriptsize vision model transcribes};
+  \node[box,right=0.35cm of b] (c) {\textbf{Database decides}\\[1pt]\scriptsize exact saltKey match};
+  \node[box,right=0.35cm of c] (d) {\textbf{Saving}\\[1pt]\scriptsize per month and year};
+  \node[box,right=0.35cm of d] (e) {\textbf{Speak \& locate}\\[1pt]\scriptsize Hindi audio · Kendras};
   \foreach \x/\y in {a/b,b/c,c/d,d/e} \draw[arr] (\x) -- (\y);
 \end{tikzpicture}
 \end{center}
 
-\subsection{The core idea: ``AI reads, the database decides''}
-The model is used only to \emph{transcribe} what is written. It never names a substitute. Every medicine is
-turned into a canonical \textbf{saltKey}, for example
-\texttt{glimepiride:1+metformin:500\#tab\#mr}: salts sorted and normalised (aliases such as
-\emph{acetaminophen} $\rightarrow$ \emph{paracetamol}), strengths in mg (mcg converted), the canonical form,
-and release type (SR/ER/XR $\rightarrow$ \texttt{mr}, EC/DR $\rightarrow$ \texttt{dr}). A generic is shown
-\textbf{only} if its saltKey matches \emph{exactly}; otherwise the app says ``No exact generic found''. Release
-type and form come from the written text through tested rules, not from the model's guess. (In our trial, a
-vision model labelled ``Glycomet SR'' as delayed-release; the rule-based override fixed it.)
+\textbf{Core idea: AI reads, the database decides.} The model only transcribes. Each medicine becomes a canonical
+\textbf{saltKey} (e.g.\ \texttt{glimepiride:1+metformin:500\#tab\#mr}), and a generic is shown \emph{only} on an exact match in the
+official PMBJP catalogue. Release type and form come from tested rules, not from the model's guess.
 
-\subsection{What the user sees}
-\begin{itemize}
-  \item \textbf{A savings banner}, e.g.\ ``You can save Rs.\,704 every month (Rs.\,8,446 a year)'', with a
-        play button for the Hindi audio (Amazon Polly, neural voice).
-  \item \textbf{One card per medicine:} prescribed brand price vs.\ Jan Aushadhi generic price per month,
-        the salts, and a status (exact match / no exact generic / brand price unknown / please confirm).
-  \item \textbf{A confirm step} for uncertain readings: the user corrects brand, strength (in mcg where natural)
-        or doses per day, and the saving is recalculated.
-  \item \textbf{Nearest Kendras} by PIN code (exact PIN first, then nearest PINs) with a Maps link.
-  \item \textbf{An always-visible safety line:} ``Confirm with your pharmacist or doctor before switching
-        medicines.'' No diagnosis, no dosage advice.
-\end{itemize}
+\phones{Live app (Hindi UI): home, results, confirm step. Figures are sample data from demo mode.}
 
-\clearpage
-\section{Why it matters for Bharat}
+\section{Impact}
 \begin{center}
-\keyfact{1,389}{exact-matchable generics loaded from the official PMBJP list}\hfill
-\keyfact{21,912}{Kendras searchable by PIN across 36 states/UTs}\hfill
-\keyfact{6.6\,s}{measured: live photo $\rightarrow$ full result (target $<$ 20\,s)}\hfill
-\keyfact{6}{languages: hi, en, mr, ta, te, bn}
+\keyfact{1,389}{exact-matchable generics (official PMBJP list)}\hfill
+\keyfact{21,912}{Kendras across 36 states/UTs}\hfill
+\keyfact{6.6\,s}{measured photo $\rightarrow$ result}\hfill
+\keyfact{6}{languages (hi, en, mr, ta, te, bn)}
 \end{center}
 \begin{itemize}
-  \item \textbf{Recurring, real money:} chronic medicines are bought every month, so a saving repeats for years.
-  \item \textbf{Built for low-end phones:} installable web app (PWA), no app store, photo compressed to
-        $\leq$\,1\,MB before upload, Lighthouse mobile accessibility 100 and performance 89--90.
-  \item \textbf{Trust by design:} exact matching only, a confirm step, a pharmacist disclaimer on every screen,
-        no login, prescription photos deleted after 24\,h and scan records after 30 days.
-  \item \textbf{Supports public infrastructure:} sends patients to Jan Aushadhi Kendras.
+  \item \textbf{Recurring savings} on medicines bought every month, steering patients to public Jan Aushadhi Kendras.
+  \item \textbf{Works on low-end phones:} no install or login; Lighthouse mobile accessibility 100.
+  \item \textbf{Safe by design:} exact matches only, a confirm step, a pharmacist disclaimer on every screen, photos deleted after 24\,h.
 \end{itemize}
-
-\phones{The live app at phone width (Hindi UI). Left: home. Centre: results with the saving, Hindi audio, disclaimer and one card per medicine. Right: confirm step for uncertain readings. Figures shown are sample data from the app's demo mode.}
 
 \section{Innovation}
-\begin{itemize}
-  \item \textbf{A safety-first hybrid:} generative AI only for reading; deterministic, unit-tested rules
-        (saltKey, money in integer paise) for every decision that affects health or money.
-  \item \textbf{Voice-first summary in Hindi} with rupee amounts formatted by code, never machine-translated.
-  \item \textbf{A swappable vision provider:} Amazon Bedrock (Claude vision + Bedrock Guardrails) is the
-        default; a second provider runs behind the same interface and strict output schema.
-  \item \textbf{Fully serverless and pay-per-use:} near-zero cost when idle, so it is viable as a free public
-        service.
-\end{itemize}
+Generative AI is used only for reading, and deterministic, unit-tested rules make every health or money decision. The
+voice-first Hindi summary has amounts formatted by code. Bedrock (Claude vision + Guardrails) sits behind a swappable provider
+interface, and the whole system is serverless on AWS, costing almost nothing when idle.
 
-\section{Current status and next steps}
-\callout{\textbf{Live now:} \href{https://dawasaathi.kairx.dev}{dawasaathi.kairx.dev}. Photo scanning,
-exact generic matching, Hindi audio and the Kendra search work end to end on AWS. Demo with sample data:
-\href{https://dawasaathi.kairx.dev/?demo=1}{dawasaathi.kairx.dev/?demo=1}.}
-\begin{itemize}
-  \item \textbf{Brand prices:} the brand price list is being populated from public listings with a
-        source for every row. Until then, live results show the matching generic and its price but no saving figure.
-  \item \textbf{Bedrock:} the Bedrock path (Claude vision + Guardrails) is implemented and unit-tested; the
-        hackathon account's Free plan blocks model calls, so the live demo uses the alternative provider until the
-        account is upgraded.
-  \item \textbf{Next:} accuracy evaluation on 40+ anonymised real prescriptions, native-speaker review of
-        regional-language text, a pilot with a Jan Aushadhi Kendra, and voice input (Amazon Transcribe).
-\end{itemize}
+\callout{\textbf{Live:} \href{https://dawasaathi.kairx.dev}{dawasaathi.kairx.dev} · \textbf{Demo:}
+\href{https://dawasaathi.kairx.dev/?demo=1}{dawasaathi.kairx.dev/?demo=1}. \textbf{Next:} load sourced brand prices,
+evaluate accuracy on 40+ real prescriptions, and run a pilot with a Kendra.}
 \end{document}
