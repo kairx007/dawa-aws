@@ -1,16 +1,128 @@
-import { describe, it, expect } from "bun:test";
+import { describe, expect, it } from "bun:test";
 import { App } from "aws-cdk-lib";
-import { Template } from "aws-cdk-lib/assertions";
+import { Match, Template } from "aws-cdk-lib/assertions";
 import { DawaSaathiStack } from "../lib/stack";
 
+const synth = (context: Record<string, unknown> = {}): Template => {
+  // Skip esbuild bundling in unit tests; `cdk synth` still bundles for real.
+  const app = new App({ context: { "aws:cdk:bundling-stacks": [], ...context } });
+  const stack = new DawaSaathiStack(app, "TestStack", {
+    env: { account: "123456789012", region: "ap-southeast-2" },
+  });
+  return Template.fromStack(stack);
+};
+
 describe("DawaSaathiStack", () => {
-  it("synthesizes", () => {
-    const app = new App();
-    const stack = new DawaSaathiStack(app, "TestStack", {
-      env: { account: "123456789012", region: "ap-southeast-2" },
+  const t = synth({ alertEmail: "alerts@example.com" });
+
+  it("bucket blocks public access, encrypts, and expires rx-images/ and audio/ after 1 day", () => {
+    t.hasResourceProperties("AWS::S3::Bucket", {
+      PublicAccessBlockConfiguration: {
+        BlockPublicAcls: true,
+        BlockPublicPolicy: true,
+        IgnorePublicAcls: true,
+        RestrictPublicBuckets: true,
+      },
+      BucketEncryption: {
+        ServerSideEncryptionConfiguration: [{ ServerSideEncryptionByDefault: { SSEAlgorithm: "AES256" } }],
+      },
+      LifecycleConfiguration: {
+        Rules: Match.arrayWith([
+          Match.objectLike({ Prefix: "rx-images/", ExpirationInDays: 1, Status: "Enabled" }),
+          Match.objectLike({ Prefix: "audio/", ExpirationInDays: 1, Status: "Enabled" }),
+        ]),
+      },
+      CorsConfiguration: {
+        CorsRules: [
+          Match.objectLike({ AllowedMethods: ["PUT", "GET"], AllowedOrigins: ["http://localhost:3000"] }),
+        ],
+      },
     });
-    const template = Template.fromStack(stack).toJSON();
-    expect(typeof template).toBe("object");
-    expect(template).not.toBeNull();
+  });
+
+  it("bucket policy enforces SSL", () => {
+    t.hasResourceProperties("AWS::S3::BucketPolicy", {
+      PolicyDocument: {
+        Statement: Match.arrayWith([
+          Match.objectLike({ Effect: "Deny", Condition: { Bool: { "aws:SecureTransport": "false" } } }),
+        ]),
+      },
+    });
+  });
+
+  it("table is on-demand with PK/SK, GSI1, GSI2 and TTL on ttl", () => {
+    t.hasResourceProperties("AWS::DynamoDB::GlobalTable", {
+      TableName: "DawaSaathiTable",
+      BillingMode: "PAY_PER_REQUEST",
+      KeySchema: [
+        { AttributeName: "PK", KeyType: "HASH" },
+        { AttributeName: "SK", KeyType: "RANGE" },
+      ],
+      TimeToLiveSpecification: { AttributeName: "ttl", Enabled: true },
+      GlobalSecondaryIndexes: Match.arrayWith([
+        Match.objectLike({ IndexName: "GSI1", Projection: { ProjectionType: "ALL" } }),
+        Match.objectLike({ IndexName: "GSI2", Projection: { ProjectionType: "ALL" } }),
+      ]),
+    });
+  });
+
+  it("health lambda uses Node 22 on ARM64 with X-Ray and common env", () => {
+    t.hasResourceProperties("AWS::Lambda::Function", {
+      Runtime: "nodejs22.x",
+      Architectures: ["arm64"],
+      MemorySize: 512,
+      Timeout: 15,
+      TracingConfig: { Mode: "Active" },
+      Environment: {
+        Variables: Match.objectLike({
+          POWERTOOLS_SERVICE_NAME: "dawa-saathi",
+          POWERTOOLS_METRICS_NAMESPACE: "DawaSaathi",
+          ALLOWED_ORIGIN: "http://localhost:3000",
+          TABLE_NAME: Match.anyValue(),
+          BUCKET_NAME: Match.anyValue(),
+        }),
+      },
+    });
+    t.hasResourceProperties("AWS::Logs::LogGroup", { RetentionInDays: 7 });
+  });
+
+  it("API stage v1 throttles at 5 rps / burst 10 with tracing and metrics", () => {
+    t.hasResourceProperties("AWS::ApiGateway::RestApi", { Name: "dawa-saathi-api" });
+    t.hasResourceProperties("AWS::ApiGateway::Stage", {
+      StageName: "v1",
+      TracingEnabled: true,
+      MethodSettings: [
+        Match.objectLike({ ThrottlingRateLimit: 5, ThrottlingBurstLimit: 10, MetricsEnabled: true }),
+      ],
+    });
+    t.hasResourceProperties("AWS::ApiGateway::Resource", { PathPart: "health" });
+    t.hasResourceProperties("AWS::ApiGateway::Method", { HttpMethod: "GET" });
+  });
+
+  it("$20 monthly budget alerts at 50% and 100% ACTUAL", () => {
+    t.hasResourceProperties("AWS::Budgets::Budget", {
+      Budget: { BudgetType: "COST", TimeUnit: "MONTHLY", BudgetLimit: { Amount: 20, Unit: "USD" } },
+      NotificationsWithSubscribers: [
+        Match.objectLike({ Notification: Match.objectLike({ Threshold: 50, NotificationType: "ACTUAL" }) }),
+        Match.objectLike({ Notification: Match.objectLike({ Threshold: 100, NotificationType: "ACTUAL" }) }),
+      ],
+    });
+  });
+
+  it("exports ApiUrl, BucketName and TableName", () => {
+    const outputs = Object.keys(t.findOutputs("*"));
+    expect(outputs).toEqual(expect.arrayContaining(["BucketName", "TableName"]));
+    expect(outputs.some((o) => o.startsWith("ApiUrl") || o === "ApiUrl")).toBe(true);
+  });
+
+  it("accepts allowedOrigins as a JSON string from the CLI", () => {
+    const t2 = synth({ allowedOrigins: '["https://example.amplifyapp.com"]' });
+    t2.hasResourceProperties("AWS::Lambda::Function", {
+      Environment: { Variables: Match.objectLike({ ALLOWED_ORIGIN: "https://example.amplifyapp.com" }) },
+    });
+  });
+
+  it("rejects invalid origins", () => {
+    expect(() => synth({ allowedOrigins: '["not a url"]' })).toThrow();
   });
 });
