@@ -60,7 +60,17 @@ Web (Lighthouse mobile) & Performance 89--90 · Accessibility 100 · Best Practi
 \end{tabularx}}
 
 \clearpage
+\section*{System design}
+\begin{figure}[H]\centering
+\includegraphics[width=0.86\textheight,angle=90]{figures/target-design.png}
+\caption*{\footnotesize\color{muted}Deployed in ap-southeast-2 (the account's only allowed Region). On the current Free plan the live
+stack uses hand-written language templates instead of Amazon Translate and a fallback vision provider while Bedrock is unavailable,
+the web app is published to Amplify by script, and the impact dashboard is not built yet.}
+\end{figure}
+\clearpage
 \section{Note: Groq instead of Amazon Bedrock}
+\callout{\textbf{We have implemented Amazon Bedrock} (Claude vision + Bedrock Guardrails) in the code. \textbf{For the demo we are using Groq for now}, because Bedrock is blocked on the account's Free plan (evidence below). Switching to Bedrock is one deploy flag and needs no code changes.}
+\vspace{2pt}
 \textbf{What happened.} Prescription reading was designed for \textbf{Amazon Bedrock} (Claude vision + Bedrock Guardrails),
 and that path is fully implemented and unit-tested. In our hackathon AWS account (new AWS experience, \textbf{Free plan}) every Bedrock
 model call fails with \texttt{ValidationException: Operation not allowed}. We tried more than 30 models from 13 providers in
@@ -88,13 +98,4 @@ not available. This is an account-plan restriction, not a code or IAM problem: t
 
 \textbf{Switching back is one flag:} upgrade the account plan, enable model access, then
 \texttt{cdk deploy -c extractProvider=bedrock}. This creates the Guardrail and Bedrock IAM, with no code changes.
-
-\clearpage
-\section*{System design}
-\begin{figure}[H]\centering
-\includegraphics[width=0.86\textheight,angle=90]{figures/target-design.png}
-\caption*{\footnotesize\color{muted}Deployed in ap-southeast-2 (the account's only allowed Region). On the current Free plan the live
-stack uses hand-written language templates instead of Amazon Translate and a fallback vision provider while Bedrock is unavailable,
-the web app is published to Amplify by script, and the impact dashboard is not built yet.}
-\end{figure}
 \end{document}
