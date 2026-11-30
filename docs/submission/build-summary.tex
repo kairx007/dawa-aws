@@ -60,6 +60,36 @@ Web (Lighthouse mobile) & Performance 89--90 · Accessibility 100 · Best Practi
 \end{tabularx}}
 
 \clearpage
+\section{Note: Groq instead of Amazon Bedrock}
+\textbf{What happened.} Prescription reading was designed for \textbf{Amazon Bedrock} (Claude vision + Bedrock Guardrails),
+and that path is fully implemented and unit-tested. In our hackathon AWS account (new AWS experience, \textbf{Free plan}) every Bedrock
+model call fails with \texttt{ValidationException: Operation not allowed}. We tried more than 30 models from 13 providers in
+ap-southeast-2 and all were rejected; model access shows \texttt{NOT\_AUTHORIZED}. The Free plan's managed service control
+policy (SCP) also explicitly denies \textbf{Amazon Translate} (and Textract and Comprehend Medical).
+
+\begin{figure}[H]\centering
+\includegraphics[width=\linewidth]{figures/cli-bedrock-blocked.png}
+\caption*{\footnotesize\color{muted}Real CLI output from the project account on 30 Nov 2026 (account ID, role and policy IDs redacted).}
+\end{figure}
+
+\textbf{Why.} On the Free plan, AWS restricts some services with a managed SCP; Bedrock model invocation and Translate are
+not available. This is an account-plan restriction, not a code or IAM problem: the same calls are blocked for every model and role.
+
+\textbf{What we did.}
+\begin{itemize}
+  \item \textbf{Groq} (\texttt{qwen/qwen3.8-27b} vision) runs behind the \emph{same} \texttt{VisionExtractor} interface, forced
+        tool call and strict zod schema, so match-price, speak and the UI are unchanged. Its API key is an SSM SecureString that only
+        the extract role can read.
+  \item \textbf{Safety without Guardrails:} the strict schema rejects free text such as advice, phone-like numbers are dropped,
+        and the pharmacist disclaimer stays on every screen.
+  \item \textbf{Translate} is replaced by hand-written templates for all six languages, with amounts formatted by code.
+  \item \textbf{Data note:} with Groq, prescription images are processed outside AWS (US). With Bedrock they stay in the AWS Region.
+\end{itemize}
+
+\textbf{Switching back is one flag:} upgrade the account plan, enable model access, then
+\texttt{cdk deploy -c extractProvider=bedrock}. This creates the Guardrail and Bedrock IAM, with no code changes.
+
+\clearpage
 \section*{System design}
 \begin{figure}[H]\centering
 \includegraphics[width=0.86\textheight,angle=90]{figures/target-design.png}
