@@ -4,3 +4,4 @@ export * from "./saltAliases.js";
 export * from "./money.js";
 export * from "./schemas.js";
 export * from "./extract.js";
+export * from "./scan.js";

@@ -88,6 +88,8 @@ describe("brandItem", () => {
       SK: "STR#metformin:500#tab#mr",
       GSI1PK: "SALT#metformin:500#tab#mr",
       GSI1SK: "BRAND#glycomet sr 500",
+      GSI2PK: "TYPE#BRAND",
+      GSI2SK: "BRAND#glycomet sr 500#metformin:500#tab#mr",
       mrpPaise: 4700,
       unitPaise: 470,
       source: "pack label",

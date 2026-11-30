@@ -181,6 +181,17 @@ describe("DawaSaathiStack", () => {
     expect(policies.some((p) => p.includes("bedrock:"))).toBe(false);
   });
 
+  it("match-price: only Query (table + GSI2) and PutItem", () => {
+    const policy = Object.values(t.findResources("AWS::IAM::Policy"))
+      .map((p) => JSON.stringify(p))
+      .find((p) => p.includes("dynamodb:PutItem"));
+    expect(policy).toBeDefined();
+    expect(policy).toContain("dynamodb:Query");
+    expect(policy).toContain("/index/GSI2");
+    for (const forbidden of ["dynamodb:Scan", "dynamodb:DeleteItem", "dynamodb:UpdateItem", "dynamodb:BatchWriteItem", "s3:"])
+      expect(policy).not.toContain(forbidden);
+  });
+
   it("rejects a base Bedrock model ID", () => {
     expect(() => synth({ bedrockModelId: "anthropic.claude-sonnet-5-5" })).toThrow(/inference profile/);
   });

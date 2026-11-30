@@ -8,13 +8,14 @@ GSI2: `GSI2PK` / `GSI2SK` — find Kendras by PIN prefix.
 | Entity | PK | SK | GSI1PK / GSI1SK | GSI2PK / GSI2SK | Attributes |
 |---|---|---|---|---|---|
 | Generic (PMBJP) | `SALT#<saltKey>` | `GENERIC#<drugCode>` | — | — | name, unitSize, packSize, mrpPaise, unitPaise, group |
-| Brand | `BRAND#<brandNorm>` | `STR#<saltKey>` | `SALT#<saltKey>` / `BRAND#<brandNorm>` | — | brand, maker, packSize, mrpPaise, unitPaise, source, verifiedOn |
+| Brand | `BRAND#<brandNorm>` | `STR#<saltKey>` | `SALT#<saltKey>` / `BRAND#<brandNorm>` | `TYPE#BRAND` / `BRAND#<brandNorm>#<saltKey>` (sparse type index) | brand, maker, packSize, mrpPaise, unitPaise, source, verifiedOn |
 | Kendra | `PIN#<pin>` | `KENDRA#<id>` | — | `PIN3#<first3digits>` / `PIN#<pin>#<id>` | name, address, district, state, phone |
 | Scan | `SCAN#<ulid>` | `META` | — | — | items, totals, lang, pin, createdAt, `ttl` (now + 30 d) |
 
 Access patterns
 1. Generics for a saltKey → Query `PK = SALT#<saltKey>`, `begins_with(SK, "GENERIC#")`, pick lowest `unitPaise`.
 2. Brand by name → GetItem/Query `PK = BRAND#<brandNorm>`; if missing, fuzzy match against the in-memory brand list.
+   The in-memory list is loaded once per cold start with Query GSI2 `GSI2PK = TYPE#BRAND` (no Scan).
 3. Other brands with same salt → Query GSI1 `GSI1PK = SALT#<saltKey>`.
 4. Kendras by PIN → Query `PK = PIN#<pin>`; if empty, Query GSI2 `GSI2PK = PIN3#<first3>` and sort by |pin − target|.
 5. Scan by id → GetItem `PK = SCAN#<id>, SK = META`.

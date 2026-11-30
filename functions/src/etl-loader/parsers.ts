@@ -80,6 +80,9 @@ export function brandItem(row: unknown): ParseResult {
       SK: `STR#${saltKey}`,
       GSI1PK: `SALT#${saltKey}`,
       GSI1SK: `BRAND#${brandNorm}`,
+      // Sparse type index: lets match-price load all brands with one Query (no Scan).
+      GSI2PK: "TYPE#BRAND",
+      GSI2SK: `BRAND#${brandNorm}#${saltKey}`,
       brand: r.brand,
       maker: r.maker,
       packSize,
