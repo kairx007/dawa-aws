@@ -1,26 +1,48 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* Dawa Saathi palette: calm medicine green for trust, saffron reserved for the saving. */
+@theme {
+  --color-paper: #faf7f1;
+  --color-card: #ffffff;
+  --color-ink: #1b1a17;
+  --color-muted: #5d5a52;
+  --color-line: #e7e1d5;
+  --color-brand-50: #ecf7f2;
+  --color-brand-100: #d2ede1;
+  --color-brand-600: #0f7a55;
+  --color-brand-700: #0b6446;
+  --color-brand-900: #063a29;
+  --color-saffron-50: #fff6e5;
+  --color-saffron-500: #e8890c;
+  --color-saffron-700: #9a5a05;
+  --color-danger-50: #fdeeee;
+  --color-danger-700: #a32020;
+  --font-sans: var(--font-noto), var(--font-noto-deva), system-ui, sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  -webkit-tap-highlight-color: transparent;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100dvh;
+  font-feature-settings: "tnum" 1;
+}
+
+/* Keyboard focus that is always visible on the paper background. */
+:focus-visible {
+  outline: 3px solid var(--color-brand-600);
+  outline-offset: 2px;
+  border-radius: 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }
