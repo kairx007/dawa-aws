@@ -20,6 +20,7 @@
     "@aws-sdk/lib-dynamodb": "^3.1179.0",
     "@aws-sdk/s3-request-presigner": "^3.1179.0",
     "@ds/shared": "workspace:*",
+    "csv-parse": "^7.0.3",
     "fastest-levenshtein": "^1.0.16",
     "ulid": "^3.0.2",
     "zod": "^4.6.7"
