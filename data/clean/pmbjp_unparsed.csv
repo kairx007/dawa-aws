@@ -1,0 +1,1065 @@
+drug_code,generic_name,reason
+7,Diclofenac Gel IP 1.16%w/w (Diclofenac Diethylamine),concentration or non-mg unit
+10,Diclofenac Sodium Injection IP 25mg per ml,concentration or non-mg unit
+22,Paracetamol Paediatric Oral Suspension IP 125 mg per 5 ml,concentration or non-mg unit
+24,Pentazocine Injection IP 30 mg per ml,concentration or non-mg unit
+26,Tramadol Hydrochloride Injection 100 mg per 2 ml,concentration or non-mg unit
+30,Amikacin Injection IP 100 mg per 2 ml,concentration or non-mg unit
+31,Amikacin Injection IP 250 mg per 2 ml,concentration or non-mg unit
+32,Amikacin Injection IP 500 mg per 2 ml,concentration or non-mg unit
+36,Amoxycillin 200mg and Potassium Clavulanate 28.5mg Oral Suspension IP per 5ml,concentration or non-mg unit
+43,Amoxycillin Oral Suspension IP 125mg per 5ml,concentration or non-mg unit
+47,Azithromycin Oral Suspension IP 100mg per 5ml,concentration or non-mg unit
+53,Cefixime Oral Suspension IP 50mg per 5ml,concentration or non-mg unit
+87,Clotrimazole Cream IP 1% w/w,concentration or non-mg unit
+88,Co-trimoxazole (Sulphamethoxazole 200mg and Trimethoprim 40mg per 5ml) Oral Suspension IP,concentration or non-mg unit
+94,Gentamicin Sulphate Injection IP 80 mg per 2ml,concentration or non-mg unit
+110,Adapalene Gel 0.1%w/w,concentration or non-mg unit
+112,"Beclomethasone Dipropionate 0.025%w/w, Clotrimazole 1%w/w and Gentamicin Sulphate 0.1%w/w Cream",concentration or non-mg unit
+113,Beclomethasone 0.025%w/w and Neomycin 0.5%w/w Cream,concentration or non-mg unit
+115,Calamine Lotion IP,no mg/mcg/g strength
+117,Chlorhexidine Mouthwash IP 0.2 % w/v,concentration or non-mg unit
+118,Clobetasol Propionate Cream IP 0.05 % w/w,concentration or non-mg unit
+120,Fusidic Acid Cream IP 2% w/w,concentration or non-mg unit
+122,Ketoconazole Lotion 2% w/v,concentration or non-mg unit
+124,Povidone Iodine Ointment 5% w/w,concentration or non-mg unit
+125,Povidone Iodine Ointment 5% w/w,concentration or non-mg unit
+126,Povidone-Iodine Solution IP 10 % w/v,concentration or non-mg unit
+127,Povidone-Iodine Solution IP 5 % w/v,concentration or non-mg unit
+129,Povidone Iodine Solution 7.5% w/v,concentration or non-mg unit
+131,"Silver Sulphadiazine 1% w/w, Chlorhexidine Gluconate 0.2% w/w, Allantoin 0.1% w/w, Aloe vera 15% w/w Cream",concentration or non-mg unit
+132,"Silver Sulphadiazine 1% w/w, Chlorhexidine Gluconate 0.2% w/w, Allantoin 0.1% w/w, Aloe vera 15% w/w Cream",concentration or non-mg unit
+142,Soluble Insulin Injection IP 40 IU per ml (R-DNA Origin),concentration or non-mg unit
+143,Insulin Injection IP 40 IU per ml (Insulin Human Soluble 30% and Isophane 70%),concentration or non-mg unit
+152,Bleomycin Injection IP 15 IU,concentration or non-mg unit
+153,Cisplatin Injection IP 10 mg per10ml,concentration or non-mg unit
+154,Cisplatin Injection 50mg per 50ml,concentration or non-mg unit
+156,Doxorubicin Injection IP 50mg (2mg per ml),concentration or non-mg unit
+158,Etoposide Injection IP 100 mg per 5 ml,concentration or non-mg unit
+170,Mannitol Injection IP 20% w/v,concentration or non-mg unit
+171,Mannitol Intravenous Infusion IP 20% w/v,concentration or non-mg unit
+177,Albendazole Oral Suspension IP 200 mg per 5ml,concentration or non-mg unit
+181,Tricholine Citrate 275mg and Cyproheptadine Hydrochloride 2mg Syrup per 5ml,concentration or non-mg unit
+187,Domperidone Suspension IP 5mg per 5ml,concentration or non-mg unit
+196,Lactic Acid Bacillus Tablets 60 Million spores,no mg/mcg/g strength
+197,Lactulose Solution IP 10g per 15ml,concentration or non-mg unit
+198,"Dried Aluminium Hydroxide 250mg, Magnesium Hydroxide 250mg and Activated Dimethicone 50mg per 5ml Suspension",concentration or non-mg unit
+200,Metoclopramide Injection IP 5mg per ml,concentration or non-mg unit
+208,Ondansetron Injection IP 2mg per ml,concentration or non-mg unit
+216,Ranitidine Injection IP 25 mg per ml,concentration or non-mg unit
+225,Syrup of Iron and Folic Acid in a flavoured Base,no mg/mcg/g strength
+227,Polyvitamin Tablets NFI (Prophylactic),no mg/mcg/g strength
+230,Vitamin B-Complex fort Zinc Capsule,no mg/mcg/g strength
+232,Vitamin B-Complex Syrup,no mg/mcg/g strength
+235,Budesonide Nebuliser Suspension 1mg per 2ml,concentration or non-mg unit
+239,Cetirizine Syrup IP 5 mg per 5 ml,concentration or non-mg unit
+254,Promethazine Syrup IP 5mg per 5ml,concentration or non-mg unit
+259,Salbutamol Syrup IP 2mg per 5ml,concentration or non-mg unit
+261,Adenosine Injection IP 6 mg per 2ml,concentration or non-mg unit
+273,Dobutamine Injection IP 250mg per 20ml (for Intravenous Infusion),concentration or non-mg unit
+274,Dopamine Hydrochloride Injection IP 200 mg per 5ml,concentration or non-mg unit
+276,Enoxaparin Injection IP 40 mg per 0.4 ml,concentration or non-mg unit
+277,Enoxaparin Injection IP 60 mg per 0.6 ml,concentration or non-mg unit
+278,Frusemide Injection IP 10 mg per ml,concentration or non-mg unit
+280,Heparin Sodium Injection IP 5000 IU,concentration or non-mg unit
+281,Heparin Sodium Injection IP 25000 IU,concentration or non-mg unit
+302,Tranexamic Acid Injection IP 500 mg (100mg per ml),concentration or non-mg unit
+311,Disodium Hydrogen Citrate Syrup (Alkalyser) 1.4 gm per 5 ml,concentration or non-mg unit
+334,Dexamethasone Injection IP 4mg per ml,concentration or non-mg unit
+338,Atropine Sulphate Injection IP 0.6mg per ml,concentration or non-mg unit
+341,Carboxymethylcellulose Sodium Eye Drops IP 0.5% w/v,concentration or non-mg unit
+344,Ciprofloxacin Eye Drops IP 0.3% w/v,concentration or non-mg unit
+345,Gentamicin Eye Drops IP 0.3% w/v,concentration or non-mg unit
+351,Xylometazoline Nasal Drops IP 0.1%w/v,concentration or non-mg unit
+352,Bupivacaine Hydrochloride Injection IP 5 mg per ml,concentration or non-mg unit
+356,Lignocaine Injection IP 2% w/v,concentration or non-mg unit
+357,Lignocaine and Adrenaline Injection IP (2%w/v and 1:80000),concentration or non-mg unit
+358,Propofol Injection IP 10 mg per ml,concentration or non-mg unit
+359,Tetanus Vaccine IP,no mg/mcg/g strength
+362,Biphasic Isophane Insulin Injection IP (50:50) 40 IU per ml,concentration or non-mg unit
+363,Insulin Glargine Injection IP 100 IU per ml,concentration or non-mg unit
+396,Liposomal Amphotericin B Injection 50 mg per Vial,no mg/mcg/g strength
+403,Clindamycin Injection IP 300mg per 2ml,concentration or non-mg unit
+404,Linezolid Infusion 600mg per 300ml,concentration or non-mg unit
+405,Ofloxacin Infusion IP 200 mg per 100 ml,concentration or non-mg unit
+419,Heparin Sodium 50IU and Benzyl Nicotinate 2mg Ointment,salt name not recognisable
+451,"Streptokinase Injection IP 15,00,000 IU",concentration or non-mg unit
+458,Labetalol Injection IP 5 mg per ml,concentration or non-mg unit
+459,"Hydroquinone 2%w/w, Mometasone 0.1%w/w and Tretinoin 0.025%w/w Cream",concentration or non-mg unit
+461,Betamethasone Valerate 0.1%w/w and Neomycin Sulfate 0.5%w/w Cream,concentration or non-mg unit
+462,Betamethasone Valerate 0.12%w/w and Clioquinol 3%w/w Cream,concentration or non-mg unit
+463,Mupirocin Ointment IP 2 % w/w,concentration or non-mg unit
+468,Bacillus Clausii Spores Suspension 2 Billion per 5ml,concentration or non-mg unit
+471,"Oxetacaine, Aluminium Hydroxide and Magnesium Hydroxide Suspension",no mg/mcg/g strength
+475,Sucralfate Suspension 500mg per 5ml,concentration or non-mg unit
+476,"Liquid Paraffin 1.25ml, Milk of Magnesia 3.75ml and Sodium Picosulphate 3.33mg Suspension per 5ml",concentration or non-mg unit
+479,Sorbitol 7.15g and Tricholine Citrate 550mg per 10ml Solution,concentration or non-mg unit
+487,Dicyclomine Hydrochloride 10mg and Activated Dimethicone 40mg per 5 ml Suspension,concentration or non-mg unit
+504,Nandrolone Decanoate Injection IP 25 mg per ml,concentration or non-mg unit
+514,Chymotrypsin and Trypsin (1:6 ) Tablets 100K AU,no mg/mcg/g strength
+515,Mefenamic Acid Suspension 100mg per 5ml,concentration or non-mg unit
+522,Alfacalcidol Soft Gelatin Capsules 0.25 mcg,strength below 0.001 mg (saltKey rounds to 3 decimals)
+525,"Diclofenac 1.16%w/w, Linceed Oil 3%w/w, Methyl Salicylate 10%w/w and Menthol 5%w/w Gel",concentration or non-mg unit
+542,Saline Nasal Drops (Sodium Chloride 0.65% w/v),concentration or non-mg unit
+543,Menthol (55 mg ± 5.) Cinnamon (12.5 mg ± 2) and Pine Oil (112.5 mg ± 1) Soft Capsules,"salt/strength count mismatch (0 names, 3 strengths)"
+544,Fluticasone Propionate Respules 0.5mg per 2ml,concentration or non-mg unit
+561,Levosalbutamol Syrup 1mg per 5ml,concentration or non-mg unit
+563,Oxymetazoline Hydrochloride Nasal Drops IP 0.5 mg per ml,concentration or non-mg unit
+574,"Rabies Vaccine, Human IP",no mg/mcg/g strength
+580,"Ginseng, Multivitamins and multiminerals Capsules",no mg/mcg/g strength
+581,"Calcium Carbonate 500mg, Calcitriol 0.25mcg and Zinc 7.5mg Capsules",strength below 0.001 mg (saltKey rounds to 3 decimals)
+582,"Vitamins A,C,D,E,And B Complex and Minerals Syrup",no mg/mcg/g strength
+585,Cholecalciferol Granules 60000 IU per gm,concentration or non-mg unit
+589,Calcium 500mg and Calcitriol 0.25mcg Tablets,strength below 0.001 mg (saltKey rounds to 3 decimals)
+592,"L-Lysine + Multivitamins (Vit-B1,B2,B3,B5,B6 ) Syrup",no mg/mcg/g strength
+594,Dextrose Monohydrate IP Powder,no mg/mcg/g strength
+595,"Thiamine 100mg, Pyridoxine Hydrochloride 100mg and Cyanocobalamin 1000mcg per 3 ml Injection",concentration or non-mg unit
+608,Betamethasone Dipropionate 0.05% w/w and Salicylic Acid 3% w/w Ointment,concentration or non-mg unit
+609,Silver Nitrate 0.20% w/w and Chlorhexidine Gluconate 0.20% w/w Cream,concentration or non-mg unit
+612,Povidone-Iodine Powder 5% W/W,concentration or non-mg unit
+614,"Paradichlorobenzene 2%w/v, Benzocaine 2.7%w/v, Chlorbutol 5%w/v and Turpentine Oil 15%w/v Ear Drops",concentration or non-mg unit
+626,Ketoconazole Shampoo 2% W/V,concentration or non-mg unit
+630,Liquid Paraffin 3.75ml and Milk of Magnesia 11.25ml per 15ml Suspension,concentration or non-mg unit
+633,Adapalene 0.1%w/w and Clindamycin Phosphate 1%w/w Gel,concentration or non-mg unit
+634,"Clobetasol Propionate 0.05%w/w, Neomycin 0.50%w/w, Miconazole 2%w/w and Chlorocresol 0.10%w/w Cream",concentration or non-mg unit
+639,"Terbutaline Sulphate 1.25mg, Bromhexine 4mg, Guaiphenesin 50mg and Menthol 2.5mg Syrup per 5ml",concentration or non-mg unit
+640,Nimesulide Gel 1% W/W,concentration or non-mg unit
+648,"Diclofenac Dithylamine 1.16%w/w, Linseed Oil 3%w/w, Methyl Salicylate 10%w/w and Menthol 5%w/w Spray",concentration or non-mg unit
+655,Pepsin 7.5mg and Fungal Diastase Enyme 12.5mg Syrup per 5ml (Mix Fruit Flavour),concentration or non-mg unit
+656,Diastase and Pepsin Enzyme Drops,no mg/mcg/g strength
+658,Chlorhexidine Gluconate 0.3%v/v and Cetrimide 0.6%w/v Antiseptic Liquid,concentration or non-mg unit
+661,Gama Benzene Hexachloride 1%w/v and Cetrimide 0.1%w/v lotion,concentration or non-mg unit
+664,"Mouth Ulcer Gel (Choline Salicylate Sodium 9% W/V, Benzalkonium Chloride 0.01% W/W)",concentration or non-mg unit
+665,Vitamin B Complex and Ascorbic Acid Capsules,no mg/mcg/g strength
+668,Multivitamin Drops,no mg/mcg/g strength
+669,Cefuroxime Axetil Oral Suspension 125mg per 5ml,concentration or non-mg unit
+672,Mometasone Furoate Cream IP 0.1%w/w,concentration or non-mg unit
+676,Triamcinolone Acetonide Mouth Ulcer Gel 0.1% w/w,concentration or non-mg unit
+686,Magaldrate 400mg and Simethicone 20mg Oral Suspension IP per 5ml,concentration or non-mg unit
+687,Lactulose Solution IP 10g per 15ml,concentration or non-mg unit
+690,Timolol Maleate Eye Drops IP 0.5 %,concentration or non-mg unit
+691,Ofloxacin Eye Drops IP 0.3% w/v,concentration or non-mg unit
+692,Olopatadine Hydrochloride Ophthalmic Solution IP 0.1% w/v,concentration or non-mg unit
+693,Tropicamide Eye Drops IP 1% W/V,concentration or non-mg unit
+696,"Polymyxin B Sulphate 5000IU, Chloramphenicol 4mg and Dexamethasone 1mg Eye/Ear Drops",salt name not recognisable
+697,Sulphacetamide Eye Drop IP 10 % w/v,concentration or non-mg unit
+699,Acyclovir Eye Ointment IP 3% W/W,concentration or non-mg unit
+701,Pilocarpine Eye Drops IP 2% W/V,mrp missing or 0
+704,Cephalexin Dry Syrup 125mg per 5ml,concentration or non-mg unit
+705,Levofloxacin Infusion IP 500 mg per 100 ml,concentration or non-mg unit
+712,Paracetamol Oral Suspension IP 250mg per 5ml,concentration or non-mg unit
+715,Glycerin IP 98%W/W,concentration or non-mg unit
+720,Ringer Lactate Infusion,no mg/mcg/g strength
+722,Water for Injection amp polypack 5 ml,no mg/mcg/g strength
+723,Water for Injection amp polypack 10ml,no mg/mcg/g strength
+725,Dextrose Intravenouse Infusion IP 5% w/v,concentration or non-mg unit
+726,Dextrose Injection IP 10% w/v,concentration or non-mg unit
+728,Dextrose 5%w/v and Sodium Chloride 0.9%w/v Injection IP,concentration or non-mg unit
+732,Sodium Chloride Injection IP 0.9%W/V,concentration or non-mg unit
+752,Clotrimazole Powder 1%,concentration or non-mg unit
+753,Clotrimazole 1%w/v and Beclometasone Dipropionate 0.025%w/v Lotion,concentration or non-mg unit
+754,Clotrimazole 1%w/w and Beclomethasone Dipropionate 0.025%w/w Cream,concentration or non-mg unit
+772,Adenosine Injection IP 3mg per ml,concentration or non-mg unit
+779,"Alpha Lipolic Acid 100mg, Vitamin D3 1000IU, Folic Acid 1.5mg, Pyridoxine 3mg and Methylcobalamin1500mcg Tablets",salt name not recognisable
+797,Atracurium Besylate Injection I.P 25mg per 2.5ml,concentration or non-mg unit
+800,"Bacitracin 250 IU, Neomycin 5mg, Sulphacetamide 60mg Dusting Powder",concentration or non-mg unit
+804,Betamethasone Injection IP 4 mg per ml,concentration or non-mg unit
+807,Biphasic Isophane Insulin Injection IP 100 IU/ml (30:70 ) (30% Soluble Insulin and 70% Isophane Insu,concentration or non-mg unit
+811,Bromfenac Sodium Eye Drop 0.09%w/v,concentration or non-mg unit
+815,Calcitriol Capsules IP 0.25mcg,strength below 0.001 mg (saltKey rounds to 3 decimals)
+817,"Calcium Carbonate 1250mg, Vitamin D3 250IU, Magnesium Oxide 40mg, Manganese Sulphate 1.8mg and Zinc 7.5mg Tablets",salt name not recognisable
+818,Calcium Gluconate Injection IP 10 % w/v,concentration or non-mg unit
+829,Chloramphenicol Eye Ointment IP 1%w/w,concentration or non-mg unit
+833,Cholecalciferol (Vitamin D3) Drops 800 IU per ml,concentration or non-mg unit
+834,Cholecalciferol (Vitamin D3) Drops 400 IU per ml,concentration or non-mg unit
+860,Dextromethorphan Hydrobromide Syrup IP 13.5mg per 5ml,concentration or non-mg unit
+864,Dextrose Injection IP 25%w/v,concentration or non-mg unit
+866,Diazepam Injection IP 5mg per ml,concentration or non-mg unit
+868,Dicyclomine Hydrochloride (Dicycloverine) Injection IP 10mg per ml,concentration or non-mg unit
+910,Human Chorionic Gonadotrophin IP 5000 IU (Powder for injection with solvent),concentration or non-mg unit
+920,Soluble Insulin Injection IP 100 IU per ml (R-DNA Origin),concentration or non-mg unit
+922,Isopropyl Alcohol IP (70%) (Spirit),concentration or non-mg unit
+926,Ketoconazole Cream 2% w/w,concentration or non-mg unit
+946,Lignocaine (Lidocaine) Hydrochloride Gel IP 2% W/V,concentration or non-mg unit
+951,Lycopene with Multivitamins and Multi Minerals Syrup,no mg/mcg/g strength
+955,Mefenamic Acid 50mg and Paracetamol 125mg Suspension per 5ml,concentration or non-mg unit
+965,Miconazole 2%w/w and Fluocinolone Acetonide 0.01%w/w Ointment,concentration or non-mg unit
+978,Nepafenac Eye Drop 0.1% W/V,concentration or non-mg unit
+993,Ondansetron Oral Solution IP 2 mg per 5ml,concentration or non-mg unit
+997,Paclitaxel Injection IP 100mg (6mg/ml),concentration or non-mg unit
+1003,Permethrin Cream 5% w/w,concentration or non-mg unit
+1008,Phytomenadione Injection (Vitamin K1) IP 1mg per 0.5ml,concentration or non-mg unit
+1011,Piracetam Syrup 500mg per 5ml,concentration or non-mg unit
+1024,Promethazine Injection IP 25 mg per ml,concentration or non-mg unit
+1029,Pyrazinamide Tablets IP 1000mg,mrp missing or 0
+1037,Erythropoietin Injection IP 4000 IU,concentration or non-mg unit
+1038,Erythropoietin Injection IP 2000 IU,concentration or non-mg unit
+1068,Sucralfate 1g and Oxetacaine 10mg Suspension per 10ml,concentration or non-mg unit
+1097,Vitamin A Capsule IP 25000 IU,concentration or non-mg unit
+1104,Zoledronic Acid Injection IP 4mg per Vial,no mg/mcg/g strength
+1114,Moxifloxacin Hydrochloride Eye Drops IP 0.5% w/v,concentration or non-mg unit
+1162,Betamethasone Cream IP 0.1 % w/w,concentration or non-mg unit
+1164,Nandrolone Decanoate Injection IP 50 mg per ml,concentration or non-mg unit
+1168,Ketorolac Injection IP 30mg per ml,concentration or non-mg unit
+1170,Acetylcysteine Injection 200 mg per ml,concentration or non-mg unit
+1203,Protamine Sulphate Injection IP 10mg per ml,concentration or non-mg unit
+1219,Amino Acid Solution for IV,no mg/mcg/g strength
+1226,Triamcinolone Acetonide Injection IP 40mg per ml,concentration or non-mg unit
+1231,Vitamin E Acetate 200mg and Levocarnitine 150mg Tablets,mrp missing or 0
+1232,Noscapine Syrup 1.83mg per 5ml,concentration or non-mg unit
+1252,"Calcium Phosphate 82mg, Vitamin D3 200IU and Vitamin B12 2.5mcg Suspension","salt/strength count mismatch (1 names, 2 strengths)"
+1396,Sertaconazole Nitrate Cream IP 2%w/w,concentration or non-mg unit
+1414,Terlipressin Injection 1000 mcg (1 mg/10ml),concentration or non-mg unit
+1431,Valethamate Injection 8 mg per ml (For IM/IV use),concentration or non-mg unit
+1432,Tobramycin Eye Drops 0.3%w/v,concentration or non-mg unit
+1444,Janaushadhi Urja (Glucose Powder (Orange Flavour) 500g),mrp missing or 0
+1445,Jan Pudina Soft Gel Capsules,no mg/mcg/g strength
+1446,Janushadhi Madhurak (Stevia Natural Sweetener),no mg/mcg/g strength
+1449,Enzyme syrup mixed fruit flavour,no mg/mcg/g strength
+1450,Pyrantel Pamoate Oral Suspension IP 250mg per 5ml,concentration or non-mg unit
+1454,"Terbutaline 1.25mg, Ambroxol 15mg, Guaiphenesin 50mg per 5ml Syrup with Menthol base",concentration or non-mg unit
+1457,Luliconazole Cream IP 1% w/w,concentration or non-mg unit
+1458,Sodium Chloride Injection IP 0.9%w/v,concentration or non-mg unit
+1460,Insulin Pen,mrp missing or 0
+1464,Janaushadhi Protein Bar (35 gm),"salt/strength count mismatch (0 names, 1 strengths)"
+1465,Janaushadhi Immunity Bar (10 gm),"salt/strength count mismatch (0 names, 1 strengths)"
+1471,"Janaushadhi Poshan (Malt based food with Cocoa, 500gm)",salt name not recognisable
+1473,Hand Sanitizer 100 ml (Each pack contains: Ethanol 70% v/v and Chlorhexidine Gluconate 0.5% w/v),concentration or non-mg unit
+1474,Hand Sanitizer 500 ml (Each pack contains: Ethanol 70% v/v and Chlorhexidine Gluconate 0.5% w/v),concentration or non-mg unit
+1475,Hand Sanitizer 250 ml (Each pack contains: Ethanol 70% v/v and Chlorhexidine Gluconate 0.5% w/v),concentration or non-mg unit
+1487,Selenium Sulphide Shampoo 2.5% w/v,concentration or non-mg unit
+1504,Amorolfine Cream 0.25% w/w,concentration or non-mg unit
+1510,Anti-D (Rho) Immunoglobulin (Monoclonal) 300 mcg,mrp missing or 0
+1511,Antioxidant Capsules,no mg/mcg/g strength
+1522,Beclomethasone 0.025%w/w and Clotrimazole 1%w/w Cream,concentration or non-mg unit
+1523,Beclomethasone 0.025%w/v and Clotrimazole 1%w/v Lotion,concentration or non-mg unit
+1527,"Betamethasone Valerate 0.12%w/w, Gentamicin 0.1%w/w and Miconazole Nitrate 2%w/w Cream",concentration or non-mg unit
+1529,Bimatoprost Ophthalmic Solution 0.01% w/v,mrp missing or 0
+1530,Bimatoprost Ophthalmic Solution 0.03% w/v,concentration or non-mg unit
+1533,Brimonidine Tartrate 0.2%w/v and Timolol Maleate 0.5%w/v Ophthalmic Solution,concentration or non-mg unit
+1534,Brimonidine Tartrate Eye drops IP 0.1% w/v,concentration or non-mg unit
+1536,Calcitriol 0.25mcg and Calcium 200mg Capsules,strength below 0.001 mg (saltKey rounds to 3 decimals)
+1537,Calcium and Vitamin D3 Capsules,no mg/mcg/g strength
+1538,"Calcium Citrate Malate 250mg, Calcitriol 0.25mcg and Vitamin K2-7 50mcg Tablets",strength below 0.001 mg (saltKey rounds to 3 decimals)
+1541,"Calcium 1250mg, Calcitriol 0.25mcg and Vitamin K2-7 45mcg Capsules",strength below 0.001 mg (saltKey rounds to 3 decimals)
+1542,"Calcium, Magnesium, zinc and Vitamin D-3 Oral Suspension",no mg/mcg/g strength
+1545,Carboxymethlycellulose Eye drops IP 1% w/v,concentration or non-mg unit
+1548,Cefixime Oral Suspension IP 100 mg per 5ml,concentration or non-mg unit
+1549,Cefixime Oral Suspension IP 25 mg per ml,concentration or non-mg unit
+1564,Cholecalciferol Chewable Tablets 60000 IU,concentration or non-mg unit
+1569,Ciprofloxacin 0.3% w/v and Dexamethasone 0.1% w/v Eye/Ear Drops,concentration or non-mg unit
+1572,Clindamycin 1%w/w and Nicotinamide 4%w/w Gel,concentration or non-mg unit
+1575,Clobetasol Propionate 0.05%w/w and Gentamicin 0.1%w/w Cream,concentration or non-mg unit
+1576,Clobetasol Propionate 0.05%w/w and Miconazole Nitrate 2%w/w Cream,concentration or non-mg unit
+1577,Clobetasol Propionate 0.05%w/w and Neomycin Sulphate 0.5%w/w Cream,concentration or non-mg unit
+1578,Clobetasol Propionate 0.05%w/w and Salicylic Acid 3%w/w Ointment,concentration or non-mg unit
+1579,Clobetasol Propionate 0.05%w/w and Salicylic Acid 6%w/w Ointment,concentration or non-mg unit
+1580,"Clobetasol Propionate 0.05%w/w, Gentamicin 0.1%w/w and Miconazole Nitrate 2%w/w Cream",concentration or non-mg unit
+1582,Clotrimazole 1% w/v and Selenium Sulfide 2.5% w/v Suspension,concentration or non-mg unit
+1583,Clotrimazole Mouth Paint 1% w/v,concentration or non-mg unit
+1584,Coenzyme Q10 (Ubidecarenone) and L-Carnitine Tablets,no mg/mcg/g strength
+1585,Colistimethate Sodium for Injection IP 1 Million IU,concentration or non-mg unit
+1586,Colistimethate Sodium for Injection IP 4.5 Million IU,concentration or non-mg unit
+1587,Colistin Sulphate Oral Suspension IP 12.5 mg per 5ml,concentration or non-mg unit
+1588,"Collagen Peptide(Type I) 40mg, Sodium Hyaluronate 30mg, Chondroitin Sulfate 200mg and Vitamin C 35mg Tablets",mrp missing or 0
+1594,"Diclofenac Diethylamine 1.16% w/w, Thiocholchicoside 0.125% w/w, Linseed Oil 3% w/w, Methylsalicylate 10% w/w and Menthol 5% w/w Gel",concentration or non-mg unit
+1598,"Pancreatin 170 mg (containing 15000 units of Amylase activity, 4000 units of Lipase activity, 15000 units of Protease activity) and Sodium Tauroglycocholate 65mg Digestive Enzyme Tablets",concentration or non-mg unit
+1603,Dorzolamide 2% w/v and Timolol 0.5% w/v Eye Drops IP,concentration or non-mg unit
+1604,Dorzolamide Eye Drops IP 2% w/v,concentration or non-mg unit
+1623,Fexofenadine Hydrochloride Suspension (30mg/5ml),concentration or non-mg unit
+1625,Fluticasone Propionate Cream IP 0.05%,concentration or non-mg unit
+1635,Framycetin Skin Cream 1 %,mrp missing or 0
+1636,Fungal Diastase with Carminatives Syrup,no mg/mcg/g strength
+1637,"Fungal Diastase 180mg, Papain 60mg and Activated Charcoal 75mg Tablets",mrp missing or 0
+1638,Fusidic Acid 2% w/w and Betamethasone Valerate 0.1% w/w Cream,concentration or non-mg unit
+1643,Glargine 100 IU Pre-filled Disposable Pen,concentration or non-mg unit
+1659,Human Normal Immunoglobulin for Intravenous use IP 5%,concentration or non-mg unit
+1660,Human Normal Immunoglobulin IP 16.5% (For IM use),mrp missing or 0
+1661,Hydroxypropylmethylcellulose Eye Drop 0.3% w/v,concentration or non-mg unit
+1669,Isosorbide 20mg and Hydralazine 37.5mg Tablets,mrp missing or 0
+1672,Ketoconazole Soap 2%,concentration or non-mg unit
+1675,L- Ornithine L-Aspartate Infusion 5gm per 10ml,concentration or non-mg unit
+1678,"L-carnitine 340mg, Ubidecarenone 50mg, Zinc 5mg, Lycopene 2.5mg and Astaxanthin 8mg Tablets",mrp missing or 0
+1684,Levodopa 100mg and Carbidopa 25mg Tablets IP,mrp missing or 0
+1687,Levosalbutamol 100mcg and Beclomethasone 50mcg Rotacaps,mrp missing or 0
+1692,Levosalbutamol Respules 0.63mg per 2.5ml,concentration or non-mg unit
+1703,"Metadoxine 500mg, Silymarin 140mg, L- Ornithin L- Aspartate 150mg Tablets",mrp missing or 0
+1707,Metoprolol Succinate extended release capsules IP 50mg,mrp missing or 0
+1709,Minoxidil Solution 5%,concentration or non-mg unit
+1710,Minoxidil 5% and Finasteride 0.1% Topical Solution,concentration or non-mg unit
+1712,"Janaushadhi Mosquito Repellent Cream (N, N-Diethyl Benzamide 12% w/w Mosquito Repellent Cream)",concentration or non-mg unit
+1717,"Neomycin 3400IU, Polymyxin B Sulfates 5000IU and Bacitracin Zinc 400IU Ophthalmic Ointment",no mg/mcg/g strength
+1739,Pancreatin Capsules 10000,no mg/mcg/g strength
+1740,Pancreatin Capsules 25000,no mg/mcg/g strength
+1742,Paracetamol Infusion IP 1 gm per 100 ml,concentration or non-mg unit
+1743,Paracetamol Drops 100 mg per ml,concentration or non-mg unit
+1761,Pirfenidone Tablets IP 200mg,mrp missing or 0
+1762,Calcium Polystyrene Sulphonate Powder 15g per sachet,no mg/mcg/g strength
+1777,Ranitidine Syrup IP 75 mg per 5ml,concentration or non-mg unit
+1782,"Rosehip Extract 275mg, Devil's Claw Extract (20%) 100mg and Boswellia serrata Extract (65%) 307.5mg Capsules",concentration or non-mg unit
+1795,"Salicylic acid 1.15%w/w, Dithranol 1.15%w/w and Coal Tar 5.3%w/w Ointment",concentration or non-mg unit
+1797,Saroglitazar Tablets 4mg,mrp missing or 0
+1805,Sodium Valproate Oral solution IP 200mg per 5ml,concentration or non-mg unit
+1810,Tacrolimus Ointment 0.1% w/w,concentration or non-mg unit
+1817,Terbinafine Hydrochloride Cream IP 1% w/w,concentration or non-mg unit
+1821,Tiotropium Bromide Inhalation 9mcg per actuation,concentration or non-mg unit
+1829,Travoprost Ophthalmic Solution IP 0.004%w/v,concentration or non-mg unit
+1841,Vitamin D3 Oral Solution 60000 IU,concentration or non-mg unit
+1842,Vitamine B Complex injection (IM/IV) Use,mrp missing or 0
+1846,Zoledronic Acid Injection IP 4 mg per vial,no mg/mcg/g strength
+1848,Etophyllin 84.7mg and Theophylline 25.3mg Injection per ml,concentration or non-mg unit
+1856,Disodium Hydrogen Citrate Syrup 1.53gm per 5ml,concentration or non-mg unit
+1857,Citric Acid 334mg and Potassium Citrate 1100mg Syrup per 5ml,concentration or non-mg unit
+1859,Disodium Hydrogen Citrate Syrup 1.37gm per 5ml,concentration or non-mg unit
+1875,Azithromycin Eye Drops 1% w/v,concentration or non-mg unit
+1876,Betaxolol Eye Drops IP 0.5% w/v,concentration or non-mg unit
+1877,Brinzolamide Ophthalmic Suspension IP 1% w/v,concentration or non-mg unit
+1878,Bromfenac 0.09% w/v and Moxifloxacin 0.5% w/v Eye Drops,concentration or non-mg unit
+1879,Chloramphenicol 0.5% w/v and Dexamethasone 0.1% w/v Eye/Ear Drops,concentration or non-mg unit
+1881,Gatifloxacin 0.3% w/v and Dexamethasone 0.1% w/v Eye Drops,concentration or non-mg unit
+1882,Gatifloxacin 0.3 % w/v and Prednisolone 1% w/v Eye Drops,concentration or non-mg unit
+1883,Gentamicin 0.3% w/v and Dexamethasone 0.1% w/v Eye Drops,mrp missing or 0
+1884,Homatropine Hydrobromide Eye Drops IP 2% w/v,concentration or non-mg unit
+1886,Levofloxacin Eye Drops 0.5 % w/v,concentration or non-mg unit
+1887,Moxifloxacin 0.5% w/v and Dexamethasone 0.1% w/v Eye Drops,concentration or non-mg unit
+1888,Natamycin Ophthalmic Suspension IP 5% w/v,concentration or non-mg unit
+1890,Arteether Injection 75mg per ml,concentration or non-mg unit
+1907,Amitriptyline Hydrochloride Tablets IP 5 mg,mrp missing or 0
+1930,Citicoline Injection IP 250mg per ml,concentration or non-mg unit
+1954,Phenytoin Injection IP 100mg per 2 ml,concentration or non-mg unit
+1960,Aloe Vera 10% W/W and Vitamin E 1% W/W Moisturising Cream,concentration or non-mg unit
+1964,Biphasic Insulin Lispro Injection IP 100IU per ml (25:75),mrp missing or 0
+1965,Insulin Aspart Injection IP 100IU per ml,mrp missing or 0
+1973,"Amoxycillin 200Mg , Clavulanic Acid 28.5Mg And Lactic Acid Bacillus 30 Million Spore Dry syrup",mrp missing or 0
+1974,"Amoxycillin 250mg, Cloxacillin 250mg And Lactic Acid Bacillus 100 Million Spore Capsules",mrp missing or 0
+1975,"Amoxycillin 125Mg , Cloxacillin 125Mg And Lactic Acid Bacillus 60 Million Spore Tablets",mrp missing or 0
+1979,Cefdinir Oral Suspension IP 125mg per 5ml,concentration or non-mg unit
+1984,Cefprozil Oral Suspension 125mg per 5ml,concentration or non-mg unit
+1985,Cefprozil Oral Suspension 250mg per 5ml,concentration or non-mg unit
+1992,"Bacitracin 400 IU, Neomycin 3400 IU and Polymyxin B 5000 IU Opthalmic Ointment",concentration or non-mg unit
+1993,Glycolic Acid 1% w/w and Aloe Vera 5% w/w Face Wash,concentration or non-mg unit
+1994,"Glycolic Acid 1% w/w, Aloe Vera 5% w/w and Salicylic Acid 2% w/w Facewash",mrp missing or 0
+1995,Selenium Sulphide Shampoo 1% w/w,concentration or non-mg unit
+2005,Potassium Nitrate Toothpaste 5% w/w,concentration or non-mg unit
+2020,Desmopressin Tablets 0.1 mg,mrp missing or 0
+2024,Ropinirole Tablets IP 4 mg,mrp missing or 0
+2025,Bimatoprost 0.03% w/v and Timolol 0.5% w/v Ophthalmic Solution,concentration or non-mg unit
+2031,Sofosbuvir 400mg and Velpatasvir 100mg Tablets,mrp missing or 0
+2033,Sodium Hyaluronate Eye Drops 0.1% w/v,concentration or non-mg unit
+2035,Potassium Citrate 1100 mg and Magnesium Citrate 375 mg and Pyridoxine Hydrochloride 20mg Syrup per 5ml,concentration or non-mg unit
+2043,Domperidone 10mg and Paracetamol 325mg Tablets,mrp missing or 0
+2047,Cholecalciferol Soft Gelatin Capsule 60000 IU,concentration or non-mg unit
+2052,Atorvastatin 10mg And Cholecalciferol 1000 IU Tablet,concentration or non-mg unit
+2055,Halobetasol Propionate Ointment 0.05% w/w,concentration or non-mg unit
+2056,"Chlorhexidine Gluconate 1% w/w, Metronidazole 1% w/w and Lidocaine 2% w/w dental Gel",concentration or non-mg unit
+2058,"Ofloxacin 0.3% w/v, Dexamethasone 0.1% w/v, Benzalkonium Chloride (As Preservative) 0.005% w/v Eye Drops",concentration or non-mg unit
+2059,Povidone Iodine Gargle 2% w/v,concentration or non-mg unit
+2065,Lopinavir and Ritonavir Tablets IP (200mg + 50mg),"salt/strength count mismatch (0 names, 2 strengths)"
+2066,Lignocaine Hydrochloride Injection IP (20ml),no mg/mcg/g strength
+2077,Benzoyl Peroxide Gel IP 2.5% w/w,concentration or non-mg unit
+2078,Bifonazole IP 1% w/w Cream,concentration or non-mg unit
+2081,Calcipotriol 0.005% and Clobetasol Propionate 0.05 % Ointment,concentration or non-mg unit
+2083,"Calcium Citrate Malate 250mg , Vitamin D3 100IU and Folic Acid 50mcg Tablets","salt/strength count mismatch (1 names, 2 strengths)"
+2085,Carbidopa 10mg and Levodopa 100mg Tablets IP,mrp missing or 0
+2086,"Carica papaya leaf Extract 1100mg, Goat Milk 250mg and Tinospora Cordifolia 250mg Extract Tablets",mrp missing or 0
+2087,Papaya Leaf Extract 1100mg Tablets,mrp missing or 0
+2095,Clotrimazole 1% w/v and Lignocaine Hydrochloride 2% w/v Ear Drops,concentration or non-mg unit
+2103,Diclofenac Sodium Suppositories 100mg,mrp missing or 0
+2108,Frusemide 20mg and Spironolactone 25mg Tablets,mrp missing or 0
+2110,Isosorbide Mononitrate Sustained release Tablets 50mg,mrp missing or 0
+2112,Ketorolac Tromethamine Ophthalmic Solution 0.4% w/v,mrp missing or 0
+2119,Miconazole Nitrate Cream IP 2% w/w,concentration or non-mg unit
+2120,Mometasone Aqueous Nasal Spray IP 0.05%w/v (nasal suspension in a pressurise container),concentration or non-mg unit
+2130,"Potassium Magnesium Citrate 978mg, D-Mannose 300mg with Cranberry extract 200mg Sachet",mrp missing or 0
+2131,Prednisolone Sodium Phosphate Eye Drops IP 1%w/v,concentration or non-mg unit
+2146,Combikit of Eplerenone Tablets 25mg and Torsemide Tablets IP 10mg,mrp missing or 0
+2149,"Pre & Pro-Biotic Capsules (Bacillus Mesentericus - 2M, Clostridium Butyricum - 4M, Lactobacillus Sporogenes - 100M, Streptococcus Faecalis - 60M)",no mg/mcg/g strength
+2152,Beclomethasone Dipropionate 100mcg Rotacaps IP,mrp missing or 0
+2162,Eberconazole Cream 1% w/w,concentration or non-mg unit
+2165,Evogliptin 5mg and Metformin Hydrochloride Sustained Release 1000mg Tablets,mrp missing or 0
+2166,Evogliptin 5mg and Metformin Hydrochloride Sustained Release 500mg Tablets,mrp missing or 0
+2167,Evogliptin Tartarate 5mg Tablets,mrp missing or 0
+2171,Glucosamine Sulphate 1500mg Tablets,mrp missing or 0
+2172,Di-Hydralazine Hydrochloride 25mg Tablets USP,mrp missing or 0
+2175,Iron Sucrose Injection,no mg/mcg/g strength
+2178,Meloxicam 7.5mg Tablets BP,mrp missing or 0
+2179,Meloxicam 15mg Tablets BP,mrp missing or 0
+2183,Metolazone 2.5mg Tablets IP,mrp missing or 0
+2184,Moxifloxacin 0.5 %w/v and Prednisolone Acetate 1%w/v Eye Drops,concentration or non-mg unit
+2191,Progesterone 100mg/2ml Injection IP,mrp missing or 0
+2193,Remogliflozin Etabonate 100mg and Vildagliptin 50mg Tablets,mrp missing or 0
+2194,Remogliflozin Etabonate 100mg and Metformin Hydrochloride 1000mg Tablets,mrp missing or 0
+2195,Remogliflozin Etabonate 100mg Tablets,mrp missing or 0
+2196,Remogliflozin Etabonate Tablets 100mg and Metformin Hydrochloride 500mg Tablets,mrp missing or 0
+2199,Ropinirole Tablets 0.25mg,mrp missing or 0
+2205,Verapamil Hydrochloride Prolonged Release 120mg Tablets IP,mrp missing or 0
+2216,"Guaifenesin 50mg, Terbutaline 1.25 mg and Ambroxol 30 mg Syrup per 5ml (Suger free)",concentration or non-mg unit
+2217,"Guaifenesin 100mg, Terbutaline 1.25 mg and Ambroxol 15mg Syrup per 5ml (Suger free)",concentration or non-mg unit
+2221,Alpha Ketoanalouge and Essential Amino Acid Tablets,no mg/mcg/g strength
+2229,Amorphous Hydrogel Wound Dressing with Colloidal Silver,mrp missing or 0
+2238,Protein Powder (100% Whey Protein) 1 kg (2.2 lbs) Jar,concentration or non-mg unit
+2239,Cereal Based Foods Products (for Baby above 6 months),mrp missing or 0
+2240,Diabetes Care Protein Powder,no mg/mcg/g strength
+2241,Renal care protein powder (Low Protein),no mg/mcg/g strength
+2242,Renal care protein powder for dialysis patients (High Protein),no mg/mcg/g strength
+2243,Oral Rehydration Salt (Liquid form),no mg/mcg/g strength
+2244,Janushadhi Madhurak (Stevia Natural Sweetener (Liquid)),no mg/mcg/g strength
+2245,Janushadhi Madhurak (Stevia Natural Sweetener (Tablets/Pellets)),no mg/mcg/g strength
+2248,"Janaushadhi Poshan (Malt based food with Cocoa, 30gm)",salt name not recognisable
+2251,Recombinant Human Tissue type Plasminogen Activator Injection 20mg (Alteplase),mrp missing or 0
+2252,Recombinant Human Tissue type Plasminogen Activator Injection 50mg (Alteplase),mrp missing or 0
+2253,Bisacodyl Suppositories IP 5mg,mrp missing or 0
+2254,Caffeine Citrate Injection 20mg/ml,concentration or non-mg unit
+2257,Rituximab 100mg/10ml Injection,concentration or non-mg unit
+2258,Rituximab 500mg/50ml Injection,concentration or non-mg unit
+2259,Salicylic Acid 1% w/v Foaming Facewash,concentration or non-mg unit
+2260,Salicylic Acid 3% powder,mrp missing or 0
+2261,Salicylic Acid 2% w/v Foaming Facewash,concentration or non-mg unit
+2262,Somatotropin 4 IU (Recombinant Human Growth Hormone) Powder for Injection,mrp missing or 0
+2263,Thiamine Hydrochloride Injection IP 100mg/ml,concentration or non-mg unit
+2265,Multivitamin Syrup Chocolate Flavour,mrp missing or 0
+2267,Nicotine Oral Disintegrating Strips 4mg,mrp missing or 0
+2271,Vitamin D3 60000 IU Oral Disintegrating Strips,concentration or non-mg unit
+2278,"Vitamin C Effervescent Tablets (Vitamin C 1000mg, Vitamin D3 400 IU, Zinc 10mg)",mrp missing or 0
+2279,Nandrolone Decanoate Injection IP 50mg/ml,concentration or non-mg unit
+2280,Dextromethorphan Hydrobromide Lozenges 5mg,mrp missing or 0
+2281,"Vitamin A 600mcg, Vitamin C 500mg, Vitamin D3 1000 IU and Zinc 50mg Chewable Tablets",mrp missing or 0
+2282,"Para Aminobenzoic Acid100mg, Calcium Pant 100mg, Niacinamide12mg, L-Arginine50mg L-Cysteine50mg, DL-Methionine40mg, L-Lysine20mg, Zinc25mg, Inositol 10mg, Biotin10mg, Ferrous10mg, Copper2mg Tablets",mrp missing or 0
+2285,"Myo-Inositol 1000mg, L-Methyl Folate 100mcg, Vitamin D3 1000 IU, Acetylcysteine 600mg, L-Arginine 100mg Tablets",mrp missing or 0
+2286,Adapalene 0.1% w/w and Benzoyl Peroxide 2.5% w/w Gel,concentration or non-mg unit
+2287,Alogliptin 25mg Tablets,mrp missing or 0
+2288,Armodafinil 50mg Tablets,mrp missing or 0
+2294,Brinzolamide 10mg and Brimonidine 2mg Ophthalmic Suspension 5ml,mrp missing or 0
+2296,"Calcitriol 0.25mcg, Calcium Carbonate 500mg, Vitamin K27 45mcg, Methylcobalamin 1500mcg, Zinc 7.5mg, Magnesium 50mg and L- Methylfolate 800mcg Capsules",strength below 0.001 mg (saltKey rounds to 3 decimals)
+2297,"Calcium (Calcium Carbonate) 1250mg, Vitamin D3 2000 IU, Mecobalamin (Vitamin B12) 1500mcg, L-Methylfolate Calcium (Vitamin B9) 1mg, Pyridoxal-5-Phosphate (Vitamin B6) 20mg Tablets",concentration or non-mg unit
+2298,"Calcium Citrate 1000mg, Magnesium 100mg, Zinc 4mg and Vitamin D3 200 IU Tablets",concentration or non-mg unit
+2299,Nadifloxacin 1% w/w and Clobetasol Propionate 0.05% 10 gm skin cream,concentration or non-mg unit
+2309,"Paradichlorobenzene (2% w/v), Chlorbutol (5% w/v), Turpentine Oil (15% w/v) and Lidocaine (2% w/v) Ear drop",concentration or non-mg unit
+2312,Empagliflozin 10mg and Linagliptin 5mg Tablets,mrp missing or 0
+2314,Flurbiprofen 0.03% w/v Eye Drop 5ml,concentration or non-mg unit
+2317,Fluromethalone 0.1% w/v Eye Drop 5ml,concentration or non-mg unit
+2318,"Tannic Acid Glycerin 27% w/v, Potassium Iodide 0.05% w/v, Iodine 0.03% w/v, Menthol 0.05% w/v and Thymol 0.033% w/v with Glycerine Mouth Paint",mrp missing or 0
+2319,Ketorolac (0.5% W/V) and Moxifloxacin (0.5% W/V) Eye Drops,concentration or non-mg unit
+2320,Lactic Acid 1.2% W/V Intimate Hygiene Wash,concentration or non-mg unit
+2322,"Lidocaine (3% W/W), Calcium Dobesilate (0.25% W/W), Hydrocortisone (0.25% W/W), Phenylephrine (0.1% W/W), Zinc Oxide (5% W/W), Troxerutin (2% W/W) Cream",mrp missing or 0
+2323,Lithium Carbonate Tablets IP 300mg,mrp missing or 0
+2324,"L-Methylfoate Calcium 0.5mg, Vit K2 10mcg, Vit D 400 IU, Methylcobalamin 1500mcg, Pyridoxal-5-Phosphate 1.5mg, Lycopene 5000mcg, Calcium Citrate Malate 250mg Tablets",mrp missing or 0
+2327,"Omega 3 Fatty Acid 500mg, EPA 150mg, DHA 100mg, Bilberry Extract 50mg, Lutein 20% & Zeaxanthin 4%- 25mg, Beta carotene 4.8mg, Vitamin D3 10mcg Capsules",concentration or non-mg unit
+2329,Midazolam 0.5mg Nasal Spray,mrp missing or 0
+2331,Nadifloxacin 1% w/w cream,concentration or non-mg unit
+2337,Olopatadine Hydrochloride 0.4% w/v and Ketorolac 0.1 % w/v Ophthalmic Solution,mrp missing or 0
+2339,Polyethylene Glycol 400- 0.4% w/v and Propylene Glycol 0.3% w/v Ophthalmic solution,mrp missing or 0
+2343,Procyclidine 2.5mg Tablets,mrp missing or 0
+2345,"Pyridoxine-3mg, Niacinamide-50mg, Folic Acid-1.5mg, Lactic Acid Bacillus 4 million spores Capsules",mrp missing or 0
+2355,Trazodone Hydrochloride 50mg Tablets,mrp missing or 0
+2359,Venlafaxine Prolonged Release Capsules 150mg,mrp missing or 0
+2365,Ketoconazole Shampoo 2 % w/v (30ml Pouch),concentration or non-mg unit
+2366,Melatonin 5mg Tablets,mrp missing or 0
+2367,Methimazole 10mg Tablets,mrp missing or 0
+2379,Madhu (Makshik) 500g,mrp missing or 0
+2381,Chyawanprash Special 1Kg Jar,no mg/mcg/g strength
+2382,Aceclofenac 200mg and Cyclobenzaprine 15mg Sustained Release Tablets,mrp missing or 0
+2383,Aceclofenac 100mg and Tizanidine 2mg Tablets,mrp missing or 0
+2384,Amorolfine Nail Lacquer 5.0% w/w,mrp missing or 0
+2387,Atorvastatin (10mg) + Aspirin (75mg) + Ramipril (5mg) Capsule,mrp missing or 0
+2388,Atorvastatin (10mg) + Fenofibrate (160mg) + Ezetimibe (10mg) Tablets,mrp missing or 0
+2391,Azelaic acid 10% w/w and Benzoic acid 0.2% w/w (as preservative) Cream,concentration or non-mg unit
+2395,Baricitinib Tablets 4mg,mrp missing or 0
+2396,Benedipine (4mg) + Telmisartan (40mg) + Chlorthalidone (6.25mg) Tablets,"salt/strength count mismatch (0 names, 3 strengths)"
+2399,Bortezomib 2.5mg powder for Injection,mrp missing or 0
+2400,Caffeine (30mg) + Diphenhydramine (25mg) + Paracetamol (500mg) + Phenylephrine (5mg) Tablets,"salt/strength count mismatch (0 names, 4 strengths)"
+2401,Carbimazole Tablets IP 20mg,mrp missing or 0
+2402,Cefadroxil Oral Suspension IP 125mg per 5ml (dry syrup),mrp missing or 0
+2404,Ciclopirox Olamine Cream 1% w/v,concentration or non-mg unit
+2405,Ciclopirox Olamine Nail Lacquer 8% w/v,mrp missing or 0
+2407,Conjugated Estrogens 0.625mg Tablets,mrp missing or 0
+2408,Crizotinib Capsules 250mg,mrp missing or 0
+2414,"Diclofenac Diethylamine 1.16% w/w, Sesame Oil 2.50% w/w, Linseed Oil 0.50% w/w, Methylsalicylate 10% w/w and Menthol 5% w/w Gel",concentration or non-mg unit
+2419,Ezetimibe Tablets IP 5mg,mrp missing or 0
+2420,Faropenem (200mg) + Clavulanic Acid (125mg) Tablets,"salt/strength count mismatch (0 names, 2 strengths)"
+2421,Fusidic Acid 2%w/w and Hydrocortisone Acetate Cream 1% w/w,concentration or non-mg unit
+2422,"Glycolic Acid 2% w/v, Salicylic acid 1% w/v, Niacinamide 0.5%w/v, Licorice Extract 1% w/v, Vitamin E 0.2% w/v and Aloe Vera 1% w/v Face Wash",mrp missing or 0
+2423,Hydrocortisone Acetate Cream IP 1% w/w,concentration or non-mg unit
+2424,Itraconazole (1% w/w) Gel,concentration or non-mg unit
+2425,Ivermectin Cream 1% w/w,concentration or non-mg unit
+2429,Levodopa 200mg and Carbidopa 50mg Prolonged Release Tablets IP,mrp missing or 0
+2433,Luliconazole Cream IP 1% w/w 30gm,concentration or non-mg unit
+2434,Macitentan Tablets 10mg,mrp missing or 0
+2435,Mebendazole Oral Suspension 100mg per ml,mrp missing or 0
+2436,Mebeverine (135mg) + Chlordiazepoxide (5mg) Tablets,"salt/strength count mismatch (0 names, 2 strengths)"
+2439,Metoclopramide Hydrochloride Syrup IP 5mg per 5ml,mrp missing or 0
+2441,Metronidazole (1% w/w) + Povidone Iodine (5% w/w) Ointment,concentration or non-mg unit
+2445,Nebivolol 2.5mg + Amlodipine 2.5mg Tablets,mrp missing or 0
+2450,Ozenoxacin Cream 1% w/w,concentration or non-mg unit
+2451,Ozenoxacin Lotion 2% w/w,concentration or non-mg unit
+2454,Penicillin G Tablets 400000 IU,mrp missing or 0
+2455,Penicillin G Tablets 800000 IU,mrp missing or 0
+2456,Pepsin (12.50g) + Alpha-amylase (18.75mg) Capsules,mrp missing or 0
+2460,Ramipril Tablets IP 1.25mg,mrp missing or 0
+2461,Remogliflozin Etabonate 100mg and Teneligliptin 10mg Tablets,mrp missing or 0
+2462,"Remogliflozin Etabonate 100mg, Vildagliptin 50mg and Metformin Hydrochloride 500mg Tablets",mrp missing or 0
+2486,Travoprost 40mcg and Timolol 5mg Eye Drops,mrp missing or 0
+2491,Cetirizine Tablets IP 5mg,mrp missing or 0
+2493,Povidone- Iodine Solution IP 10 % w/v,concentration or non-mg unit
+2496,Pantoprazole 40mg and Domperidone 10mg Capsules,mrp missing or 0
+2499,"Aceclofenac 1.00% w/w, Menthol 5.00% w/w Spray",mrp missing or 0
+2500,"Aceclofenac 1.5% w/w gel, 30g",mrp missing or 0
+2501,Ambrisentan Tablets 10mg,mrp missing or 0
+2502,Ambrisentan Tablets 5mg,mrp missing or 0
+2503,Janaushadhi Antiseptic Bandage Spray (Cetrimide 0.10% w/w with Lidocaine 1.0% w/w Spray),concentration or non-mg unit
+2504,Azilsartan Medoxomil Tablets 20mg,mrp missing or 0
+2506,Benzoic acid 6% w/w and Salicylic acid 3% w/w IP Ointment,concentration or non-mg unit
+2507,Betamethasone Sodium Phosphate 0.1% w/v and Neomycin Sulphate 0.5% w/v Eye/Ear Drops,mrp missing or 0
+2508,Betamethasone Sodium Phosphate 0.1% w/v and Ofloxacin 0.3% w/v Eye/Ear Drops,mrp missing or 0
+2510,Janaushadhi Burn Relief Spray (Lidocaine 3% w/w and Benzethonium 0.20% w/w Spray),mrp missing or 0
+2511,"Calamine 8% w/w, Aloe Vera Gel 10% w/w, Light Liquid Paraffin 10% w/w Lotion",concentration or non-mg unit
+2512,"Calcium aspartate (500mg), Calcium Orotate (500mg), Calcitriol (0.25mcg), Minerals and Vitamins Tablets","salt/strength count mismatch (0 names, 3 strengths)"
+2513,Calcium Citrate and Vitamin D3 Chewable Tablets,no mg/mcg/g strength
+2515,"Chlorhexidine Gluconate 0.2% w/v, Sodium Fluoride 0.05% w/v and Zinc Chloride 0.09% w/v Mouthwash (Sugar Free)",concentration or non-mg unit
+2516,"Chloroxylenol 4.80% w/v, Terpineol 9% v/v, Absolute Alcohol 13.10% v/v Liquid",concentration or non-mg unit
+2517,Citicoline Syrup 500mg per 5ml,mrp missing or 0
+2518,Clotrimazole Vaginal Gel 2% w/w,concentration or non-mg unit
+2519,Combi kit of Torasemide 20mg Tablets and Eplerenone 25mg Tablets,mrp missing or 0
+2520,Combipack of Ambrisentan 5mg and Tadalafil 20mg Tablets,mrp missing or 0
+2533,Deflazacort oral Suspension 6mg per 5ml,concentration or non-mg unit
+2534,Denosumab (r-DNA origin) 60mg/ml in Pre-filled Syringe,concentration or non-mg unit
+2535,Diclofenac 200mg Transdermal patch,mrp missing or 0
+2536,"Diclofenac Diethylamine 1.16% w/w, Sesame oil 2.5% w/w, Linseed oil 0.5% w/w, Methyl Salicylate 10% w/w & Menthol 5% w/w Gel",mrp missing or 0
+2537,"Diclofenac Sodium 2% w/v, Methyl Salicylate 10% w/v, Menthol 5%, Absolute alcohol 10% v/v Spray",concentration or non-mg unit
+2540,Drotaverine Hydrochloride Injection 40mg per 2ml,concentration or non-mg unit
+2541,Duloxetin Hydrochloride (Delayed Release) 20mg and Mecobalamin 1.5mg Capsules,mrp missing or 0
+2542,Duloxetin Hydrochloride (Delayed Release) 30mg and Mecobalamin 1.5mg Capsules,mrp missing or 0
+2543,Ebastine 10mg and Phenylephrine 10mg Tablets,mrp missing or 0
+2544,Efonidipine Hydrochloride Ethanolate 20mg Tablets,mrp missing or 0
+2546,Empagliflozin 25mg and Linagliptin 5mg Tablets,mrp missing or 0
+2547,Entacapone Tablets IP 200mg,mrp missing or 0
+2551,Etizolam Controlled release Tablets IP 1.5mg,mrp missing or 0
+2553,Feracrylum 1% w/w Gel,concentration or non-mg unit
+2554,"Feracrylum 3% w/w, Centbucridine 0.5% w/w Gel",concentration or non-mg unit
+2555,Ferric Carboxymaltose Injection 50mg/ml,concentration or non-mg unit
+2556,Fluconazole Dusting Powder 2% w/w,mrp missing or 0
+2557,"Fluocinolone acetonide 0.01% w/w, Miconazole 2% w/w and Neomycin 0.5% w/w ointment, 10g",mrp missing or 0
+2558,"Janaushadhi Footcare Cream (Urea 10% w/w, Lactic acid 10% w/w, Propylene Glycol 10% w/w, Light Liquid Paraffin 10% w/w)",concentration or non-mg unit
+2559,Frusemide 40mg and Amiloride 5mg Tablets,mrp missing or 0
+2560,Frusemide 40mg and Potassium Chloride 600mg (CR) Tablets,mrp missing or 0
+2562,"Gabapentin 6% w/w, Lignocaine 5% w/w and Baclofen 2% w/w gel",concentration or non-mg unit
+2563,"Hydroquinone 2% w/w, Tretinoin 0.05% w/w and Fluocinolone acetonide 0.01% w/w Cream",mrp missing or 0
+2564,"Hydroquinone 4% w/w, Tretinoin 0.05% w/w and Fluocinolone acetonide 0.01% w/w cream, 20g",mrp missing or 0
+2565,Hydroxyzine Hydrochloride Drops 6mg per ml,concentration or non-mg unit
+2566,Hydroxyzine Hydrochloride Syrup 10mg per 5ml,concentration or non-mg unit
+2567,Ibuprofen Oral Suspension 100mg/5ml,concentration or non-mg unit
+2570,Imeglimin Hydrochloride Tablets 1000mg,mrp missing or 0
+2572,Indacaterol 150mcg and Mometasone Furoate 160mcg Powder for Inhalation,mrp missing or 0
+2573,Indacaterol 150mcg and Mometasone Furoate 320mcg Powder for Inhalation,mrp missing or 0
+2574,Indacaterol 150mcg and Mometasone Furoate 80mcg Powder for Inhalation,mrp missing or 0
+2575,Ipratropium Bromide Inhaler 20mcg,mrp missing or 0
+2576,Itraconazole Dusting Powder 1% w/w,mrp missing or 0
+2578,Ketoconazole 2% w/v and Zinc Pyrithione 1% w/v Shampoo,concentration or non-mg unit
+2579,Ketoconazole Dusting Powder 2% w/w,concentration or non-mg unit
+2580,Ketoprofen 2.5% Gel,mrp missing or 0
+2582,Latanoprost 50mcg and Timolol Maleate 5mg Opthalmic solution,mrp missing or 0
+2583,Leucovorin Calcium Tablets IP 15mg,mrp missing or 0
+2586,Levocloperastine 20mg and Chlorpheniramine Maleate 4mg per 5ml Oral suspension.,concentration or non-mg unit
+2587,Levocloperastine Oral Suspension 20mg per 5ml,concentration or non-mg unit
+2588,"Levodopa 100mg , Carbidopa 25mg and Entacapone 200mg Tablets IP",mrp missing or 0
+2589,"Levodopa 150mg , Carbidopa 37.5mg and Entacapone 200mg Tablets IP",mrp missing or 0
+2590,"Levodopa 50mg, Carbidopa 12.5mg and Entacapone 200mg Tablets IP",mrp missing or 0
+2591,Lignocaine (Lidocaine) Hydrochloride 1.5% w/w and Nifedipine 0.3% w/w Cream,concentration or non-mg unit
+2592,Lignocaine (Lidocaine) Hydrochloride 2.5% w/w and Prilocaine 2.5% w/w Gel,mrp missing or 0
+2594,"Lignocaine 4% w/w, Metronidazole 1% w/w and Sucralfate 7% w/w Cream",concentration or non-mg unit
+2595,Linagliptin 2.5mg and Dapagliflozin 10mg Tablets,mrp missing or 0
+2596,Linagliptin 2.5mg and Dapagliflozin 5mg Tablets,mrp missing or 0
+2599,Linagliptin 5mg and Dapagliflozin 5mg Tablets,mrp missing or 0
+2602,Methotrexate Injection IP 25mg/ml,mrp missing or 0
+2603,Methotrexate Injection IP 50mg/2ml,mrp missing or 0
+2604,Metronidazole 2% w/w and Mupirocin 2% w/w Ointment,concentration or non-mg unit
+2605,"Miconazole Nitrate 20mg, Mometasone Furoate 1mg and Nadifloxacin 10 mg cream",mrp missing or 0
+2608,"Janaushadhi Mouth Ulcer Gel (Choline Salicylate 8.7% w/w, Lignocaine Hydrochloride 2% w/w & Benzalkonium Chloride 0.01% w/w)",concentration or non-mg unit
+2609,Naftifine Hydrochloride Cream 2% w/w,concentration or non-mg unit
+2610,"Neomycin Sulphate 3400 Units, Polymyxin B Sulfate 5000 units and Bacitracin Zinc 400 Units Powder",concentration or non-mg unit
+2611,Neostigmine Methylsulphate Injection IP 0.5mg/ml,concentration or non-mg unit
+2612,Neostigmine Methylsulphate Injection IP 2.5mg/ml,mrp missing or 0
+2616,Ofloxacin 100mg and Metronidazole 200mg per 5ml Oral Suspension,concentration or non-mg unit
+2617,"Janaushadhi Pain Relief Spray (Wintergreen Tel 20% w/w, karpura 10% w/w, turpentine Oil 10% w/w, Nilgiri ka Tel 6% w/w, Pudina ka Phool 4% w/w, Lavang ka Tel 1% w/w, Cinnamon Oil 0.5% w/w)",mrp missing or 0
+2618,Panitumumab 100mg Infusion,mrp missing or 0
+2619,Panitumumab 400mg Infusion,mrp missing or 0
+2620,"Papain 10mg, Fungal Diastase (Alpha Amylase 1:800) 20mg, Caraway oil 2mg, Anise Oil 2mg and Dil oil 2mg Oral Drops",mrp missing or 0
+2621,Papain 60mg and Fungal Diastase (Alpha Amylase 1:800) 75mg Syrup,mrp missing or 0
+2622,Potassium Nitrate 5% w/w and Sodium Monofluoro Phosphate 0.7% w/w Toothpaste Gel (Fresh-Mint Flavour),concentration or non-mg unit
+2623,Povidone Iodine IP 5% w/w Spray,mrp missing or 0
+2625,Rasagiline Tablets 0.5mg,mrp missing or 0
+2626,Rasagiline Tablets 1mg,mrp missing or 0
+2628,Selexipag Tablets 400mcg,mrp missing or 0
+2629,Sertaconazole Dusting Powder 2% w/w,mrp missing or 0
+2633,Strontium chloride hexahydrate 10% w/w Toothpaste,mrp missing or 0
+2634,"Surgical Spirit IP (Methyl Salicylate 0.5% v/v, Diethyl Pthalate 2% v/v & Castor Oil 2.5% v/v)",mrp missing or 0
+2639,Terbinafine Hydrochloride Dusting Powder 1% w/w,mrp missing or 0
+2640,"Throat Spray (Chamomile extract, peppermint oil, Sage oil, Pine Needle oil, Bergamot oil, Cineole oil, Methyl salicylate, Ethyl Alcohol, Propylene Glycol, Glycerin, Citric acid, Polysorbate 80, water)",mrp missing or 0
+2641,Tobramycin 0.3% w/v and Fluoromethalone 0.1% w/v Opthalmic Solution IP,mrp missing or 0
+2642,Tofacitinib 2.0% w/w Ointment,concentration or non-mg unit
+2648,Torasemide 10mg and Amiloride 5mg Tablets,mrp missing or 0
+2650,Tranylcypromine Tablets 10mg,mrp missing or 0
+2651,Triclofos oral Solution IP,mrp missing or 0
+2652,Tulobuterol Transdermal patch 0.5mg,mrp missing or 0
+2658,Amisulpride Tablets IP 25 mg,mrp missing or 0
+2659,Amisulpride Sustained Release Tablets 100 mg,mrp missing or 0
+2660,Amisulpride Sustained Release Tablets 200 mg,mrp missing or 0
+2661,Amisulpride Sustained Release Tablets 300 mg,mrp missing or 0
+2662,Amisulpride Sustained Release Tablets 400 mg,mrp missing or 0
+2663,Budesonide 160 mcg and Formoterol 4.5mcg Inhalation Powder,mrp missing or 0
+2669,Cariprazine Capsules 4.5 mg,mrp missing or 0
+2670,Cariprazine Capsules 6 mg,mrp missing or 0
+2671,Cefazolin Sodium Injection IP 250 mg,mrp missing or 0
+2672,Cefazolin Sodium Injection IP 500 mg,mrp missing or 0
+2673,Cefazolin Sodium Injection IP 1g,mrp missing or 0
+2674,Clindamycin Phosphate Gel 1%w/w,concentration or non-mg unit
+2675,Cyclobenzaprine Extended-release Capsules 15mg,mrp missing or 0
+2680,Dexchlorpheniramine Maleate Sustained Release Tablets 6mg,mrp missing or 0
+2681,Dexchlorpheniramine Maleate Tablets IP 2mg,mrp missing or 0
+2688,Feracrylum mouth wash/Gargle 1% w/v (Mint Flavour),concentration or non-mg unit
+2689,Feracrylum Sterile Antiseptic Solution 1% w/v,concentration or non-mg unit
+2690,Fluocinonide Topical Gel 0.05%w/w,mrp missing or 0
+2697,Itraconazole Eye drops 1% w/v,mrp missing or 0
+2698,Levocetirizine Orally Disintegrating Strips 2.5 mg,mrp missing or 0
+2701,Lurasidone Hydrochloride Tablets 20 mg,mrp missing or 0
+2704,Maraviroc Tablets 150 mg,mrp missing or 0
+2708,Montelukast Sodium 4mg and Fexofenadine 60mg per 5ml Suspension,mrp missing or 0
+2710,N-Acetylcysteine 600 mg And Pyridoxine Hydrochloride 50 mg Tablets,mrp missing or 0
+2711,Naproxen 500 mg Delayed Release and Esomeprazole 20mg Tablet,mrp missing or 0
+2714,Nifedipine Extended Release Tablets IP 60 mg,mrp missing or 0
+2715,Octreotide long acting release Injection 20mg (Lyophilised),mrp missing or 0
+2719,Olaparib Tablet 100 mg,mrp missing or 0
+2720,Olaparib Tablet 150 mg,mrp missing or 0
+2726,Pancreatin Capsules 40000,mrp missing or 0
+2727,Pilocarpine Tablets 5mg,mrp missing or 0
+2730,Risperidone 3mg Trihexyphenidyl 2 mg Tablets,mrp missing or 0
+2734,Rivastigmine Capsules 3mg,mrp missing or 0
+2735,Rivastigmine Capsules 4.5 mg,mrp missing or 0
+2736,Rivastigmine Capsules 6 mg,mrp missing or 0
+2737,Rivastigmine Transdermal Patch 9mg (4.6mg/24 hour),mrp missing or 0
+2738,Rivastigmine Transdermal Patch 18mg (9.5mg/24 hour),mrp missing or 0
+2739,Rivastigmine Transdermal Patch 27mg (13.3mg/24 hour),mrp missing or 0
+2742,Romiplostim Powder and Solvent for solution for Injection 250mcg per 0.5 vial,mrp missing or 0
+2743,Romiplostim Powder and Solvent for solution for Injection 500mcg per vial,mrp missing or 0
+2744,Latanoprost Eye Drops IP 0.005% w/v (50mcg per ml),concentration or non-mg unit
+2745,Sildenafil Orally Disintegrating Strips 100 mg,mrp missing or 0
+2765,Vancomycin Hydrochloride for Intravenous Infusion IP 1000 mg,mrp missing or 0
+2766,Vancomycin Hydrochloride Capsules IP 250mg,mrp missing or 0
+2767,Vasopressin injection IP 20IU,no mg/mcg/g strength
+2768,Vildagliptin 50mg and Dapagliflozin 5mg Tablets,mrp missing or 0
+2769,Vincristine Injection 1mg,mrp missing or 0
+2774,Fluconazole Injection 2mg per ml,mrp missing or 0
+2775,Janaushadhi Urja (Glucose Powder (Orange Flavour) 1kg),mrp missing or 0
+2776,Janaushadhi Urja (Glucose Powder 500g),mrp missing or 0
+2777,Janaushadhi Urja (Glucose Powder 1kg),mrp missing or 0
+2778,Janaushadhi Onco-Care Protein Powder,mrp missing or 0
+2779,"Janaushadhi Poshan (Malt based food with Cocoa, 1000gm)",salt name not recognisable
+2781,Janaushadhi Ragi Malt based food (500gm),"salt/strength count mismatch (0 names, 1 strengths)"
+2782,Janaushadhi Ragi Malt based food (1000gm),mrp missing or 0
+2783,Janaushadhi Ragi Sticks (Chocolate),mrp missing or 0
+2784,Janaushadhi Energy Drink (Orange Flavour),mrp missing or 0
+2785,Abiraterone Acetate Tablets 500mg,mrp missing or 0
+2786,Amlodipine + Enalapril Tablet (5/5 Mg),"salt/strength count mismatch (0 names, 1 strengths)"
+2787,Amlodipine + Indapamide Tablet (5/1.5 Mg),mrp missing or 0
+2789,Atenolol + Chlorthalidone Tablet (25/12.5 Mg),mrp missing or 0
+2790,Atenolol + Chlorthalidone Tablet (50/12.5 Mg),mrp missing or 0
+2791,Atenolol + Indapamide Tablet (50/2.5 Mg),mrp missing or 0
+2792,Atenolol + Losartan Tablet (50/50 Mg),mrp missing or 0
+2793,Atenolol + Nifedipine Tablet (50/20 Mg),mrp missing or 0
+2794,Atomoxetine Tablet (10 Mg),"salt/strength count mismatch (0 names, 1 strengths)"
+2795,Azelaic Acid 20% Cream,mrp missing or 0
+2796,Benidipine + Telmisartan Tablet (4/40 Mg),mrp missing or 0
+2797,Benzoyl Peroxide 5% Soap,mrp missing or 0
+2798,Benzoyl Peroxide Gel 5%,concentration or non-mg unit
+2799,Buspirone Tablet (10 Mg),"salt/strength count mismatch (0 names, 1 strengths)"
+2800,Buspirone Tablet (5 Mg),"salt/strength count mismatch (0 names, 1 strengths)"
+2801,Carbetocin Injection 100mcg /ml,mrp missing or 0
+2802,Clonazepam + Propranolol Tablet (0.25/10 Mg),mrp missing or 0
+2803,Clonazepam + Propranolol Tablet (0.25/20 Mg),mrp missing or 0
+2804,Clonazepam + Propranolol Tablet (0.5/20 Mg),mrp missing or 0
+2805,"Combo pack of Vitamin C Injection IP and Vitamin B12, Folic acid and Niacinamide injection",mrp missing or 0
+2807,Filgrastim injection 300mcg,mrp missing or 0
+2808,Flecanide Tablets 100Mg,mrp missing or 0
+2809,Flecanide Tablets 50Mg,mrp missing or 0
+2810,Fluoxetine 10 Mg Tablet,mrp missing or 0
+2811,Fluoxetine Capsules 60Mg,mrp missing or 0
+2812,Gliclazide + Pioglitazone + Metformin Tablet (30/15/500 Mg),mrp missing or 0
+2813,Gliclazide + Pioglitazone + Metformin Tablet (60/15/500 Mg),mrp missing or 0
+2814,Glycolic Acid Cream 12%,mrp missing or 0
+2815,Glycolic Acid Cream 6%,mrp missing or 0
+2818,Halobetasol & Fusidic Acid Cream 0.05/2%,mrp missing or 0
+2819,"Human Papillomavirus Quadrivalent (Types 6, 11, 16, And 18) Vaccine, Recombinant",mrp missing or 0
+2820,Ibrutinib Capsule 140 Mg,mrp missing or 0
+2821,Imipramine + Diazepam Tablet (25/2 Mg),mrp missing or 0
+2822,Imipramine + Diazepam Tablet (25/5 Mg),mrp missing or 0
+2823,Testosterone Enanthate Injection 250mg per 1 ml,mrp missing or 0
+2826,Losartan + Chlorthalidone Tablet (25/6.25 Mg),"salt/strength count mismatch (0 names, 1 strengths)"
+2827,Losartan + S- Amlodipine Tablet (50/2.5 Mg),mrp missing or 0
+2828,Melatonin + Zolpidem Tablet (3/10 Mg),mrp missing or 0
+2829,Melatonin + Zolpidem Tablet (3/5 Mg),mrp missing or 0
+2830,Methylphenidate Tablet 10Mg,mrp missing or 0
+2831,Methylphenidate Tablet 18Mg,mrp missing or 0
+2832,Methylphenidate Tablet 20Mg,mrp missing or 0
+2833,Methylphenidate Tablet 5Mg,mrp missing or 0
+2834,Metoprolol + Chlorthalidone Tablet (25/6.25 Mg),"salt/strength count mismatch (0 names, 1 strengths)"
+2835,Metoprolol + Chlorthalidone Tablet (50/12.5 Mg),mrp missing or 0
+2836,Metoprolol + Chlorthalidone Tablet (50/6.25 Mg),"salt/strength count mismatch (0 names, 1 strengths)"
+2837,Minoxidil 5Mg Tablet,mrp missing or 0
+2839,Nimodipine Tablet (30 Mg),mrp missing or 0
+2840,Olmesartan + Amlodipine + Chlorthalidone Tablet (40/5/12.5 Mg),"salt/strength count mismatch (0 names, 1 strengths)"
+2841,Olmesartan + Metoprolol Tablet (20/25 Mg),"salt/strength count mismatch (0 names, 1 strengths)"
+2842,Olmesartan + Metoprolol Tablet (20/50 Mg),mrp missing or 0
+2843,Opipramol Dihydrochloride Tablets (50 Mg),mrp missing or 0
+2844,Opipramol Tablet (50 Mg),mrp missing or 0
+2846,Perampanel Tablet (2 Mg),"salt/strength count mismatch (0 names, 1 strengths)"
+2847,Perampanel Tablet (4 Mg),"salt/strength count mismatch (0 names, 1 strengths)"
+2848,Pioglitazone + Glimepiride Tablet (15/2 Mg),mrp missing or 0
+2849,Polmacoxib 2 Mg Capsules,mrp missing or 0
+2850,Rosuvastatin + Cholecalciferol Tablet (10 Mg/1000 IU),concentration or non-mg unit
+2851,Rosuvastatin + Ezetimibe Tablet (10/ 10Mg),"salt/strength count mismatch (0 names, 1 strengths)"
+2852,Rosuvastatin + Ezetimibe Tablet (20/ 10Mg),"salt/strength count mismatch (0 names, 1 strengths)"
+2853,Rosuvastatin 20Mg And Clopidogrel 75Mg Capsules,mrp missing or 0
+2854,Safinamide Tablet (50 Mg),mrp missing or 0
+2855,S-Amlodipine + Hydrochlorothiazide Tablet (2.5/12.5 Mg),"salt/strength count mismatch (0 names, 1 strengths)"
+2856,Sitagliptin + Pioglitazone + Metformin Tablet (100/15/500 Mg),mrp missing or 0
+2857,S-Metoprolol + S-Amlodipine Tablet (25/2.5 Mg),"salt/strength count mismatch (0 names, 1 strengths)"
+2858,S-Metoprolol + S-Amlodipine Tablet (25/5 Mg),"salt/strength count mismatch (0 names, 1 strengths)"
+2859,S-Metoprolol + Telmisartan Tablet (25/ 20Mg),mrp missing or 0
+2860,Telmisartan + Indapamide Tablet (40/1.5 Mg),mrp missing or 0
+2861,Telmisartan + Rosuvastatin Tablet (40/10 Mg),"salt/strength count mismatch (0 names, 1 strengths)"
+2862,Telmisartan + S- Amlodipine Tablet (40/2.5 Mg),mrp missing or 0
+2863,Telmisartan + S- Amlodipine Tablet (40/5 Mg),mrp missing or 0
+2864,Tianeptine Tablet (12.5 Mg),mrp missing or 0
+2865,Tofisopam Tablet (50 Mg),mrp missing or 0
+2866,Trifluoperazine + Trihexyphenidyl Tablet (2.5/1 Mg),mrp missing or 0
+2867,Trifluoperazine + Trihexyphenidyl Tablet (5/2 Mg),"salt/strength count mismatch (0 names, 1 strengths)"
+2868,Voglibose + Metformin + Gliclazide Tablet (0.2/500/80 Mg),"salt/strength count mismatch (0 names, 1 strengths)"
+2869,Voglibose + Metformin + Gliclazide Tablet (0.3/500/80 Mg),"salt/strength count mismatch (0 names, 1 strengths)"
+2870,Cefepime 250 Mg Inection,mrp missing or 0
+2872,Ciclesonide (200Mcg) + Formoterol (6Mcg) + Tiotropium (9Mcg) Inhaler,mrp missing or 0
+2873,Dolutegravir (50 Mg) + Emtricitabine (200 Mg) + Tenofovir Alafenamide (25 Mg) Tablets,mrp missing or 0
+2874,Dolutegravir (50Mg) + Lamivudine (300Mg) + Tenofovir Disoproxil Fumarate (300Mg) Tablets,"salt/strength count mismatch (0 names, 3 strengths)"
+2875,Ketoprofen 30 Mg Patch,mrp missing or 0
+2877,Levetiracetam (100Mg) Injection,"salt/strength count mismatch (0 names, 1 strengths)"
+2878,Levetiracetam 500 Mg Injection,mrp missing or 0
+2879,Magnesium Sulphate Injection 50%,mrp missing or 0
+2880,Minocycline (100Mg) Modified Release Capsule,mrp missing or 0
+2881,Minocycline (45Mg) Extended Release Tablet,mrp missing or 0
+2882,Minocycline (50Mg) Tablet,mrp missing or 0
+2883,Minocycline (65Mg) Extended Release Tablet,mrp missing or 0
+2884,Minocycline 100 Mg Tab,mrp missing or 0
+2885,Mosapride (5Mg) + Dimethicone (125Mg) Chewable Tablet,mrp missing or 0
+2886,Mosapride Citrate 5 Mg Tablet,mrp missing or 0
+2887,Nifedipine 5Mg Capsule,mrp missing or 0
+2888,Olopatadine 5 Mg Tab,mrp missing or 0
+2889,Pantoprazole (40 Mg) + Mosapride (15 Mg) Tablet,mrp missing or 0
+2890,Phenobarbitone 200mg/1ml Injection,mrp missing or 0
+2891,Phenobarbitone Sodium 20mg per 5ml Syrup,mrp missing or 0
+2892,Prednisolone (15Mg/5Ml) Syrup,mrp missing or 0
+2893,Prednisolone Dispersible Tablet (20Mg),mrp missing or 0
+2894,Prednisolone Tablet (40Mg),"salt/strength count mismatch (0 names, 1 strengths)"
+2895,Rabeprazole (20 Mg) + Mosapride (15Mg) Tablet,mrp missing or 0
+2896,Rupatadine (10Mg) + Montelukast (10Mg) Tablet,"salt/strength count mismatch (0 names, 2 strengths)"
+2899,Terazosin (1Mg) Tab,mrp missing or 0
+2900,Terazosin (2Mg) Tab,mrp missing or 0
+2911,"Pyridoxine Hydrochloride 10mg, Doxylamine Succinate 10mg and Folic Acid 2.5mg Tablets",mrp missing or 0
+2912,Vitamin B-Complex Tablets,mrp missing or 0
+2917,Ispaghula Husk 50g,mrp missing or 0
+2918,Ispaghula Husk 100g,mrp missing or 0
+2919,Ispaghula Husk 200g,mrp missing or 0
+5004,Crepe Bandage B.P. 15 cm x 4 M,no mg/mcg/g strength
+5005,Crepe Bandage B. P.10 cm x 4 M,no mg/mcg/g strength
+5006,Cotton Bandage 7.5 cm x 4 M,no mg/mcg/g strength
+5007,Cotton Bandage 10 cm x 4 M,no mg/mcg/g strength
+5008,Cotton Bandages(Non Sterile) 15 cm x 4 M,no mg/mcg/g strength
+5009,Janaushadhi Suraksha (Adhesive Bandages Washproof),no mg/mcg/g strength
+5019,Paper Adhesive Plaster 1 inch X 9m,no mg/mcg/g strength
+5020,Paper Adhesive Plaster 2 inch X 9m,no mg/mcg/g strength
+5021,Paper Adhesive Plaster 3 inch X 9m,no mg/mcg/g strength
+5022,Plaster of Paris BP Bandages 15cm X 2.7m / Roll,no mg/mcg/g strength
+5023,Plaster of Paris BP Bandages 10cm X 2.7m / Roll,no mg/mcg/g strength
+5030,"Surgical Blade, No. 22, Sterilized",no mg/mcg/g strength
+5033,"Surgical Blade, No. 15, Sterilized",no mg/mcg/g strength
+5041,"Urine Collecting Bag, Disposable, 2000ml",no mg/mcg/g strength
+5046,"Endotracheal Tube Plain, Size 2.5, Sterile, Single use",no mg/mcg/g strength
+5047,"Endotracheal Tube Plain, Size 3, Sterile, Single use",no mg/mcg/g strength
+5048,"Endotracheal Tube Plain, Size 3.5, Sterile, Single use",no mg/mcg/g strength
+5049,"Endotracheal Tube Plain, Size 4, Sterile, Single use",no mg/mcg/g strength
+5050,"Endotracheal Tube Plain, Size 4.5, Sterile, Single use",no mg/mcg/g strength
+5051,"Endotracheal Tube Plain, Size 5, Sterile, Single use",no mg/mcg/g strength
+5052,"Endotracheal Tube Plain, Size 8.5, Sterile, Single use",no mg/mcg/g strength
+5053,"Endotracheal Tube Cuffed, Size 4",no mg/mcg/g strength
+5054,"Endotracheal Tube Cuffed, Size 4.5",no mg/mcg/g strength
+5055,"Endotracheal Tube Cuffed, Size 5",no mg/mcg/g strength
+5056,"Endotracheal Tube Cuffed, Size 6",no mg/mcg/g strength
+5057,"Endotracheal Tube Cuffed, Size 6.5",no mg/mcg/g strength
+5058,"Endotracheal Tube Cuffed, Size 7",no mg/mcg/g strength
+5059,"Endotracheal Tube Cuffed, Size 7.5",no mg/mcg/g strength
+5060,"Endotracheal Tube Cuffed, Size 8",no mg/mcg/g strength
+5061,"Endotracheal Tube Cuffed, Size 8.5",no mg/mcg/g strength
+5062,"Endotracheal Tube Cuffed, Size 9",no mg/mcg/g strength
+5064,"Tracheostomy Tube (PVC), Sterilised, single use Size-24",no mg/mcg/g strength
+5065,"Abdominal Drainage Kit, Sterile (2000ml, 24 Graduate)",no mg/mcg/g strength
+5066,"Abdominal Drainage Kit, Sterile (2000ml, 28 Graduate)",no mg/mcg/g strength
+5067,Corrugated Drainage Sheet,no mg/mcg/g strength
+5070,Sterilized Umbilical Cotton Tape 3mm x 75cm,no mg/mcg/g strength
+5071,"Bone Wax, Sterilised",no mg/mcg/g strength
+5073,Crepe Bandage B.P. 6 cm x 4 M,no mg/mcg/g strength
+5077,Rapid Diagnostic Malaria Test Kit,no mg/mcg/g strength
+5078,Dengue Test Kit,no mg/mcg/g strength
+5079,Janaushadhi Ankur (HCG- Pregnancy Test Kit),no mg/mcg/g strength
+5094,Sterile Gauze Pad size 2X2,no mg/mcg/g strength
+5095,Sterile Gauze Pad size 3X3,no mg/mcg/g strength
+5096,Sterile Gauze Pad size 4X4,no mg/mcg/g strength
+5097,Alcohol Swab (Spirit Swab),no mg/mcg/g strength
+6001,"Surgical Rubber Gloves-Disposable, Sterile, 6.5 inch",no mg/mcg/g strength
+6002,"Surgical Rubber Gloves-Disposable, Sterile, 7 inch",no mg/mcg/g strength
+6003,"Surgical Rubber Gloves-Disposable, Sterile, 7.5 inch",no mg/mcg/g strength
+6004,"Surgical Rubber Gloves-Disposable, Sterile, 8 inch",no mg/mcg/g strength
+6006,"Rubber Examination Gloves, Non-sterile (Small)",no mg/mcg/g strength
+6007,"Rubber Examination Gloves, Non-sterile (Medium)",no mg/mcg/g strength
+6009,"Surgical Cap, Disposable(for Surgeons/Nurses)",no mg/mcg/g strength
+6010,Suction Catheter FG 5,no mg/mcg/g strength
+6011,"Suction Catheter FG (6), 50 cm, Sterilized",no mg/mcg/g strength
+6012,"Suction Catheter FG (8), 50 cm, Sterilized",no mg/mcg/g strength
+6013,"Suction Catheter FG (10), 50 cm, Sterilized",no mg/mcg/g strength
+6014,"Suction Catheter FG (12), 50 cm, Sterilized",no mg/mcg/g strength
+6015,"Suction Catheter FG (14), 50 cm, Sterilized",no mg/mcg/g strength
+6016,"Suction Catheter FG (16), 50 cm, Sterilized",no mg/mcg/g strength
+6017,"Suction Catheter FG (18), 50 cm, Sterilized",no mg/mcg/g strength
+6018,"Suction Catheter FG (20), 50 cm, Sterilized",no mg/mcg/g strength
+6020,"Sterile Catheter Single Use for Urinary Drainage (Foley Balloon Catheter), 2 way (8FG)",no mg/mcg/g strength
+6021,"Sterile Catheter Single Use for Urinary Drainage (Foley Balloon Catheter), 2 way (10FG)",no mg/mcg/g strength
+6022,"Sterile Catheter Single Use for Urinary Drainage (Foley Balloon Catheter), 2 way (16FG)",no mg/mcg/g strength
+6023,"Sterile Catheter Single Use for Urinary Drainage (Foley Balloon Catheter), 2 way (18FG)",no mg/mcg/g strength
+6024,"Sterile Catheter Single Use for Urinary Drainage (Foley Balloon Catheter), 2 way (20FG)",no mg/mcg/g strength
+6025,"Sterile Catheter Single Use for Urinary Drainage (Foley Balloon Catheter), 2 way (22FG)",no mg/mcg/g strength
+6026,"Sterile Catheter Single Use for Urinary Drainage (Foley Balloon Catheter), 2 way (24FG)",no mg/mcg/g strength
+6027,"Infant Feeding Tube, Sterile (Size-10 Fg, length 50 cm)",no mg/mcg/g strength
+6028,"Infant Feeding Tube, Sterile (Size-8 Fg, length 50 cm)",no mg/mcg/g strength
+6029,"Infant Feeding Tube, Sterile (Size-5 Fg, length 50 cm)",no mg/mcg/g strength
+6030,Sterile Disposable Perfusion set with airway and needle adult use 150cm long smooth kink resist,no mg/mcg/g strength
+6031,Sterile Disposable Infusion set with Microdrip (I.V.) (Pediatric use),no mg/mcg/g strength
+6032,Sterile Disposable Infusion set with Microdrip (I.V.) (Adult use),no mg/mcg/g strength
+6033,Insulin Syringe (40 units) with 30G needle,concentration or non-mg unit
+6039,"Nasal Oxygen Cannula set, Twin bore (Adult)",no mg/mcg/g strength
+6040,"Absorbent Gelatin Sponge, Sterilized (80mm x 50mm x 10mm)",no mg/mcg/g strength
+6042,Blood Transfusion Set with Filter 170 Micron,no mg/mcg/g strength
+6045,Ryles Tube/Nasogastric Tube (Size 10),no mg/mcg/g strength
+6046,Ryles Tube/Nasogastric Tube (Size 12),no mg/mcg/g strength
+6047,Ryles Tube/Nasogastric Tube (Size 14),no mg/mcg/g strength
+6048,Ryles Tube/Nasogastric Tube (Size 16),no mg/mcg/g strength
+6049,Ryles Tube/Nasogastric Tube (Size 18),no mg/mcg/g strength
+6050,Knee Cap (Small),no mg/mcg/g strength
+6051,Knee Cap (Medium),no mg/mcg/g strength
+6052,Knee Cap (Large),no mg/mcg/g strength
+7001,Hot Water Bag (Small),no mg/mcg/g strength
+8001,"Chromic Suture (3/8 Cir Rb Needle 40mm, Length 76 cm)",no mg/mcg/g strength
+8002,"Chromic Suture (1/2 Cir Rb Needle 20mm, Length 76 cm)",no mg/mcg/g strength
+8003,"Chromic Suture (1/2 Cir Rb Needle 30mm, Length 76 cm)",no mg/mcg/g strength
+8005,"Chromic Suture (1/2 Cir Rb Needle 40mm, Length 76 cm)",no mg/mcg/g strength
+8006,"Chromic Suture (3/8 Cir Rb Needle 30mm, Length 76 cm)",no mg/mcg/g strength
+8007,"Chromic Suture (1/2 Cir Rb Needle 45mm, Length 100 cm)",no mg/mcg/g strength
+8012,"Surgical Suture (Absorbable, Synthetic) 1/2 Cir Rb, Niddle 20mm, Length 70cm",no mg/mcg/g strength
+8013,"Surgical Suture (Absorbable, Synthetic) 1/2 Cir Rb, Niddle 30mm, Length 90cm, USP-2/0",no mg/mcg/g strength
+8014,"Surgical Suture (Absorbable, Synthetic) 1/2 Cir Rb, Niddle 30mm, Length 90cm, USP-1/0",no mg/mcg/g strength
+8015,"Surgical Suture (Absorbable, Synthetic) 1/2 Cir Rb, Tapercut Niddle 40mm, Length 90cm",no mg/mcg/g strength
+8019,"Surgical Suture (Absorbable, Synthetic) 1/2 Cir Rb, Niddle 40mm, Length 90cm, USP-2/0",no mg/mcg/g strength
+8021,"Surgical Suture (Absorbable, Synthetic) 3/8 Cir Rb, cutting Niddle 22mm, Length 45cm",no mg/mcg/g strength
+8022,"Surgical Suture (Absorbable, Synthetic) 1/2 Cir Rb, Niddle 20mm, Length 70cm, USP 4/0",no mg/mcg/g strength
+8023,"Silk Suture (1/2 Cir Rb needle 20mm, Length 76 cm), USP-3/0",no mg/mcg/g strength
+8024,"Silk Suture (3/8 Circle Reverse cutting needle 26mm, Length 76 cm), Silk Suture (3/8 Circle Reverse cutting needle 26mm, Length 76 cm), USP3/0",no mg/mcg/g strength
+8025,"Silk Suture (3/8 Circle Reverse cutting needle 45mm, Length 76 cm), USP 2/0",no mg/mcg/g strength
+8026,"Silk Suture (3/8 Cir Rb needle 20mm, Length 76 cm) USP 2/0,",no mg/mcg/g strength
+8027,"Silk Suture (3/8 Cir Rb needle 16mm, Length 76 cm), USP 4/0",no mg/mcg/g strength
+8028,"Polyamide (3/8 Cir Micropoint Spatulated,6mm,length 38 Cm) size 8/0",no mg/mcg/g strength
+8029,"Polyamide (3/8 Conventional Cutting Needle 16mm Length 70 cm), USP 3/0",no mg/mcg/g strength
+8030,"Polyamide (3/8 Conventional Cutting Needle 19mm Length 60 cm), Polyamide (3/8 Conventional Cutting Needle 19mm Length 60 cm), USP 4/0",no mg/mcg/g strength
+8031,"Polyamide (3/8 Cir Slim Blade Cutting Needle 15mm, Length 70 Cm)size 5/0",no mg/mcg/g strength
+8032,"Polyamide (3/8 R Cutting Needle 45mm, Length 70 Cm.)size 2./0",no mg/mcg/g strength
+8034,"Polyamide (3/8 Cutting Edge Needle, Double Arms Needle 6 mm, Suture Length 35-42 Cm Size 10/0",no mg/mcg/g strength
+8035,"Polypropylene Suture (1/2 Cir Rb, 13mm Needle, Suture Length 75cm, double arm), USP 5/0",no mg/mcg/g strength
+8036,"Polypropylene Suture (3/8 Cir Rb, 8mm Needle, Suture Length 60cm), USP 7/0",no mg/mcg/g strength
+8038,"Polypropylene Suture (3/8 Cir Rb, 16mm Needle, Suture Length 70cm), USP 5/0",no mg/mcg/g strength
+8039,"Polypropylene Suture (1/2 Cir Rb, 30mm Needle, Suture Length 90cm), USP 2/0",no mg/mcg/g strength
+8040,"Polypropylene Suture (1/2 Cir Rb, 45mm Needle, Suture Length 90cm), Polypropylene Suture (1/2 Cir Rb, 45mm Needle, Suture Length 90cm), USP 1",no mg/mcg/g strength
+8041,"Polypropylene Suture (1/2 Cir Rb, 17mm Needle, Suture Length 90cm), USP 4/0",no mg/mcg/g strength
+8042,"Polypropylene Suture (1/2 Tapercut, 17mm Double Needle, Suture Length 70cm), USP3/0",no mg/mcg/g strength
+8043,"Polypropylene Suture (1/2 Cir Rb, 25mm Needle, Suture Length 90cm), USP 3/0",no mg/mcg/g strength
+8044,"Polypropylene Suture (1/2 Cir Rb, 30mm Needle, Suture Length 90cm) double arm, USP 1/0",no mg/mcg/g strength
+8045,"Polypropylene Suture (1/2 Tapercut, 17mm Double Needle, Suture Length 75cm) double arm, USP 5/0",no mg/mcg/g strength
+8046,"Polypropylene Suture (1/2 Tapercut, 25mm Double Needle, Suture Length 90cm) double arm, USP 1/0",no mg/mcg/g strength
+8048,"Polypropylene Suture (3/8 Cir Rb, 13mm Needle, Suture Length 90cm) double arm, USP 6/0",no mg/mcg/g strength
+8051,"Polypropylene Suture (1/2 Cir Rb, 40mm Needle, Suture Length 90cm), USP 1",no mg/mcg/g strength
+8052,"Polypropylene Suture (1/2 Cir Rb, Reverse Cutting, 45mm Needle, Suture Length 100cm), USP 1",no mg/mcg/g strength
+8053,"Polypropylene Suture (3/8 Cir Rb 8mm Double Needle, Suture Length 70cm), USP 8/0",no mg/mcg/g strength
+8055,"Polypropylene Suture (1/2 Cir Rb 13mm Needle, Suture Length 70cm, double arm), USP 6/0",no mg/mcg/g strength
+8056,"Polypropylene Suture (1/2 Circle, Tapercut, 17mm Needle, Suture Length 90cm, double arm), USP 3/0",no mg/mcg/g strength
+8057,"Polypropylene Suture (1/2 Cir Rb, 25mm Needle, Suture Length 75cm, double arm), USP 3/0",no mg/mcg/g strength
+8058,"Polybutylate / Silicon Coated Polyster Braided Green / Blue (1/2 Cir Tapercut, 17 Mm Double Needle, Suture Length 75 Cm)size 4/0",no mg/mcg/g strength
+8059,"Polybutylate Coated Polyster Braided White (1/2 Cir Tapercut, 17 Mm Double Needle, Suture Length 90 Cm)size 2/0",no mg/mcg/g strength
+8060,"Polybutylate / Silicon Coated Polyster Braided Green / Blue (1/2 Cir Tapercut,17 Mm Double Needle, Suture Length 90 Cm)size 2/0,",no mg/mcg/g strength
+8061,"Polybutylate Coated with Polyster Braided (green/ Blue) 1/2 Circle Tapercut, 17mm Double Armed Needle, Suture Length of 90cm with Pledgets Size 6 x 3 x 1.5mm",no mg/mcg/g strength
+8062,"Polybutylate Coated with Polyster Braided (green/ Blue) 1/2 Circle Tapercut, 25mm Double Armed Needle, Suture Length of 90cm with Pledgets Size 6 x 3 x 1.5mm",no mg/mcg/g strength
+8066,"Polyglecaprone/Polyglyconate Suture (1/2 Circle Cutting 16mm Needle, Suture length 70cm), USP 4/0",no mg/mcg/g strength
+8067,"Polyglecaprone/Polyglyconate Suture (3/8 Circle Cutting 25mm Needle, Suture length 70cm), USP 3/0",no mg/mcg/g strength
+8078,Skin Grafting Knife Blade (Sterile),no mg/mcg/g strength
+8080,"Surgical Face Mask, Disposable",no mg/mcg/g strength
+8082,Umbilical Catheter (For New Born),no mg/mcg/g strength
+8087,Automatic Snap-Out Folding Walking Cane Stick with Adjustable Length,mrp missing or 0
+8088,Walking Stick Tripod,no mg/mcg/g strength
+8089,"Abdominal Belt Velcro, Cream color (Large)",no mg/mcg/g strength
+8090,"Abdominal Belt Velcro, Cream color (Small)",no mg/mcg/g strength
+8091,"Abdominal Belt Velcro, Cream color (Medium)",no mg/mcg/g strength
+8092,"Abdominal Belt Velcro, Cream color (XL)",no mg/mcg/g strength
+8093,"Abdominal Belt Velcro, Cream color (XXL)",no mg/mcg/g strength
+8099,Cervical Collar (Small),no mg/mcg/g strength
+8100,Cervical Collar (Medium),no mg/mcg/g strength
+8101,Cervical Collar (Large),no mg/mcg/g strength
+8102,Cervical Collar (Extra Large),no mg/mcg/g strength
+8103,Thumb and Wrist brace (Small),no mg/mcg/g strength
+8104,Thumb and Wrist brace (Medium),no mg/mcg/g strength
+8105,Thumb and Wrist brace (Large),no mg/mcg/g strength
+8106,Thumb and Wrist brace (Extra Large),no mg/mcg/g strength
+8107,Janaushadhi Swabhiman (Adult Diaper (Medium)),no mg/mcg/g strength
+8108,Janaushadhi Swabhiman (Adult Diaper (Large)),no mg/mcg/g strength
+8109,Janaushadhi Swabhiman (Adult Diaper (XL)),no mg/mcg/g strength
+8110,Janaushadhi Bachpan (Baby Diaper (Small)),no mg/mcg/g strength
+8111,Janaushadhi Bachpan (Baby Diaper (New Born)),no mg/mcg/g strength
+8113,Hernia Belt (Small),no mg/mcg/g strength
+8114,Knee Brace Belt (Medium),no mg/mcg/g strength
+8115,Knee Brace Belt (Large),no mg/mcg/g strength
+8116,IV Cannula Fixator (Medium 6cm x 5cm),no mg/mcg/g strength
+8117,"Cervical Pillow (polyester, PU foam)",no mg/mcg/g strength
+8121,Glucometer Test Strip,no mg/mcg/g strength
+8122,"GLUCOMETER DIGITAL (1 glucometer, 25 strips, 25 lancets,1 lancing device,1 battery 3V, Warranty card)",no mg/mcg/g strength
+8123,Adhesive Surgical Paper Tape Size 5cmx5m,no mg/mcg/g strength
+8124,Adhesive Surgical Paper Tape Size 2.5cmx5m,no mg/mcg/g strength
+8125,Adhesive Surgical Paper Tape Size 1.25cmx5m,no mg/mcg/g strength
+8126,Pollution Control Mask/Nanofiber Mask: made up of high efficiency nanofiber material with non ret,no mg/mcg/g strength
+8127,Nebulizer Mask with Tubing,no mg/mcg/g strength
+8128,Medical Digital Thermometer,no mg/mcg/g strength
+8130,Manual breast pump,no mg/mcg/g strength
+8131,Plastic Urine Pot collector (For both Male & Female),no mg/mcg/g strength
+8132,Plastic Bedpan,no mg/mcg/g strength
+8133,Digital Blood Pressure Instrument ( 100% mercury free),concentration or non-mg unit
+8134,Ice bag,no mg/mcg/g strength
+8135,Breathing Exerciser (3 Chambers),no mg/mcg/g strength
+8136,Elecrical Nebulizer Machine,no mg/mcg/g strength
+8140,Janaushadhi Suvidha (Oxo- Biodegradable Sanitary Napkins Regular Size with wings),no mg/mcg/g strength
+8141,Janaushadhi Suvidha (Oxo-Biodegradable Sanitary Napkins Large Size with wings),no mg/mcg/g strength
+8142,Janaushadhi Suvidha (Oxo-Biodegradable Sanitary Napkins Extra Large (XL) Size with wings),no mg/mcg/g strength
+8145,Janaushadhi Suvidha (Oxo-Biodegradable Sanitary Napkin regular size with wings),no mg/mcg/g strength
+8146,Baby Feeding Bottle 250 ml,no mg/mcg/g strength
+8147,N-95 Mask with Expiratory Valve,no mg/mcg/g strength
+8148,N-95 Mask without Expiratory Valve,no mg/mcg/g strength
+8150,3-way stopcock with 10 cm extension line,no mg/mcg/g strength
+8151,"Adhesive wound dressings, 25cm x 10cm",no mg/mcg/g strength
+8153,"Arm Sling Pouch (Large), Grey",no mg/mcg/g strength
+8154,"Arm Sling Pouch (Medium), Grey",no mg/mcg/g strength
+8155,Baby Wipes (Pack of 20 wipes),no mg/mcg/g strength
+8156,Bed Bath Towel,no mg/mcg/g strength
+8158,Chlorhexidine Gauze Dressing B.P 10cmx10cm (Sterile),no mg/mcg/g strength
+8160,Disposable Plastic Hand Gloves (Free size),no mg/mcg/g strength
+8161,Elastic gauze bandages 10cm,no mg/mcg/g strength
+8162,Elastic gauze bandages 7.5cm,no mg/mcg/g strength
+8167,Karman cannula 4 mm,no mg/mcg/g strength
+8168,Lumbar Spinal Brace (Grey),no mg/mcg/g strength
+8169,Magnetic Posture Corrector Back Support Belt - Posture Fit,no mg/mcg/g strength
+8172,Pulse Oximeter,no mg/mcg/g strength
+8177,Specican 30 ml,no mg/mcg/g strength
+8178,Surgical Cap,no mg/mcg/g strength
+8179,Surgical shoe cap,no mg/mcg/g strength
+8181,Transparent film dressings (Sterile) 10cm X 12cm,no mg/mcg/g strength
+8182,Vein Compression Stocking Knee length (Extra Large),no mg/mcg/g strength
+8183,Vein Compression Stocking Knee length (Large),no mg/mcg/g strength
+8184,Vein Compression Stocking Knee length (Medium),no mg/mcg/g strength
+8185,Vein Compression Stocking Knee length (Small),no mg/mcg/g strength
+8186,Vein Compression Stocking Knee length (XXL),no mg/mcg/g strength
+8187,Vein Compression Stocking Thigh length (Extra Large),no mg/mcg/g strength
+8188,Vein Compression Stocking Thigh length (Large),no mg/mcg/g strength
+8189,Vein Compression Stocking Thigh length (Medium),no mg/mcg/g strength
+8190,Vein Compression Stocking Thigh length (Small),no mg/mcg/g strength
+8191,Vein Compression Stocking Thigh length (XXL),no mg/mcg/g strength
+8192,Zig zag cotton,no mg/mcg/g strength
+8193,Covid 19 Self-Testing Kit (ICMR Approved),no mg/mcg/g strength
+8194,Cotton Balls,no mg/mcg/g strength
+8195,Cotton Pads (Round),no mg/mcg/g strength
+8196,Heating Pad (Electrical),mrp missing or 0
+8197,Exercise Ball (Universal Size),mrp missing or 0
+8198,Maternity Sanitary Pads,no mg/mcg/g strength
+8199,Janaushadhi Suvidha (Oxo-Biodegradable Sanitary Napkins Regular Size With Wings),no mg/mcg/g strength
+9000,Reusable Menstrual Cup (Small),no mg/mcg/g strength
+9001,Reusable Menstrual Cup (Medium),no mg/mcg/g strength
+9002,Reusable Menstrual Cup (Large),no mg/mcg/g strength
+9003,Female Natural Latex Condom,no mg/mcg/g strength
+9004,Janaushadhi Kavach (Male Latex Condom (Plain)),no mg/mcg/g strength
+9005,Janaushadhi Kavach (Male Latex Condom (Extra Thin)),no mg/mcg/g strength
+9006,Janaushadhi Kavach (Male Latex Condom (Normal Dot)),no mg/mcg/g strength
+9007,Janaushadhi Kavach (Male Latex Condom (1740 Dot)),no mg/mcg/g strength
+9008,Janaushadhi Kavach (Male Latex Condom (Ribbed)),no mg/mcg/g strength
+9009,Janaushadhi Kavach (Male Latex Condom (Three In One)),no mg/mcg/g strength
+9010,Medicated Corn Remover,mrp missing or 0
+9011,Perforated Plaster,mrp missing or 0
+9012,Lumbo-Sacral Support Belt (Waist and Back Support) (Small),no mg/mcg/g strength
+9013,Lumbo-Sacral Support Belt (Waist and Back Support) (Medium),no mg/mcg/g strength
+9014,Lumbo-Sacral Support Belt (Waist and Back Support) (Large),no mg/mcg/g strength
+9015,Lumbo-Sacral Support Belt (Waist and Back Support) (Extra Large),no mg/mcg/g strength
+9016,Lumbo-Sacral Support Belt (Waist and Back Support) (Double Extra Large),no mg/mcg/g strength
+9017,Anklet (Tubular Support) (Small),no mg/mcg/g strength
+9018,Anklet (Tubular Support) (Medium),no mg/mcg/g strength
+9019,Anklet (Tubular Support) (Large),no mg/mcg/g strength
+9020,Anklet (Tubular Support) (Extra Large),no mg/mcg/g strength
+9021,Elbow Support (Small),no mg/mcg/g strength
+9022,Elbow Support (Medium),no mg/mcg/g strength
+9023,Elbow Support (Large),no mg/mcg/g strength
+9024,Elbow Support (Extra Large),no mg/mcg/g strength
+9025,Combined Dressing Pad (10X10Cm),no mg/mcg/g strength
+9026,Combined Dressing Pad (10X20Cm),no mg/mcg/g strength
+9027,Microfine/Hypodermic Needle for Insulin Pen Sterile Single-Use Needle for Insulin Pen Needles Measurement,mrp missing or 0
+9028,Medical Steam Vaporizer,no mg/mcg/g strength
+9029,Digital Weighing Scale,mrp missing or 0
+9030,Janaushadhi Suvidha (Oxo- Biodegradable Sanitary Napkins Regular Size with Wings),no mg/mcg/g strength
+9031,Janaushadhi Bachpan (Baby Diaper; Pant Style; Small (3Kg - 8Kg)),no mg/mcg/g strength
+9032,Janaushadhi Bachpan (Baby Diaper; Pant Style; Medium (6Kg - 11Kg)),no mg/mcg/g strength
+9033,Janaushadhi Bachpan (Baby Diaper; Pant Style; Large (9Kg - 13Kg)),no mg/mcg/g strength
+9034,Janaushadhi Swabhiman (Adult Diaper; Pant Style Small; Waist Size: 28 inch - 35 inch),mrp missing or 0
+9035,Janaushadhi Swabhiman (Adult Diaper; Pant Style Medium; Waist Size: 28 inch - 45 inch),no mg/mcg/g strength
+9036,Janaushadhi Swabhiman (Adult Diaper; Pant Style Large; Waist Size: 38 inch - 54 inch),no mg/mcg/g strength
+9037,Janaushadhi Swabhiman (Adult Diaper; Pant Style Extra Large; Waist Size: 48 inch - 65 inch),mrp missing or 0
+9038,Janaushadhi Bachpan (Baby Diaper; Pant Style; New Born (2Kg - 5Kg)),no mg/mcg/g strength
+9039,Knee Cap with patellar ring (Large),no mg/mcg/g strength
+9040,Knee Cap with Patellar Ring (Medium),no mg/mcg/g strength
+9041,Knee Cap with Patellar Ring (Small),no mg/mcg/g strength
+9042,Nebulizer Mask with Tubing (Child),mrp missing or 0
+9043,Walker (Sit Assist-to-stand support),mrp missing or 0
+9044,Elbow Crutch (Adjustable),mrp missing or 0
+9045,Insulin/Medicine Cooling Case,mrp missing or 0
+9046,Cervical Collar - Hard,no mg/mcg/g strength
+9047,Range of Motion - Knee Brace,mrp missing or 0
+9048,Range of Motion - Elbow Brace,mrp missing or 0
+9049,Disposable Maternity Pad Fixator,mrp missing or 0
+9050,Non-Woven Adhesive Wound Dressing,mrp missing or 0
+9051,Finger Saperator - Hand,mrp missing or 0
+9052,Finger Saperator - Feet,mrp missing or 0
+9053,Cervical Collar - Hard (large),mrp missing or 0
+9054,Disposable Maternity Pad Fixator (Extra Large),mrp missing or 0
+9055,Blood Glucose Monitoring Device,no mg/mcg/g strength
+9056,Blood Glucose Monitoring Strips,no mg/mcg/g strength
+9057,Disposable Under Sheet,mrp missing or 0
+9058,Foldable Commode Stool (U - Shape),mrp missing or 0
+9059,Pregnancy Back Support Belt,mrp missing or 0
+9060,Reinforced Adhesive Skin Closures,mrp missing or 0
+9061,Foot Elevator Pillow with Adjustable Hook and Loop,mrp missing or 0
+9062,Elastic Net Fixator Bandage,mrp missing or 0
+9063,Elastic Net Fixator Bandage,mrp missing or 0
+9064,Elastic Net Fixator Bandage,mrp missing or 0
+9065,Elastic Net Fixator Bandage,mrp missing or 0
+9066,Ankle binder Support (Medium),mrp missing or 0
+9067,Ankle binder Support (Large),mrp missing or 0
+9068,Cotton Ear Buds,mrp missing or 0
+9069,Biodegradable and Compostable Sanitary Napkins Large size with Wings,mrp missing or 0
+9070,Biodegradable and Compostable Sanitary Napkins Extra Large(XL) size with Wings,mrp missing or 0
+9071,Biodegradable and Compostable Sanitary Napkins Regular size with Wings,mrp missing or 0
+9072,Biodegradable and Compostable Sanitary Napkins Regular size with Wings,mrp missing or 0
+9073,Biodegradable and Compostable Sanitary Napkins XXL size with Wings,mrp missing or 0

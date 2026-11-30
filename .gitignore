@@ -8,3 +8,6 @@ data/raw/*.pdf
 .DS_Store
 *.tsbuildinfo
 !.env.example
+
+# Raw Kendra export contains store owners personal names (see data/raw/SOURCES.md)
+data/raw/kendras_*.csv

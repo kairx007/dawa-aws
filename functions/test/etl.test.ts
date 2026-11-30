@@ -42,6 +42,16 @@ describe("packSizeFromUnitSize", () => {
     expect(packSizeFromUnitSize("100 ml")).toBe(1);
     expect(packSizeFromUnitSize("1 vial")).toBe(1);
   });
+  it("reads counts followed by packaging words (real PMBJP unit sizes)", () => {
+    expect(packSizeFromUnitSize("100's Bottle")).toBe(100);
+    expect(packSizeFromUnitSize("30's in bottle")).toBe(30);
+    expect(packSizeFromUnitSize("10's in mono-carton")).toBe(10);
+    expect(packSizeFromUnitSize("30's bottle in monopack")).toBe(30);
+    expect(packSizeFromUnitSize("30 s in container")).toBe(30);
+    expect(packSizeFromUnitSize("200 MD")).toBe(1);
+    expect(packSizeFromUnitSize("100 ml bottle")).toBe(1);
+    expect(packSizeFromUnitSize("Vial & WFI")).toBe(1);
+  });
 });
 
 describe("genericItem", () => {

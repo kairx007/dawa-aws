@@ -15,11 +15,15 @@ export type Item = Record<string, string | number> & { PK: string; SK: string };
 
 export type ParseResult = { ok: true; item: Item } | { ok: false; issues: string[] };
 
-/** "10's" / "10 tablets" → 10; anything else (e.g. "100 ml", "1 vial") counts as one pack unit. */
+/**
+ * Units per pack from the PMBJP unit size. "10's", "100's Bottle", "30's in mono-carton",
+ * "10 s in container", "15 tablets" → count; anything else ("100 ml", "1 vial", "200 MD")
+ * counts as one pack unit (priced per bottle / vial / inhaler).
+ */
 export function packSizeFromUnitSize(unitSize: string): number {
-  const m = /^\s*(\d+)\s*('?s|nos?|tabs?|tablets?|caps?|capsules?)?\s*$/i.exec(unitSize);
-  const n = m?.[1] ? Number(m[1]) : 1;
-  return m?.[2] !== undefined || /^\s*\d+\s*$/.test(unitSize) ? Math.max(1, n) : 1;
+  const count = /^\s*(\d+)\s*(?:['’]\s*s|\s?s|nos?|tabs?|tablets?|caps?|capsules?)\b/i.exec(unitSize) ?? /^\s*(\d+)\s*$/.exec(unitSize);
+  const n = count?.[1] ? Number(count[1]) : 1;
+  return n >= 1 ? n : 1;
 }
 
 function validate<T>(schema: ZodType<T>, row: unknown): { ok: true; data: T } | { ok: false; issues: string[] } {
