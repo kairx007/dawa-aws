@@ -266,7 +266,7 @@ describe("DawaSaathiStack", () => {
     d.hasResourceProperties("AWS::Amplify::Domain", {
       DomainName: "kairx.dev",
       EnableAutoSubDomain: false,
-      CertificateSettings: { CertificateType: "AMPLIFY_MANAGED" },
+      CertificateSettings: Match.absent(),
       SubDomainSettings: [{ BranchName: "main", Prefix: "dawasaathi" }],
     });
     expect(JSON.stringify(d.findResources("AWS::S3::Bucket"))).toContain("https://dawasaathi.kairx.dev");
