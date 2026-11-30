@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it } from "bun:test";
-import { badRequest, ok, serverError } from "../src/lib/http.js";
+import { badRequest, corsOrigin, ok, serverError, withCors } from "../src/lib/http.js";
 import { handler } from "../src/health/handler.js";
 
 const ORIGIN = "http://localhost:3000";
@@ -38,5 +38,25 @@ describe("health handler", () => {
     expect(res.statusCode).toBe(200);
     expect(body.ok).toBe(true);
     expect(Number.isNaN(Date.parse(body.time))).toBe(false);
+  });
+});
+
+describe("multi-origin CORS", () => {
+  afterEach(() => {
+    delete process.env.ALLOWED_ORIGIN;
+  });
+  it("echoes an allowed origin, else falls back to the first", () => {
+    process.env.ALLOWED_ORIGIN = "http://localhost:3000,https://main.abc.amplifyapp.com";
+    expect(corsOrigin("https://main.abc.amplifyapp.com")).toBe("https://main.abc.amplifyapp.com");
+    expect(corsOrigin("https://evil.example")).toBe("http://localhost:3000");
+    expect(corsOrigin(undefined)).toBe("http://localhost:3000");
+  });
+  it("withCors sets the per-request origin and Vary", async () => {
+    process.env.ALLOWED_ORIGIN = "http://localhost:3000,https://main.abc.amplifyapp.com";
+    const h = withCors(async () => ok({ ok: true }));
+    const res = await h({ headers: { origin: "https://main.abc.amplifyapp.com" } });
+    expect(res.headers?.["Access-Control-Allow-Origin"]).toBe("https://main.abc.amplifyapp.com");
+    expect(res.headers?.Vary).toBe("Origin");
+    expect((await h(undefined)).headers?.["Access-Control-Allow-Origin"]).toBe("http://localhost:3000");
   });
 });

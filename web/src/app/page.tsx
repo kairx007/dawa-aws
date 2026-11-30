@@ -30,6 +30,8 @@ export default function Page() {
   const [pin, setPin] = useState("");
   const [screen, setScreen] = useState<Screen>({ name: "home" });
   const timers = useRef<number[]>([]);
+  const [mock, setMock] = useState(false); // read after mount: USE_MOCK can depend on ?demo=1
+  useEffect(() => setMock(USE_MOCK), []);
   const t = STRINGS[lang];
 
   // Restore preferences; in mock mode, ?state= jumps to a screen (demo + screenshots).
@@ -142,7 +144,7 @@ export default function Page() {
         {screen.name !== "results" && (
           <footer className="mt-10">
             <Disclaimer text={t.disclaimer} />
-            {USE_MOCK && <p className="mt-3 text-center text-xs text-muted">Demo mode — sample data</p>}
+            {mock && <p className="mt-3 text-center text-xs text-muted">Demo mode — sample data</p>}
           </footer>
         )}
       </main>
