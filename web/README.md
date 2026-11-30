@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Dawa Saathi — web app
 
-## Getting Started
-
-First, run the development server:
+Next.js 15 (App Router) static export → `web/out/`, Tailwind CSS v4. One page, one React state machine:
+**Home → Preview → Processing → (Confirm) → Results + Kendras**, with error states.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+bun run --cwd web dev                 # http://localhost:3000 (mock mode if NEXT_PUBLIC_API_URL is empty)
+bun run --cwd web build               # static export into web/out/
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Environment
+| Variable | Meaning |
+|---|---|
+| `NEXT_PUBLIC_API_URL` | API Gateway URL ending in `/v1`. Empty → mock mode. |
+| `NEXT_PUBLIC_USE_MOCK` | `1` = use fixtures from `src/lib/mock.ts` (2 s fake delay) |
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The API's CORS allows `http://localhost:3000`; use that port when pointing at the real API locally.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Mock mode shortcuts (demo + screenshots)
+`?state=processing | confirm | results | unreadable | busy | offline` jumps straight to a screen.
+Choosing a photo whose file name contains `blank` → unreadable error, `busy` → throttled error.
+`public/demo.mp3` is a real Polly (Kajal, hi-IN) reading of the mock summary.
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Notes
+- All responses are validated with the shared zod schemas (`@ds/shared`); errors map to friendly, translated states.
+- Photos are compressed in the browser (≤ 1 MB, ≤ 1568 px, JPEG) before the presigned PUT.
+- UI strings for hi, en, mr, ta, te, bn live in `src/lib/i18n.ts`. **mr / ta / te / bn need native-speaker review.**
+- The pharmacist/doctor disclaimer is visible on every screen in every language.
+- No analytics, cookies or login.

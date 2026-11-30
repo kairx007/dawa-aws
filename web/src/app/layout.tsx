@@ -1,34 +1,27 @@
-import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Noto_Sans, Noto_Sans_Devanagari } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+const noto = Noto_Sans({ subsets: ["latin"], weight: ["400", "600", "800"], variable: "--font-noto", display: "swap" });
+const notoDeva = Noto_Sans_Devanagari({ subsets: ["devanagari"], weight: ["400", "600", "800"], variable: "--font-noto-deva", display: "swap" });
 
 export const metadata: Metadata = {
-  title: "Dawa Saathi",
-  description: "Find Jan Aushadhi generics for your prescription and see your savings.",
+  title: "Dawa Saathi — Same medicine. Lower price.",
+  description: "Photograph a prescription and find the exact Jan Aushadhi generic, your monthly saving, and the nearest Kendra.",
+  manifest: "/manifest.json",
+  icons: { icon: "/icon.svg", apple: "/icon-192.png" },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#0f7a55",
+};
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
-      </body>
+    <html lang="hi" className={`${noto.variable} ${notoDeva.variable}`}>
+      <body className="font-sans antialiased">{children}</body>
     </html>
   );
 }
