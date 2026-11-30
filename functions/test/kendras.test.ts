@@ -1,7 +1,8 @@
 import { describe, expect, it } from "bun:test";
 import { ExtractInputSchema, KendrasQuerySchema, UploadResponseSchema, type Kendra } from "@ds/shared";
 import { mapsUrl, rankKendras } from "../src/kendras/nearby.js";
-import { newKey, parseUploadRequest } from "../src/upload-url/handler.js";
+import { S3Client } from "@aws-sdk/client-s3";
+import { newKey, parseUploadRequest, presignUpload } from "../src/upload-url/handler.js";
 
 const k = (id: string, pin: string): Kendra => ({
   id,
@@ -75,5 +76,16 @@ describe("upload-url", () => {
     expect(newKey("image/webp")).toEndWith(".webp");
     expect(ExtractInputSchema.safeParse({ key, lang: "hi" }).success).toBe(true);
     expect(UploadResponseSchema.safeParse({ uploadUrl: "https://example.com/x", key, expiresIn: 300 }).success).toBe(true);
+  });
+});
+
+describe("presignUpload", () => {
+  // Offline: dummy credentials, no AWS call.
+  const client = new S3Client({ region: "ap-southeast-2", credentials: { accessKeyId: "AKIDTEST", secretAccessKey: "test" }, requestChecksumCalculation: "WHEN_REQUIRED" });
+  it("signs content-type (S3 rejects a mismatched type) and adds no checksum", async () => {
+    const url = new URL(await presignUpload(client, "bucket", "rx-images/x.png", "image/png"));
+    expect(url.searchParams.get("X-Amz-SignedHeaders")).toBe("content-type;host");
+    expect(url.searchParams.get("X-Amz-Expires")).toBe("300");
+    expect([...url.searchParams.keys()].some((k) => k.toLowerCase().includes("checksum"))).toBe(false);
   });
 });
