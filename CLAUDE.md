@@ -59,7 +59,7 @@ working AWS build 25%, innovation 25%, demo & storytelling 20%.
   | Lambda | Permissions |
   |---|---|
   | upload-url | `s3:PutObject` on `rx-images/*` (for presigning) |
-  | extract | `s3:GetObject` on `rx-images/*`; `bedrock:InvokeModel` on the inference-profile ARN **and** `arn:aws:bedrock:*::foundation-model/*`; `bedrock:ApplyGuardrail` on the guardrail ARN |
+  | extract | `s3:GetObject` on `rx-images/*`; bedrock: `bedrock:InvokeModel` on the inference-profile ARN **and** `arn:aws:bedrock:*::foundation-model/*`, `bedrock:ApplyGuardrail` on the guardrail ARN; groq: `ssm:GetParameter` on the key parameter only |
   | match-price | DynamoDB read (catalog) + `PutItem` (scan record) |
   | speak | `polly:SynthesizeSpeech`, `translate:TranslateText`, `s3:PutObject/GetObject` on `audio/*` |
   | kendras | DynamoDB read only |
@@ -88,7 +88,20 @@ working AWS build 25%, innovation 25%, demo & storytelling 20%.
 - Retries: extract ×2 (backoff 2 s) on `Lambda.ServiceException`/throttling, `UnreadableImageError` → Fail
   `UNREADABLE_IMAGE`; match-price ×2; speak ×1 then Catch → return result without audio (never fail the scan for audio).
 
-### Bedrock (AI reads, database decides)
+### Extraction providers (AI reads, database decides)
+- The extract Lambda has two providers behind one `VisionExtractor` interface, chosen by CDK context
+  `extractProvider` → env `EXTRACT_PROVIDER`:
+  - `bedrock` (default, target for judging): rules below.
+  - `groq` (fallback while the AWS Free plan blocks Bedrock): Groq OpenAI-compatible API, vision model from
+    `GROQ_MODEL_ID` (default `qwen/qwen3.8-27b`), forced function call, `temperature: 0`. The API key lives only in
+    the SSM SecureString named by `GROQ_API_KEY_PARAM` (created by a human with `aws ssm put-parameter`);
+    never in the repo, CDK context or a plain env var. Groq processes images outside AWS (US) — say so if asked.
+- Both providers return only the strict `ModelOutputSchema` (shared): short, pattern-restricted fields, no free
+  text. This schema + post-processing is the structural guardrail for Groq (no Bedrock Guardrail there).
+- The model's `release`/`form` are overridden by `canonicalRelease()`/`canonicalForm()` whenever the written
+  name contains a marker (SR, EC, Tab, Cap, …). Never trust the model's release type on its own.
+
+### Bedrock provider
 - Use the **Converse API** with the **inference profile ID** from `BEDROCK_MODEL_ID` (not a base model ID).
 - Force a tool schema for structured output, `temperature: 0`, `maxTokens ≤ 1500`, validate with zod, retry once on zod failure.
 - **Every** Bedrock call carries `guardrailConfig` (`GUARDRAIL_ID` / `GUARDRAIL_VERSION`). Guardrail
@@ -122,7 +135,7 @@ working AWS build 25%, innovation 25%, demo & storytelling 20%.
 | API | Amazon API Gateway (REST), stage `v1`, throttling 5 rps / burst 10 |
 | Compute | AWS Lambda, Node.js 22, TypeScript, bundled with esbuild via CDK `NodejsFunction` |
 | Orchestration | AWS Step Functions **Express** (synchronous) for the scan pipeline |
-| AI | Amazon Bedrock Converse API (Claude vision model) + Bedrock Guardrails, Amazon Translate, Amazon Polly |
+| AI | Amazon Bedrock Converse API (Claude vision model) + Bedrock Guardrails — or Groq vision as a fallback provider; Amazon Translate, Amazon Polly |
 | Data | Amazon DynamoDB (single table, on-demand, TTL), Amazon S3 (one bucket, prefixes) |
 | Scheduling | Amazon EventBridge Scheduler (weekly data refresh) |
 | Observability | Powertools for AWS Lambda (TypeScript): logger, metrics, tracer → CloudWatch + X-Ray |
@@ -163,7 +176,10 @@ working AWS build 25%, innovation 25%, demo & storytelling 20%.
 | `TABLE_NAME` | all | `DawaSaathiTable` |
 | `BUCKET_NAME` | upload-url, extract, speak, etl-loader | `dawa-saathi-<account>-ap-southeast-2` |
 | `BEDROCK_MODEL_ID` | extract | copy the **inference profile ID** from Bedrock console (APAC Claude vision model). Fallback: an Amazon Nova vision model ID |
-| `GUARDRAIL_ID`, `GUARDRAIL_VERSION` | extract | from CDK output |
+| `GUARDRAIL_ID`, `GUARDRAIL_VERSION` | extract (bedrock) | from CDK output |
+| `EXTRACT_PROVIDER` | extract | `bedrock` (default) or `groq` — CDK context `extractProvider` |
+| `GROQ_MODEL_ID` | extract (groq) | `qwen/qwen3.8-27b` — CDK context `groqModelId` |
+| `GROQ_API_KEY_PARAM` | extract (groq) | `/dawa-saathi/groq-api-key` (SSM SecureString **name**, never the key) |
 | `POLLY_VOICE` | speak | `Kajal` (neural, hi-IN); fallback `Aditi` (standard) |
 | `ALLOWED_ORIGIN` | all HTTP Lambdas | Amplify URL, plus `http://localhost:3000` in dev |
 | `POWERTOOLS_SERVICE_NAME` | all | `dawa-saathi` |

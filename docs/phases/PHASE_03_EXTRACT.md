@@ -40,6 +40,32 @@ or throws `UnreadableImageError` (Step Functions maps it to HTTP 422).
 - `guardrailConfig: { guardrailIdentifier: GUARDRAIL_ID, guardrailVersion: GUARDRAIL_VERSION }`.
 - Read the `toolUse.input` block, validate with zod; on validation failure retry ONCE with the error message appended.
 
+### Providers (bedrock | groq)
+The AWS Free plan currently blocks Bedrock (`Operation not allowed`), Textract and Translate, so extraction
+supports two providers behind `functions/src/extract/providers/types.ts → VisionExtractor`:
+
+| | `bedrock` (default) | `groq` (fallback) |
+|---|---|---|
+| Call | Converse + forced tool + `guardrailConfig` | `chat/completions` + forced function call |
+| Model | `bedrockModelId` context (inference profile, default `au.anthropic.claude-sonnet-5-5`) | `groqModelId` context (default `qwen/qwen3.8-27b`, Preview) |
+| Safety | Bedrock Guardrail + strict schema + post-processing | strict schema + post-processing (no free text can pass) |
+| Secret | none | API key in SSM SecureString `groqApiKeyParam` (default `/dawa-saathi/groq-api-key`) |
+| Infra | Guardrail + version, Bedrock IAM | `ssm:GetParameter` on the one parameter |
+| Free limits | credits (paid plan) | measured 2026-11-30: 1,000 req/day, 8,000 tokens/min ≈ 4 scans/min (~1,700 tokens/scan) |
+
+Groq trial on a fictional typed-handwriting prescription: all 4 medicines, strengths and doses correct in
+~3.5 s, but the raw model said `dr` for "Glycomet SR" — post-processing now derives release/form from the
+written text, so the result is `metformin:500#tab#mr`.
+
+```bash
+# Groq (works on the Free plan). A human stores the key once:
+aws ssm put-parameter --region ap-southeast-2 --name /dawa-saathi/groq-api-key --type SecureString --value '<key>'
+bunx cdk deploy -c extractProvider=groq -c alertEmail=<you> -c allowedOrigins='["http://localhost:3000"]'
+
+# Bedrock (after upgrading to the paid plan and enabling model access):
+bunx cdk deploy -c extractProvider=bedrock -c bedrockModelId=au.anthropic.claude-sonnet-5-5 -c alertEmail=<you> ...
+```
+
 ### System prompt (prompt.ts) — key instructions
 - You read Indian doctors' prescriptions. Extract only medicines (ignore diagnosis, vitals, patient details).
 - Indian conventions: `1-0-1` = morning-night, `OD/BD/TDS/QID/HS/SOS`, `Tab/Cap/Syp/Inj`, `x 5 days`, `1 month`.
