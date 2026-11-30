@@ -20,9 +20,15 @@ const extractSchema = z.object({
 });
 export type ExtractConfig = z.infer<typeof extractSchema>;
 
+const domainSchema = z
+  .string()
+  .regex(/^[a-z0-9-]+(\.[a-z0-9-]+){2,}$/, "customDomain must be a subdomain like app.example.com")
+  .optional();
+
 export interface StackConfig {
   allowedOrigins: string[];
   alertEmail?: string;
+  customDomain?: string;
   extract: ExtractConfig;
 }
 
@@ -36,6 +42,7 @@ export function readConfig(node: Node): StackConfig {
   return {
     allowedOrigins: originsSchema.parse(origins),
     alertEmail: emailSchema.parse(ctx("alertEmail")),
+    customDomain: domainSchema.parse(ctx("customDomain")),
     extract: extractSchema.parse({
       provider: ctx("extractProvider"),
       bedrockModelId: ctx("bedrockModelId"),

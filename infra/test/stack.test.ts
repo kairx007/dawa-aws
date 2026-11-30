@@ -261,6 +261,19 @@ describe("DawaSaathiStack", () => {
     expect(Object.keys(t.findOutputs("*"))).toEqual(expect.arrayContaining(["WebAppId", "WebUrl"]));
   });
 
+  it("custom domain: subdomain-only association, managed cert, origin allowed", () => {
+    const d = synth({ customDomain: "dawasaathi.kairx.dev" });
+    d.hasResourceProperties("AWS::Amplify::Domain", {
+      DomainName: "kairx.dev",
+      EnableAutoSubDomain: false,
+      CertificateSettings: { CertificateType: "AMPLIFY_MANAGED" },
+      SubDomainSettings: [{ BranchName: "main", Prefix: "dawasaathi" }],
+    });
+    expect(JSON.stringify(d.findResources("AWS::S3::Bucket"))).toContain("https://dawasaathi.kairx.dev");
+    t.resourceCountIs("AWS::Amplify::Domain", 0); // off unless the context is set
+    expect(() => synth({ customDomain: "kairx" })).toThrow();
+  });
+
   it("rejects invalid origins", () => {
     expect(() => synth({ allowedOrigins: '["not a url"]' })).toThrow();
   });
