@@ -34,7 +34,7 @@ describe("DawaSaathiStack", () => {
       },
       CorsConfiguration: {
         CorsRules: [
-          Match.objectLike({ AllowedMethods: ["PUT", "GET"], AllowedOrigins: ["http://localhost:3000"] }),
+          Match.objectLike({ AllowedMethods: ["PUT", "GET"], AllowedOrigins: Match.arrayWith(["http://localhost:3000"]) }),
         ],
       },
     });
@@ -77,7 +77,7 @@ describe("DawaSaathiStack", () => {
         Variables: Match.objectLike({
           POWERTOOLS_SERVICE_NAME: "dawa-saathi",
           POWERTOOLS_METRICS_NAMESPACE: "DawaSaathi",
-          ALLOWED_ORIGIN: "http://localhost:3000",
+          ALLOWED_ORIGIN: Match.anyValue(),
           TABLE_NAME: Match.anyValue(),
           BUCKET_NAME: Match.anyValue(),
         }),
@@ -247,11 +247,18 @@ describe("DawaSaathiStack", () => {
     expect(() => synth({ bedrockModelId: "anthropic.claude-sonnet-5-5" })).toThrow(/inference profile/);
   });
 
-  it("accepts allowedOrigins as a JSON string from the CLI", () => {
+  it("accepts allowedOrigins as a JSON string from the CLI and always adds the Amplify URL", () => {
     const t2 = synth({ allowedOrigins: '["https://example.amplifyapp.com"]' });
-    t2.hasResourceProperties("AWS::Lambda::Function", {
-      Environment: { Variables: Match.objectLike({ ALLOWED_ORIGIN: "https://example.amplifyapp.com" }) },
-    });
+    const env = JSON.stringify(t2.findResources("AWS::Lambda::Function"));
+    expect(env).toContain("https://example.amplifyapp.com,https://main.");
+  });
+
+  it("hosting: Amplify WEB app with a main PRODUCTION branch, URL in CORS", () => {
+    t.hasResourceProperties("AWS::Amplify::App", { Name: "dawa-saathi-web", Platform: "WEB" });
+    t.hasResourceProperties("AWS::Amplify::Branch", { BranchName: "main", Stage: "PRODUCTION", EnableAutoBuild: false });
+    const bucket = JSON.stringify(t.findResources("AWS::S3::Bucket"));
+    expect(bucket).toContain("https://main.");
+    expect(Object.keys(t.findOutputs("*"))).toEqual(expect.arrayContaining(["WebAppId", "WebUrl"]));
   });
 
   it("rejects invalid origins", () => {

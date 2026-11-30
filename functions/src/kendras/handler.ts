@@ -3,7 +3,7 @@ import { KendrasQuerySchema, type Kendra } from "@ds/shared";
 import type { APIGatewayProxyEvent, APIGatewayProxyResult } from "aws-lambda";
 import { z } from "zod";
 import { ddb } from "../lib/ddb.js";
-import { badRequest, ok, serverError } from "../lib/http.js";
+import { badRequest, ok, serverError, withCors } from "../lib/http.js";
 import { logger } from "../lib/powertools.js";
 import { mapsUrl, rankKendras } from "./nearby.js";
 
@@ -36,7 +36,7 @@ async function queryAll(input: Omit<QueryCommandInput, "TableName">): Promise<Re
   return items;
 }
 
-export const handler = async (event: APIGatewayProxyEvent): Promise<APIGatewayProxyResult> => {
+export const handler = withCors(async (event: APIGatewayProxyEvent): Promise<APIGatewayProxyResult> => {
   const started = Date.now();
   const q = KendrasQuerySchema.safeParse(event.queryStringParameters ?? {});
   if (!q.success) return badRequest("BAD_REQUEST", q.error.issues[0]?.message ?? "Invalid query");
@@ -57,4 +57,4 @@ export const handler = async (event: APIGatewayProxyEvent): Promise<APIGatewayPr
     logger.error("kendras failed", { error: err instanceof Error ? err.name : "unknown" });
     return serverError();
   }
-};
+});

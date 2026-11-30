@@ -1,7 +1,7 @@
 import { SFNClient, StartSyncExecutionCommand, type StartSyncExecutionCommandOutput } from "@aws-sdk/client-sfn";
 import { ScanRequestSchema, ScanResultSchema } from "@ds/shared";
 import type { APIGatewayProxyEvent, APIGatewayProxyResult } from "aws-lambda";
-import { badRequest, errorResponse, ok, serverError } from "../lib/http.js";
+import { badRequest, errorResponse, ok, serverError, withCors } from "../lib/http.js";
 import { logger } from "../lib/powertools.js";
 
 const sfn = new SFNClient({});
@@ -33,7 +33,7 @@ export function toResponse(res: Pick<StartSyncExecutionCommandOutput, "status" |
   return serverError();
 }
 
-export const handler = async (event: APIGatewayProxyEvent): Promise<APIGatewayProxyResult> => {
+export const handler = withCors(async (event: APIGatewayProxyEvent): Promise<APIGatewayProxyResult> => {
   const started = Date.now();
   const req = parseRequest(event.body);
   if (!req.ok) return badRequest("BAD_REQUEST", req.message);
@@ -49,4 +49,4 @@ export const handler = async (event: APIGatewayProxyEvent): Promise<APIGatewayPr
     logger.error("scan failed", { error: err instanceof Error ? err.name : "unknown" });
     return serverError();
   }
-};
+});

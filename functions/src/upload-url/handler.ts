@@ -3,7 +3,7 @@ import { PutObjectCommand, S3Client } from "@aws-sdk/client-s3";
 import { getSignedUrl } from "@aws-sdk/s3-request-presigner";
 import { UploadRequestSchema, type UploadRequest, type UploadResponse } from "@ds/shared";
 import type { APIGatewayProxyEvent, APIGatewayProxyResult } from "aws-lambda";
-import { badRequest, ok, serverError } from "../lib/http.js";
+import { badRequest, ok, serverError, withCors } from "../lib/http.js";
 import { logger } from "../lib/powertools.js";
 
 export const EXPIRES_IN = 300;
@@ -42,7 +42,7 @@ export function parseUploadRequest(body: string | null): UploadRequest | null {
   }
 }
 
-export const handler = async (event: APIGatewayProxyEvent): Promise<APIGatewayProxyResult> => {
+export const handler = withCors(async (event: APIGatewayProxyEvent): Promise<APIGatewayProxyResult> => {
   const req = parseUploadRequest(event.body);
   if (!req) return badRequest("BAD_REQUEST", "contentType must be image/jpeg, image/png or image/webp");
   try {
@@ -55,4 +55,4 @@ export const handler = async (event: APIGatewayProxyEvent): Promise<APIGatewayPr
     logger.error("upload url failed", { error: err instanceof Error ? err.name : "unknown" });
     return serverError();
   }
-};
+});
