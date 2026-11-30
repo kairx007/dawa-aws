@@ -6,6 +6,7 @@ import { Data } from "./data";
 import { DataPipeline } from "./data-pipeline";
 import { Extract } from "./extract";
 import { MatchPrice } from "./match-price";
+import { Workflow } from "./workflow";
 import { Observability } from "./observability";
 
 export class DawaSaathiStack extends Stack {
@@ -24,10 +25,17 @@ export class DawaSaathiStack extends Stack {
       ALLOWED_ORIGIN: config.allowedOrigins[0] ?? "http://localhost:3000",
     };
 
-    new Api(this, "Api", { allowedOrigins: config.allowedOrigins, commonEnv });
+    const api = new Api(this, "Api", { allowedOrigins: config.allowedOrigins, commonEnv });
     new DataPipeline(this, "DataPipeline", { bucket: data.bucket, table: data.table, commonEnv });
-    new Extract(this, "Extract", { bucket: data.bucket, commonEnv, config: config.extract });
-    new MatchPrice(this, "MatchPrice", { table: data.table, commonEnv });
+    const extract = new Extract(this, "Extract", { bucket: data.bucket, commonEnv, config: config.extract });
+    const matchPrice = new MatchPrice(this, "MatchPrice", { table: data.table, commonEnv });
+    new Workflow(this, "Workflow", {
+      bucket: data.bucket,
+      restApi: api.restApi,
+      extractFn: extract.fn,
+      matchPriceFn: matchPrice.fn,
+      commonEnv,
+    });
     new Observability(this, "Observability", { alertEmail: config.alertEmail });
 
     new CfnOutput(this, "BucketName", { value: data.bucket.bucketName });

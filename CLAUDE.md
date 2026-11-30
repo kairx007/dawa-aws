@@ -61,10 +61,11 @@ working AWS build 25%, innovation 25%, demo & storytelling 20%.
   | upload-url | `s3:PutObject` on `rx-images/*` (for presigning) |
   | extract | `s3:GetObject` on `rx-images/*`; bedrock: `bedrock:InvokeModel` on the inference-profile ARN **and** `arn:aws:bedrock:*::foundation-model/*`, `bedrock:ApplyGuardrail` on the guardrail ARN; groq: `ssm:GetParameter` on the key parameter only |
   | match-price | DynamoDB read (catalog) + `PutItem` (scan record) |
-  | speak | `polly:SynthesizeSpeech`, `translate:TranslateText`, `s3:PutObject/GetObject` on `audio/*` |
+  | speak | `polly:SynthesizeSpeech`, `s3:PutObject/GetObject` on `audio/*` (no Translate: templates for all languages) |
+  | scan-start | `states:StartSyncExecution` on the scan state machine only |
   | kendras | DynamoDB read only |
   | etl-loader | `s3:GetObject` on `raw-data/*`, DynamoDB `BatchWriteItem` |
-- API Gateway invokes the state machine with `states:StartSyncExecution` on that one state machine only.
+- `POST /scans` → `scan-start` λ, which calls the state machine with `states:StartSyncExecution` on that one state machine only (see README → Architecture decisions).
 - Never create IAM users or long-lived access keys from code. Never ask for, print, or store credentials.
 
 ### Compute (Lambda)

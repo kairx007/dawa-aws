@@ -192,6 +192,41 @@ describe("DawaSaathiStack", () => {
       expect(policy).not.toContain(forbidden);
   });
 
+  it("workflow: Express state machine, logs ALL without execution data, tracing, 27 s timeout", () => {
+    t.hasResourceProperties("AWS::StepFunctions::StateMachine", {
+      StateMachineName: "dawa-saathi-scan",
+      StateMachineType: "EXPRESS",
+      TracingConfiguration: { Enabled: true },
+      LoggingConfiguration: Match.objectLike({ Level: "ALL", IncludeExecutionData: false }),
+    });
+    const sm = Object.values(t.findResources("AWS::StepFunctions::StateMachine"))[0] as { Properties: { DefinitionString: unknown } };
+    const def = JSON.stringify(sm.Properties.DefinitionString);
+    for (const s of ["HasItems?", "UseConfirmedItems", "UNREADABLE_IMAGE", "UnreadableImageError", "WithoutAudio", "TimeoutSeconds\\\":27"])
+      expect(def).toContain(s);
+  });
+
+  it("workflow: POST /scans → scan-start (28 s) with StartSyncExecution on the one state machine", () => {
+    t.hasResourceProperties("AWS::ApiGateway::Resource", { PathPart: "scans" });
+    t.hasResourceProperties("AWS::ApiGateway::Method", { HttpMethod: "POST" });
+    t.hasResourceProperties("AWS::Lambda::Function", {
+      Timeout: 28,
+      Environment: { Variables: Match.objectLike({ STATE_MACHINE_ARN: Match.anyValue() }) },
+    });
+    const policies = Object.values(t.findResources("AWS::IAM::Policy")).map((p) => JSON.stringify(p));
+    const start = policies.find((p) => p.includes("states:StartSyncExecution"));
+    expect(start).toBeDefined();
+    expect(start).toContain("ScanStateMachine");
+  });
+
+  it("workflow: speak has Polly + audio/* only, no Translate", () => {
+    const policies = Object.values(t.findResources("AWS::IAM::Policy")).map((p) => JSON.stringify(p));
+    const speak = policies.find((p) => p.includes("polly:SynthesizeSpeech"));
+    expect(speak).toBeDefined();
+    expect(speak).toContain("/audio/*");
+    expect(speak).not.toContain("rx-images");
+    expect(policies.some((p) => p.includes("translate:"))).toBe(false);
+  });
+
   it("rejects a base Bedrock model ID", () => {
     expect(() => synth({ bedrockModelId: "anthropic.claude-sonnet-5-5" })).toThrow(/inference profile/);
   });
